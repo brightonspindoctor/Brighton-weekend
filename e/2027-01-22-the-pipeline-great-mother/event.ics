@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-22-the-pipeline-great-mother@brightonweekend.co.uk
+DTSTAMP:20270122T000000Z
+DTSTART:20270122T193000Z
+DTEND:20270123T000000Z
+SUMMARY:Great Mother
+LOCATION:The Pipeline\, Brighton
+DESCRIPTION:Tickets: https://www.songkick.com/concerts/43544651-great-mothe
+ r-at-pipeline?utm_medium=organic&utm_source=microformat\nMore: https://bri
+ ghtonweekend.co.uk/e/2027-01-22-the-pipeline-great-mother/
+URL:https://brightonweekend.co.uk/e/2027-01-22-the-pipeline-great-mother/
+END:VEVENT
+END:VCALENDAR

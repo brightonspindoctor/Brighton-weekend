@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-30-theatre-royal-brighton-the-elo-experience-electric-light-orc
+ hestra@brightonweekend.co.uk
+DTSTAMP:20270130T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:The ELO Experience - Electric Light Orchestra
+LOCATION:Theatre Royal Brighton\, Brighton
+DESCRIPTION:Tickets: https://www.atgtickets.com/shows/the-elo-experience-el
+ ectric-light-orchestra/theatre-royal-brighton/calendar/\nMore: https://bri
+ ghtonweekend.co.uk/e/2027-01-30-theatre-royal-brighton-the-elo-experience-
+ electric-light-orchestra/
+URL:https://brightonweekend.co.uk/e/2027-01-30-theatre-royal-brighton-the-e
+ lo-experience-electric-light-orchestra/
+END:VEVENT
+END:VCALENDAR

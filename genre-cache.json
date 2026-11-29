@@ -7650,12 +7650,12 @@
   "mbid": "422208ad-8dda-4cfd-a782-d0586c08e617",
   "name": "JGrrey",
   "genres": [],
+  "spotify": "66rDbD3tWR3M1uNuIaDAGx",
   "bucket": null,
   "reason": "no genre tags",
   "act": "Jgrrey",
-  "checked": "2026-10-29",
-  "v": 4,
-  "spotify": "66rDbD3tWR3M1uNuIaDAGx"
+  "checked": "2026-11-29",
+  "v": 4
  },
  "jim": {
   "mbid": "da9dd83b-bb87-41ef-abe8-1509538e6767",
@@ -10294,8 +10294,8 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "New Year's Eve",
-  "checked": "2026-10-28",
-  "v": 3
+  "checked": "2026-11-29",
+  "v": 4
  },
  "next wave": {
   "mbid": "c54d1fe1-9188-4df6-9693-19a4e914c648",

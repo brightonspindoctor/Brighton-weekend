@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-09-brighton-dome-greg-davies-full-fat-legend@brightonweekend.co
+ .uk
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Greg Davies: Full Fat Legend
+LOCATION:Brighton Dome\, Brighton
+DESCRIPTION:Tickets: https://brightondome.org/whats-on/LTy-greg-davies-full
+ -fat-legend/\nMore: https://brightonweekend.co.uk/e/2026-12-09-brighton-do
+ me-greg-davies-full-fat-legend/
+URL:https://brightonweekend.co.uk/e/2026-12-09-brighton-dome-greg-davies-fu
+ ll-fat-legend/
+END:VEVENT
+END:VCALENDAR
