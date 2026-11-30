@@ -6,8 +6,8 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-12-green-door-store-new-age-collective@brightonweekend.co.uk
 DTSTAMP:20261212T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTART:20261212T193000Z
+DTEND:20261212T223000Z
 SUMMARY:New Age Collective
 LOCATION:Green Door Store\, Brighton
 DESCRIPTION:Tickets: https://fienta.com/new-age-collective-brighton-crusty-

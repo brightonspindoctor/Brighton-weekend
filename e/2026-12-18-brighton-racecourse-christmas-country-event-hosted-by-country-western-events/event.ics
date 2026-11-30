@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-18-brighton-racecourse-christmas-country-event-hosted-by-countr
+ y-western-events@brightonweekend.co.uk
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Christmas Country Event Hosted By Country & Western Events
+LOCATION:Brighton Racecourse\, Brighton
+DESCRIPTION:Tickets: https://www.skiddle.com/e/42602778\nMore: https://brig
+ htonweekend.co.uk/e/2026-12-18-brighton-racecourse-christmas-country-event
+ -hosted-by-country-western-events/
+URL:https://brightonweekend.co.uk/e/2026-12-18-brighton-racecourse-christma
+ s-country-event-hosted-by-country-western-events/
+END:VEVENT
+END:VCALENDAR

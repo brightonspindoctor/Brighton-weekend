@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-09-brighton-dome-how-to-talk-to-ai-and-how-not-to-2@brightonwee
+ kend.co.uk
+DTSTAMP:20261209T000000Z
+DTSTART:20261209T193000Z
+DTEND:20261209T220000Z
+SUMMARY:How to Talk to AI (And How Not To)
+LOCATION:Brighton Dome\, Brighton
+DESCRIPTION:Tickets: https://brightondome.org/whats-on/LIT-how-to-talk-to-a
+ i-and-how-not-to/\nMore: https://brightonweekend.co.uk/e/2026-12-09-bright
+ on-dome-how-to-talk-to-ai-and-how-not-to-2/
+URL:https://brightonweekend.co.uk/e/2026-12-09-brighton-dome-how-to-talk-to
+ -ai-and-how-not-to-2/
+END:VEVENT
+END:VCALENDAR

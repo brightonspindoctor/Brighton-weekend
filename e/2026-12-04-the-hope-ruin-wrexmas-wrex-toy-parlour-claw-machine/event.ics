@@ -7,8 +7,8 @@ BEGIN:VEVENT
 UID:2026-12-04-the-hope-ruin-wrexmas-wrex-toy-parlour-claw-machine@brighton
  weekend.co.uk
 DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
+DTSTART:20261204T200000Z
+DTEND:20261204T230000Z
 SUMMARY:Wrexmas: Wrex + Toy Parlour + Claw Machine
 LOCATION:The Hope & Ruin\, Brighton
 DESCRIPTION:Tickets: https://www.fatsoma.com/e/owd84gga/wrexmas-wrex-toy-pa

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-10-brighton-dome-brighton-s-big-drag-pageant-2@brightonweekend.
+ co.uk
+DTSTAMP:20261210T000000Z
+DTSTART:20261210T191500Z
+DTEND:20261210T230000Z
+SUMMARY:Brighton's Big Drag Pageant
+LOCATION:Brighton Dome\, Brighton
+DESCRIPTION:Tickets: https://brightondome.org/whats-on/L1N-brightons-big-dr
+ ag-pageant/\nMore: https://brightonweekend.co.uk/e/2026-12-10-brighton-dom
+ e-brighton-s-big-drag-pageant-2/
+URL:https://brightonweekend.co.uk/e/2026-12-10-brighton-dome-brighton-s-big
+ -drag-pageant-2/
+END:VEVENT
+END:VCALENDAR
