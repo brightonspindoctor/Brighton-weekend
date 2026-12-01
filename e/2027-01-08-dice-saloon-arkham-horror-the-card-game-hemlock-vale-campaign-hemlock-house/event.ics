@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-08-dice-saloon-arkham-horror-the-card-game-hemlock-vale-campaig
+ n-hemlock-house@brightonweekend.co.uk
+DTSTAMP:20270108T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Arkham Horror The Card Game: Hemlock Vale Campaign - Hemlock House
+LOCATION:Dice Saloon\, Brighton
+DESCRIPTION:Tickets: https://dicesaloon.co.uk/products/arkham-horror-the-ca
+ rd-game-hemlock-vale-campaign-hemlock-house-08-01\nMore: https://brightonw
+ eekend.co.uk/e/2027-01-08-dice-saloon-arkham-horror-the-card-game-hemlock-
+ vale-campaign-hemlock-house/
+URL:https://brightonweekend.co.uk/e/2027-01-08-dice-saloon-arkham-horror-th
+ e-card-game-hemlock-vale-campaign-hemlock-house/
+END:VEVENT
+END:VCALENDAR

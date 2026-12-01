@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-27-chalk-opus-kink@brightonweekend.co.uk
+DTSTAMP:20270327T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Opus Kink
+LOCATION:CHALK\, Brighton
+DESCRIPTION:Tickets: https://www.axs.com/uk/events/1695417/opus-kink-ticket
+ s\nMore: https://brightonweekend.co.uk/e/2027-03-27-chalk-opus-kink/
+URL:https://brightonweekend.co.uk/e/2027-03-27-chalk-opus-kink/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-06-the-old-market-buena-vista-live@brightonweekend.co.uk
+DTSTAMP:20270206T000000Z
+DTSTART:20270206T193000Z
+DTEND:20270206T220000Z
+SUMMARY:Buena Vista Live
+LOCATION:The Old Market\, Brighton
+DESCRIPTION:Tickets: https://www.theoldmarket.com/shows/buena-vista-live\nM
+ ore: https://brightonweekend.co.uk/e/2027-02-06-the-old-market-buena-vista
+ -live/
+URL:https://brightonweekend.co.uk/e/2027-02-06-the-old-market-buena-vista-l
+ ive/
+END:VEVENT
+END:VCALENDAR

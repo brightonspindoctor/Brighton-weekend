@@ -937,15 +937,15 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "AstridWilliamson",
-  "checked": "2026-10-31",
-  "v": 3
+  "checked": "2026-12-01",
+  "v": 4
  },
  "astridwilliamson julesmaxwell": {
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "AstridWilliamson/JulesMaxwell",
-  "checked": "2026-10-31",
-  "v": 3
+  "checked": "2026-12-01",
+  "v": 4
  },
  "ax presents": {
   "bucket": null,
@@ -1014,8 +1014,8 @@
   "bucket": null,
   "reason": "4 artists share this name",
   "act": "Badmouth",
-  "checked": "2026-10-31",
-  "v": 3
+  "checked": "2026-12-01",
+  "v": 4
  },
  "balls deep": {
   "bucket": null,
@@ -1608,8 +1608,8 @@
   "bucket": null,
   "reason": "9 artists share this name",
   "act": "bis",
-  "checked": "2026-10-31",
-  "v": 3
+  "checked": "2026-12-01",
+  "v": 4
  },
  "bishopskin": {
   "mbid": "1927d60c-ba5b-4f84-bd71-734bfa4fef66",
@@ -1843,8 +1843,8 @@
   "bucket": null,
   "reason": "23 artists share this name",
   "act": "Blush",
-  "checked": "2026-10-31",
-  "v": 3
+  "checked": "2026-12-01",
+  "v": 4
  },
  "bodega": {
   "bucket": null,
@@ -2196,6 +2196,13 @@
   "act": "BudPod",
   "checked": "2026-10-11",
   "v": 2
+ },
+ "buena vista": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Buena Vista",
+  "checked": "2026-12-01",
+  "v": 4
  },
  "bureau de change": {
   "bucket": null,
@@ -3430,12 +3437,12 @@
   "mbid": "061c1b13-8503-44b3-9763-ec3a8520cd56",
   "name": "DARGZ",
   "genres": [],
+  "spotify": "0AggcZhPMyJglaaruoxJpN",
   "bucket": null,
   "reason": "no genre tags",
   "act": "Dargz",
-  "checked": "2026-10-31",
-  "v": 4,
-  "spotify": "0AggcZhPMyJglaaruoxJpN"
+  "checked": "2026-12-01",
+  "v": 4
  },
  "dateless wonder club little death ep launch party": {
   "bucket": null,
@@ -4195,6 +4202,13 @@
   "reason": "2 artists share this name",
   "act": "DJ Nature",
   "checked": "2026-11-11",
+  "v": 4
+ },
+ "dj sonic shuffle": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "DJ Sonic Shuffle",
+  "checked": "2026-12-01",
   "v": 4
  },
  "dj yoda": {
@@ -6698,6 +6712,13 @@
   "checked": "2026-11-28",
   "v": 4
  },
+ "honeybadger": {
+  "bucket": null,
+  "reason": "3 artists share this name",
+  "act": "Honeybadger",
+  "checked": "2026-12-01",
+  "v": 4
+ },
  "hooray for hollywood": {
   "bucket": null,
   "reason": "not in MusicBrainz",
@@ -7575,8 +7596,8 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Janie's 22nd Birthday Bash",
-  "checked": "2026-10-31",
-  "v": 3
+  "checked": "2026-12-01",
+  "v": 4
  },
  "jarrod dickenson": {
   "mbid": "0ce7a4b7-25d8-4b76-9b19-51cb45434ab0",
@@ -9481,8 +9502,8 @@
   "bucket": null,
   "reason": "10 artists share this name",
   "act": "Memorial",
-  "checked": "2026-10-31",
-  "v": 3
+  "checked": "2026-12-01",
+  "v": 4
  },
  "memory box": {
   "bucket": null,
@@ -10729,6 +10750,24 @@
   "checked": "2026-11-11",
   "v": 4
  },
+ "opus kink": {
+  "mbid": "6f8c8536-2cb7-4dbc-aab9-38ff9ff5c789",
+  "name": "Opus Kink",
+  "genres": [
+   {
+    "name": "post-punk",
+    "count": 1
+   }
+  ],
+  "spotify": "1qDKbZJLaLlsaI7e6mHqm3",
+  "wikidata": "Q124053903",
+  "wd_genres": [],
+  "bucket": null,
+  "reason": "genres unclear",
+  "act": "Opus Kink",
+  "checked": "2026-12-01",
+  "v": 4
+ },
  "oral habit": {
   "mbid": "e4516eb3-9f29-476f-bb62-4f8d981e6f65",
   "name": "Oral Habit",
@@ -10736,7 +10775,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Oral Habit",
-  "checked": "2026-10-31",
+  "checked": "2026-12-01",
   "v": 4
  },
  "orchards": {
@@ -10901,8 +10940,8 @@
   "bucket": null,
   "reason": "2 artists share this name",
   "act": "Parade",
-  "checked": "2026-10-31",
-  "v": 3
+  "checked": "2026-12-01",
+  "v": 4
  },
  "party 4 u": {
   "bucket": null,
@@ -13880,8 +13919,8 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Tchaikovsky’s Fifth",
-  "checked": "2026-10-31",
-  "v": 3
+  "checked": "2026-12-01",
+  "v": 4
  },
  "tchotchke": {
   "bucket": null,
@@ -15373,8 +15412,8 @@
   "bucket": null,
   "reason": "2 artists share this name",
   "act": "The Twang",
-  "checked": "2026-10-31",
-  "v": 3
+  "checked": "2026-12-01",
+  "v": 4
  },
  "the undertones": {
   "bucket": null,
@@ -15861,12 +15900,12 @@
   "mbid": "fbf2a8e1-191c-4b80-8030-26039c43dd32",
   "name": "Too Many Crooks",
   "genres": [],
+  "spotify": "1LxN3FiVqUmWC8zd42YFMp",
   "bucket": null,
   "reason": "no genre tags",
   "act": "Too many Crooks",
-  "checked": "2026-10-31",
-  "v": 4,
-  "spotify": "1LxN3FiVqUmWC8zd42YFMp"
+  "checked": "2026-12-01",
+  "v": 4
  },
  "too many zooz": {
   "mbid": "e44ef539-1ec9-4cb2-bee7-852e84618308",

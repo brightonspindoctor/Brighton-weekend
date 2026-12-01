@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-09-komedia-david-bowie-s-birthday-party-a-daytime-disco-for-the
+ -dame@brightonweekend.co.uk
+DTSTAMP:20270109T000000Z
+DTSTART:20270109T130000Z
+DTEND:20270109T160000Z
+SUMMARY:David Bowie’s Birthday Party! – A Daytime Disco for The Dame
+LOCATION:Komedia\, Brighton
+DESCRIPTION:Tickets: https://komediabrighton.ticketsolve.com/shows/87366976
+ 1/events/128678578\nMore: https://brightonweekend.co.uk/e/2027-01-09-komed
+ ia-david-bowie-s-birthday-party-a-daytime-disco-for-the-dame/
+URL:https://brightonweekend.co.uk/e/2027-01-09-komedia-david-bowie-s-birthd
+ ay-party-a-daytime-disco-for-the-dame/
+END:VEVENT
+END:VCALENDAR

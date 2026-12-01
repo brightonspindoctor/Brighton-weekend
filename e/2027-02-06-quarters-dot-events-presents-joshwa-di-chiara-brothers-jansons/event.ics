@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-06-quarters-dot-events-presents-joshwa-di-chiara-brothers-janso
+ ns@brightonweekend.co.uk
+DTSTAMP:20270206T000000Z
+DTSTART:20270206T230000Z
+DTEND:20270207T040000Z
+SUMMARY:DOT Events Presents Joshwa\, Di Chiara Brothers + Jansons
+LOCATION:Quarters\, Brighton
+DESCRIPTION:Tickets: https://quarters.seetickets.com/event/dot-events-prese
+ nts-joshwa-di-chiara-brothers-jansons/quarters/3761892\nMore: https://brig
+ htonweekend.co.uk/e/2027-02-06-quarters-dot-events-presents-joshwa-di-chia
+ ra-brothers-jansons/
+URL:https://brightonweekend.co.uk/e/2027-02-06-quarters-dot-events-presents
+ -joshwa-di-chiara-brothers-jansons/
+END:VEVENT
+END:VCALENDAR

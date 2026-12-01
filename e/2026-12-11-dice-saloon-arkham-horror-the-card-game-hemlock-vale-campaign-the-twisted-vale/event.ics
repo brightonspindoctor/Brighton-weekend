@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-11-dice-saloon-arkham-horror-the-card-game-hemlock-vale-campaig
+ n-the-twisted-vale@brightonweekend.co.uk
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Arkham Horror The Card Game: Hemlock Vale Campaign - The Twisted Va
+ le
+LOCATION:Dice Saloon\, Brighton
+DESCRIPTION:Tickets: https://dicesaloon.co.uk/products/arkham-horror-the-ca
+ rd-game-hemlock-vale-campaign-the-twisted-vale-11-12\nMore: https://bright
+ onweekend.co.uk/e/2026-12-11-dice-saloon-arkham-horror-the-card-game-hemlo
+ ck-vale-campaign-the-twisted-vale/
+URL:https://brightonweekend.co.uk/e/2026-12-11-dice-saloon-arkham-horror-th
+ e-card-game-hemlock-vale-campaign-the-twisted-vale/
+END:VEVENT
+END:VCALENDAR
