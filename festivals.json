@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30",
-  "range_start": "2026-11-30",
+  "updated": "2026-12-01",
+  "range_start": "2026-12-01",
   "range_end": "2027-12-31",
   "sources": [
     "VisitBrighton",
@@ -402,19 +402,6 @@
       "source": "https://fezzy.uk/search/",
       "detail_url": "https://fezzy.uk/festival/incineration-festival/",
       "official_url": "https://incinerationfest.com/",
-      "dates_from": "official site",
-      "lineup": [
-        "Mayhem",
-        "Left to Die",
-        "Akercocke",
-        "Messa",
-        "Annotations of an Autopsy",
-        "Profanatica",
-        "BAEST",
-        "Underdark",
-        "Tithe"
-      ],
-      "lineup_from": "https://incinerationfest.com/",
       "id": "festival:incineration-festival:2027-05-08",
       "location_display": "Camden, London"
     },
@@ -679,6 +666,19 @@
       "location_display": "West Midlands"
     },
     {
+      "title": "AVA Festival",
+      "date": "2027-05-28",
+      "date_end": "2027-05-29",
+      "location": "Belfast",
+      "category": "Arts & Culture",
+      "ticket_url": "https://avafestival.com/belfast-2027/tickets/",
+      "source": "https://fezzy.uk/search/",
+      "detail_url": "https://fezzy.uk/festival/ava-festival/",
+      "official_url": "https://avafestival.com/",
+      "id": "festival:ava-festival:2027-05-28",
+      "location_display": "Belfast"
+    },
+    {
       "title": "BBC Radio 1's Big Weekend",
       "date": "2027-05-28",
       "date_end": "2027-05-30",
@@ -926,6 +926,19 @@
       "official_url": "https://www.lovesavestheday.org/",
       "id": "festival:love-saves-the-day:2027-05-29",
       "location_display": "Bristol"
+    },
+    {
+      "title": "Neighbourhood Weekender",
+      "date": "2027-05-29",
+      "date_end": "2027-05-30",
+      "location": "Warrington",
+      "category": "Music",
+      "ticket_url": "https://bio.to/NBHDWKND27",
+      "source": "https://fezzy.uk/collections/indie-festivals-uk-2026/",
+      "detail_url": "https://fezzy.uk/festival/neighbourhood-weekender/",
+      "official_url": "https://nbhdweekender.com/",
+      "id": "festival:neighbourhood-weekender:2027-05-29",
+      "location_display": "Warrington"
     },
     {
       "title": "Slam Dunk Festival North",
@@ -1301,7 +1314,6 @@
       "source": "https://fezzy.uk/search/",
       "detail_url": "https://fezzy.uk/festival/north-downs-mountain-festival/",
       "official_url": "https://www.northdownsmountainfestival.com/",
-      "dates_from": "official site",
       "id": "festival:north-downs-mountain-festival:2027-06-11",
       "location_display": "South East"
     },
@@ -1815,6 +1827,19 @@
       "location_display": "Lytham"
     },
     {
+      "title": "Elementary Festival",
+      "date": "2027-07-01",
+      "date_end": "2027-07-05",
+      "location": "Glastonbury",
+      "category": "Music",
+      "ticket_url": "https://buytickets.at/elementaryfestival/2497761",
+      "source": "https://fezzy.uk/search/",
+      "detail_url": "https://fezzy.uk/festival/elementary-festival/",
+      "official_url": "https://elementaryfestival.co.uk/",
+      "id": "festival:elementary-festival:2027-07-01",
+      "location_display": "Glastonbury"
+    },
+    {
       "title": "Folk In A Field",
       "date": "2027-07-01",
       "date_end": "2027-07-04",
@@ -2023,6 +2048,19 @@
       "location_display": "Henley-on-Thames"
     },
     {
+      "title": "Eskfest",
+      "date": "2027-07-08",
+      "date_end": "2027-07-10",
+      "location": "Eskdale",
+      "category": "Arts & Culture",
+      "ticket_url": "https://events.bookitbee.com/esk-fest/eskfest-2027/",
+      "source": "https://fezzy.uk/search/",
+      "detail_url": "https://fezzy.uk/festival/eskfest/",
+      "official_url": "https://eskfest.com/",
+      "id": "festival:eskfest:2027-07-09",
+      "location_display": "Eskdale"
+    },
+    {
       "title": "Mouth of the Tyne Festival",
       "date": "2027-07-08",
       "date_end": "2027-07-11",
@@ -2060,19 +2098,6 @@
       "official_url": "https://elyfolkfestival.co.uk/",
       "id": "festival:ely-folk-festival:2027-07-09",
       "location_display": "Ely"
-    },
-    {
-      "title": "Eskfest",
-      "date": "2027-07-09",
-      "date_end": "2027-07-09",
-      "location": "North West",
-      "category": "Arts & Culture",
-      "ticket_url": "https://eskfest.com/",
-      "source": "https://fezzy.uk/search/",
-      "detail_url": "https://fezzy.uk/festival/eskfest/",
-      "official_url": "https://eskfest.com/",
-      "id": "festival:eskfest:2027-07-09",
-      "location_display": "North West"
     },
     {
       "title": "Fi.Fest",
@@ -2240,7 +2265,6 @@
       "source": "https://fezzy.uk/search/",
       "detail_url": "https://fezzy.uk/festival/samadhi-fest/",
       "official_url": "https://www.samadhi.org.uk/event/samadhi-fest-2027/",
-      "dates_from": "official site",
       "id": "festival:samadhi-fest:2027-07-10",
       "location_display": "West Midlands"
     },
@@ -2295,6 +2319,19 @@
       "official_url": "https://www.hebceltfest.com/",
       "id": "festival:hebcelt-festival:2027-07-14",
       "location_display": "Stornoway"
+    },
+    {
+      "title": "Big Love Festival",
+      "date": "2027-07-15",
+      "date_end": "2027-07-18",
+      "location": "Usk",
+      "category": "Family",
+      "ticket_url": "https://tickets.biglovefestival.co.uk/events/biglove/2337237",
+      "source": "https://fezzy.uk/search/",
+      "detail_url": "https://fezzy.uk/festival/big-love-festival/",
+      "official_url": "https://biglovefestival.co.uk/",
+      "id": "festival:big-love-festival:2027-07-15",
+      "location_display": "Usk"
     },
     {
       "title": "Goodwood Festival of Speed",
@@ -3238,6 +3275,19 @@
       "location_display": "North West"
     },
     {
+      "title": "Houghton Festival",
+      "date": "2027-08-05",
+      "date_end": "2027-08-08",
+      "location": "King's Lynn",
+      "category": "Arts & Culture",
+      "ticket_url": "https://houghtonfestival.co.uk/",
+      "source": "https://fezzy.uk/search/",
+      "detail_url": "https://fezzy.uk/festival/houghton-festival/",
+      "official_url": "https://houghtonfestival.co.uk/",
+      "id": "festival:houghton-festival:2027-08-05",
+      "location_display": "King's Lynn"
+    },
+    {
       "title": "Rebellion Festival",
       "date": "2027-08-05",
       "date_end": "2027-08-08",
@@ -3567,14 +3617,14 @@
       "title": "ArcTanGent",
       "date": "2027-08-18",
       "date_end": "2027-08-21",
-      "location": "Compton Martin",
-      "category": "Arts & Culture",
+      "location": "Moreton-in-Marsh",
+      "category": "Other",
       "ticket_url": "https://buytickets.at/arctangent/2263452/r/webticketpage",
       "source": "https://fezzy.uk/search/",
       "detail_url": "https://fezzy.uk/festival/arctangent/",
       "official_url": "https://arctangent.co.uk/",
       "id": "festival:arctangent:2027-08-18",
-      "location_display": "Compton Martin"
+      "location_display": "Moreton-in-Marsh"
     },
     {
       "title": "110 Above Festival",
@@ -4212,6 +4262,7 @@
       "source": "https://fezzy.uk/search/",
       "detail_url": "https://fezzy.uk/festival/stormin-the-castle/",
       "official_url": "https://www.storminthecastle.co.uk/",
+      "dates_from": "official site",
       "id": "festival:stormin-the-castle:2027-09-03",
       "location_display": "Witton le Wear"
     },
