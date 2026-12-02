@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-13-a-l-p-h-a-b-e-t-the-virgin-vinyls@brightonweekend.co.uk
+DTSTAMP:20270213T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:The Virgin Vinyls
+LOCATION:A L P H A B E T\, Brighton
+DESCRIPTION:Tickets: https://link.dice.fm/k7ba0dab1c8f?dice_id=k7ba0dab1c8f
+ \nMore: https://brightonweekend.co.uk/e/2027-02-13-a-l-p-h-a-b-e-t-the-vir
+ gin-vinyls/
+URL:https://brightonweekend.co.uk/e/2027-02-13-a-l-p-h-a-b-e-t-the-virgin-v
+ inyls/
+END:VEVENT
+END:VCALENDAR

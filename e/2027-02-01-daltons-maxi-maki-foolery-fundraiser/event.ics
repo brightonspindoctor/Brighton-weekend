@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-01-daltons-maxi-maki-foolery-fundraiser@brightonweekend.co.uk
+DTSTAMP:20270201T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Maxi Maki Foolery Fundraiser
+LOCATION:Daltons\, Brighton
+DESCRIPTION:Tickets: https://www.eventbrite.co.uk/e/maxi-maki-foolery-fundr
+ aiser-tickets-2005654272921?aff=ebdsshother&utm_share_source=listing_andro
+ id&sg=21ca15c29a523d39c900872e02e9b339a04918cc5b30ac8535432e87fd2917644a06
+ a8bdc8da32efa43f9bdf94b35002c68d9d693fb111650d04a3ea28d7dcb6d61b495c177d43
+ 982ad03416f09f&utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbc
+ lid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAacjj-Gy
+ bOAKCyuX5TlS11IFmkjsZ0nBS34qQ7Q6CWuTbLo0Bt5vxuyg1D-y3Q_aem_tBdsNJmTVwrOykN
+ G3wCUhA\nMore: https://brightonweekend.co.uk/e/2027-02-01-daltons-maxi-mak
+ i-foolery-fundraiser/
+URL:https://brightonweekend.co.uk/e/2027-02-01-daltons-maxi-maki-foolery-fu
+ ndraiser/
+END:VEVENT
+END:VCALENDAR

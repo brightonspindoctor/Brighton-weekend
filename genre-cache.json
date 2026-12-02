@@ -135,6 +135,13 @@
   "checked": "2026-10-11",
   "v": 2
  },
+ "a christmas at folklore": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "A Christmas at Folklore",
+  "checked": "2026-12-02",
+  "v": 4
+ },
  "a different thread": {
   "mbid": "7b3c9f6b-4566-4136-9b2e-e818da624e6a",
   "name": "A Different Thread",
@@ -503,6 +510,17 @@
   "v": 4,
   "spotify": "65vqyT3OjG2zvb3cO1s44j"
  },
+ "alien chicks": {
+  "mbid": "61f22fec-c4fc-4e2a-8bb9-b9d0a04864ab",
+  "name": "Alien Chicks",
+  "genres": [],
+  "spotify": "1V2a5Mkw4VP93kP1vrB4T4",
+  "bucket": null,
+  "reason": "no genre tags",
+  "act": "Alien Chicks",
+  "checked": "2026-12-02",
+  "v": 4
+ },
  "alison moyet": {
   "mbid": "79feb79b-8f0d-4306-b30a-e28bd88c9323",
   "name": "Alison Moyet",
@@ -564,6 +582,13 @@
   "reason": "tagged",
   "act": "Alison Moyet",
   "checked": "2026-10-06"
+ },
+ "all creatures great and sussex": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "All Creatures Great & Sussex",
+  "checked": "2026-12-02",
+  "v": 4
  },
  "alpesh chauhan conducts schumann": {
   "bucket": null,
@@ -1164,6 +1189,47 @@
   "act": "Beethoven 9",
   "checked": "2026-10-18",
   "v": 3
+ },
+ "begonia": {
+  "mbid": "78ead170-8e4f-4496-96c6-9814b095e7d9",
+  "name": "Begonia",
+  "genres": [
+   {
+    "name": "art pop",
+    "count": 1
+   },
+   {
+    "name": "chamber pop",
+    "count": 1
+   },
+   {
+    "name": "folk pop",
+    "count": 1
+   },
+   {
+    "name": "indie pop",
+    "count": 1
+   },
+   {
+    "name": "pop",
+    "count": 1
+   },
+   {
+    "name": "pop soul",
+    "count": 1
+   },
+   {
+    "name": "synth-pop",
+    "count": 1
+   }
+  ],
+  "spotify": "4imuw38jkxPpTDqeMZDZD6",
+  "wikidata": "Q96741688",
+  "bucket": "Pop",
+  "reason": "tagged",
+  "act": "Begonia",
+  "checked": "2026-12-02",
+  "v": 4
  },
  "bel cobain": {
   "mbid": "633ffe0d-e749-4810-a35c-475b21348711",
@@ -2022,6 +2088,30 @@
   "checked": "2026-10-13",
   "v": 3
  },
+ "brian jonestown massacre": {
+  "mbid": "381e8434-109a-439c-8acc-5d328359f2e0",
+  "name": "The Brian Jonestown Massacre",
+  "genres": [
+   {
+    "name": "neo-psychedelia",
+    "count": 2
+   },
+   {
+    "name": "psychedelic rock",
+    "count": 1
+   }
+  ],
+  "spotify": "30uiS1n3uIGXJEYFR1GVDy",
+  "wikidata": "Q1637693",
+  "wd_genres": [
+   "psychedelic rock"
+  ],
+  "bucket": "Indie & Rock",
+  "reason": "tagged",
+  "act": "Brian Jonestown Massacre",
+  "checked": "2026-12-02",
+  "v": 4
+ },
  "brian sex house orchestra": {
   "bucket": null,
   "reason": "not in MusicBrainz",
@@ -2034,6 +2124,13 @@
   "reason": "not in MusicBrainz",
   "act": "Bright Soul Gospel Choir Live Performance",
   "checked": "2026-11-16",
+  "v": 4
+ },
+ "brightn sleazy fest 3": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Bright'n Sleazy Fest 3",
+  "checked": "2026-12-02",
   "v": 4
  },
  "brighton beach boys": {
@@ -2499,6 +2596,20 @@
   "reason": "2 artists share this name",
   "act": "Cassia",
   "checked": "2026-11-11",
+  "v": 4
+ },
+ "castration movie 3": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Castration Movie 3",
+  "checked": "2026-12-02",
+  "v": 4
+ },
+ "castration movie 3 5": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Castration Movie 3/5",
+  "checked": "2026-12-02",
   "v": 4
  },
  "catbandcat": {
@@ -3358,8 +3469,8 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Daltons Bar",
-  "checked": "2026-10-22",
-  "v": 3
+  "checked": "2026-12-02",
+  "v": 4
  },
  "damian lewis": {
   "mbid": "ef22aaa0-159a-4e1d-8512-cf49601c341f",
@@ -3430,7 +3541,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Dara Dubh",
-  "checked": "2026-10-31",
+  "checked": "2026-12-02",
   "v": 4
  },
  "dargz": {
@@ -4096,6 +4207,20 @@
   "checked": "2026-11-18",
   "v": 4
  },
+ "din donkee": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "DIN Donkee",
+  "checked": "2026-12-02",
+  "v": 4
+ },
+ "din donkee apricitator": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "DIN Donkee, Apricitator",
+  "checked": "2026-12-02",
+  "v": 4
+ },
  "dinosaur pile up": {
   "mbid": "b7023072-3a8c-4efc-bfd3-c117185f3b66",
   "name": "Dinosaur Pile‐Up",
@@ -4241,6 +4366,13 @@
   "reason": "not in MusicBrainz",
   "act": "Dominik Diamond Sings The Video Games",
   "checked": "2026-11-19",
+  "v": 4
+ },
+ "donkee and friends": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Donkee and friends",
+  "checked": "2026-12-02",
   "v": 4
  },
  "dont tell": {
@@ -4902,6 +5034,46 @@
   "checked": "2026-11-16",
   "v": 4
  },
+ "fat freddys drop": {
+  "mbid": "d451395a-f768-432e-bb70-d38c32baf4cb",
+  "name": "Fat Freddy’s Drop",
+  "genres": [
+   {
+    "name": "acid jazz",
+    "count": 1
+   },
+   {
+    "name": "downtempo",
+    "count": 3
+   },
+   {
+    "name": "dub",
+    "count": 5
+   },
+   {
+    "name": "electronic",
+    "count": 1
+   },
+   {
+    "name": "reggae",
+    "count": 4
+   },
+   {
+    "name": "soul",
+    "count": 4
+   }
+  ],
+  "spotify": "32lo0J8u6KZJTwBOIBrdYS",
+  "wikidata": "Q1246729",
+  "wd_genres": [
+   "dub music"
+  ],
+  "bucket": null,
+  "reason": "genres unclear",
+  "act": "Fat Freddy’s Drop",
+  "checked": "2026-12-02",
+  "v": 4
+ },
  "fat lloyd": {
   "bucket": null,
   "reason": "not in MusicBrainz",
@@ -5208,6 +5380,37 @@
   "checked": "2026-11-11",
   "v": 4
  },
+ "fomies": {
+  "mbid": "d065eef7-3541-4d76-b54b-6ba15cba1554",
+  "name": "Fomies",
+  "genres": [
+   {
+    "name": "garage rock",
+    "count": 1
+   },
+   {
+    "name": "psychedelic rock",
+    "count": 1
+   },
+   {
+    "name": "punk",
+    "count": 1
+   },
+   {
+    "name": "rock",
+    "count": 1
+   },
+   {
+    "name": "stoner rock",
+    "count": 1
+   }
+  ],
+  "bucket": "Indie & Rock",
+  "reason": "tagged",
+  "act": "Fomies",
+  "checked": "2026-12-02",
+  "v": 4
+ },
  "fontaines d c": {
   "mbid": "fd87acc7-e0a0-4a45-bc2a-d2ab5c10be68",
   "name": "Fontaines D.C.",
@@ -5253,6 +5456,13 @@
   "reason": "not in MusicBrainz",
   "act": "Forever Nu",
   "checked": "2026-11-11",
+  "v": 4
+ },
+ "forever springsteen": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Forever Springsteen",
+  "checked": "2026-12-02",
   "v": 4
  },
  "formal sppeedwear": {
@@ -5673,8 +5883,8 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Getting to Brighton Dome",
-  "checked": "2026-10-31",
-  "v": 3
+  "checked": "2026-12-02",
+  "v": 4
  },
  "ghost patterns": {
   "mbid": "fde7067d-aabd-44c9-a703-a36d70662603",
@@ -5876,6 +6086,13 @@
   "act": "Gloomy Sunday 6",
   "checked": "2026-10-16",
   "v": 3
+ },
+ "glossolalia": {
+  "bucket": null,
+  "reason": "2 artists share this name",
+  "act": "Glossolalia",
+  "checked": "2026-12-02",
+  "v": 4
  },
  "go your own way": {
   "mbid": "6579d915-1c03-4330-b8ac-3a56a910af6b",
@@ -6205,6 +6422,13 @@
   "act": "GROUNDWORK 002",
   "checked": "2026-10-06"
  },
+ "gsp fundraiser": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "GSP Fundraiser",
+  "checked": "2026-12-02",
+  "v": 4
+ },
  "guana batz": {
   "mbid": "b250533d-2823-4f5d-81a6-615eaf1bf170",
   "name": "Guana Batz",
@@ -6385,6 +6609,13 @@
   "reason": "genres unclear",
   "act": "Hang Massive",
   "checked": "2026-11-22",
+  "v": 4
+ },
+ "hanne de backers gabbro in gabbro": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Hanne De Backer’s Gabbro in Gabbro",
+  "checked": "2026-12-02",
   "v": 4
  },
  "hans moretti": {
@@ -6603,6 +6834,13 @@
   "act": "Hill Collective",
   "checked": "2026-10-11",
   "v": 2
+ },
+ "hiraeth folk festival": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Hiraeth Folk Festival",
+  "checked": "2026-12-02",
+  "v": 4
  },
  "hiraeth presents": {
   "bucket": null,
@@ -7090,6 +7328,16 @@
   "act": "ILA +more tba",
   "checked": "2026-10-28",
   "v": 3
+ },
+ "in other words": {
+  "mbid": "2c6fd08c-0f2b-4795-ae70-3d78214e965c",
+  "name": "In Other Words",
+  "genres": [],
+  "bucket": null,
+  "reason": "no genre tags",
+  "act": "In Other Words",
+  "checked": "2026-12-02",
+  "v": 4
  },
  "in other words poetry night": {
   "bucket": null,
@@ -7836,6 +8084,13 @@
   "checked": "2026-11-13",
   "v": 4
  },
+ "joes academy of music brighton christmas show": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Joe's Academy of Music Brighton- Christmas Show",
+  "checked": "2026-12-02",
+  "v": 4
+ },
  "john adams": {
   "bucket": null,
   "reason": "18 artists share this name",
@@ -8044,6 +8299,30 @@
   "reason": "tagged",
   "act": "Josienne Clarke",
   "checked": "2026-11-21",
+  "v": 4
+ },
+ "joyeria": {
+  "mbid": "40a88d5a-274a-4210-8e21-4af69885a0de",
+  "name": "Joyeria",
+  "genres": [
+   {
+    "name": "alternative rock",
+    "count": 1
+   },
+   {
+    "name": "indie rock",
+    "count": 1
+   },
+   {
+    "name": "post-rock",
+    "count": 1
+   }
+  ],
+  "spotify": "4mECc7MwRyuIDdZdXRi5SB",
+  "bucket": "Indie & Rock",
+  "reason": "tagged",
+  "act": "Joyeria",
+  "checked": "2026-12-02",
   "v": 4
  },
  "jumpers for goalposts": {
@@ -8734,8 +9013,8 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Lava Elastic",
-  "checked": "2026-10-22",
-  "v": 3
+  "checked": "2026-12-02",
+  "v": 4
  },
  "lavander": {
   "bucket": null,
@@ -8931,6 +9210,16 @@
   "act": "Liam Cromby",
   "checked": "2026-10-07"
  },
+ "lias saoudi": {
+  "mbid": "5afb8a7f-b88d-4bed-a3b2-9b5bafea9e3f",
+  "name": "Lias Saoudi",
+  "genres": [],
+  "bucket": null,
+  "reason": "no genre tags",
+  "act": "Lias Saoudi",
+  "checked": "2026-12-02",
+  "v": 4
+ },
  "liberation": {
   "bucket": null,
   "reason": "14 artists share this name",
@@ -9119,6 +9408,13 @@
   "reason": "no genre tags",
   "act": "Low Steppa",
   "checked": "2026-11-19",
+  "v": 4
+ },
+ "lucy darling": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Lucy Darling",
+  "checked": "2026-12-02",
   "v": 4
  },
  "lukas and frank": {
@@ -9457,6 +9753,13 @@
   "reason": "2 artists share this name",
   "act": "Max White",
   "checked": "2026-11-28",
+  "v": 4
+ },
+ "maxi maki foolery fundraiser": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Maxi Maki Foolery Fundraiser",
+  "checked": "2026-12-02",
   "v": 4
  },
  "meat loaf by candlelight": {
@@ -10573,6 +10876,13 @@
   "checked": "2026-11-11",
   "v": 4
  },
+ "noite brasileira": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Noite Brasileira",
+  "checked": "2026-12-02",
+  "v": 4
+ },
  "northcote": {
   "mbid": "a7fc0b6e-82af-466d-b703-ef6b60703473",
   "name": "Northcote",
@@ -10948,6 +11258,20 @@
   "reason": "not in MusicBrainz",
   "act": "party 4 u",
   "checked": "2026-10-06"
+ },
+ "patterns": {
+  "bucket": null,
+  "reason": "5 artists share this name",
+  "act": "Patterns",
+  "checked": "2026-12-02",
+  "v": 4
+ },
+ "patterns x pommys": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Patterns x Pommys",
+  "checked": "2026-12-02",
+  "v": 4
  },
  "paul heaton": {
   "mbid": "ed652e25-7d55-42b3-a81c-cf31c6138d88",
@@ -12310,6 +12634,13 @@
   "reason": "2 artists share this name",
   "act": "Savanah",
   "checked": "2026-11-28",
+  "v": 4
+ },
+ "saxshop xmas xtravaganza": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Saxshop Xmas Xtravaganza",
+  "checked": "2026-12-02",
   "v": 4
  },
  "scared little toaster": {
@@ -14261,6 +14592,13 @@
   "checked": "2026-11-11",
   "v": 4
  },
+ "the butchers band shakin off the blues": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "THE BUTCHERS BAND Shakin’ off the Blues",
+  "checked": "2026-12-02",
+  "v": 4
+ },
  "the chicago blues brothers": {
   "mbid": "e61757fb-54fb-461b-a64f-669e87c39559",
   "name": "The Chicago Blues Brothers",
@@ -15427,6 +15765,13 @@
   "reason": "2 artists share this name",
   "act": "The Velveteers",
   "checked": "2026-11-11",
+  "v": 4
+ },
+ "the virgin vinyls": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "The Virgin Vinyls",
+  "checked": "2026-12-02",
   "v": 4
  },
  "the wameki": {

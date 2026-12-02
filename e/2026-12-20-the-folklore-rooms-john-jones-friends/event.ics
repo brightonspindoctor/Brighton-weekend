@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-20-the-folklore-rooms-john-jones-friends@brightonweekend.co.uk
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:John Jones & Friends
+LOCATION:The Folklore Rooms\, Brighton
+DESCRIPTION:Tickets: https://www.fatsoma.com/e/11197lku/john-jones-friends-
+ at-christmastime?utm_source=ig&utm_medium=social&utm_content=link_in_bio&f
+ bclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAaf4p2
+ Dxl7kaa87gDR5NyfOk9slYdQ5G2tf3DrPEwrdTefmqbQOGZmdat0_H9A_aem_ulPxLRNvnbRK-
+ kIaXrv1DA\nMore: https://brightonweekend.co.uk/e/2026-12-20-the-folklore-r
+ ooms-john-jones-friends/
+URL:https://brightonweekend.co.uk/e/2026-12-20-the-folklore-rooms-john-jone
+ s-friends/
+END:VEVENT
+END:VCALENDAR

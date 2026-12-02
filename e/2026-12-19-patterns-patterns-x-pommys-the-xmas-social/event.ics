@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-19-patterns-patterns-x-pommys-the-xmas-social@brightonweekend.c
+ o.uk
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Patterns x Pommys: The Xmas Social
+LOCATION:Patterns\, Brighton
+DESCRIPTION:Tickets: https://dice.fm/event/6b09b292f6e7880001204cae\nMore: 
+ https://brightonweekend.co.uk/e/2026-12-19-patterns-patterns-x-pommys-the-
+ xmas-social/
+URL:https://brightonweekend.co.uk/e/2026-12-19-patterns-patterns-x-pommys-t
+ he-xmas-social/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-06-the-prince-albert-begonia-support@brightonweekend.co.uk
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Begonia + support
+LOCATION:The Prince Albert\, Brighton
+DESCRIPTION:Tickets: https://www.seetickets.com/event/begonia/the-prince-al
+ bert/3750838?aff=id1google&src=googleadmusic&inf=googleadmusic&utm_source=
+ google&utm_medium=cpc&utm_campaign=ar_Dance%20And%20Clubs_event_channable&
+ utm_agid=208864298864&utm_term=begonia%20brighton&creative=831373273355&de
+ vice=c&placement=&gad_source=1&gad_campaignid=22744915884&gbraid=0AAAAA_PL
+ tjXYY2dUtSQdjVey6TSoYODMa&gclid=Cj0KCQiA_bnYBhDcARIsANd3ZIpQZikwrd3NwQI29O
+ MIrGhkbpHo3BSGZ7HzG57pGI26CbyA4UYqe2kaAq4mEALw_wcB\nMore: https://brighton
+ weekend.co.uk/e/2027-04-06-the-prince-albert-begonia-support/
+URL:https://brightonweekend.co.uk/e/2027-04-06-the-prince-albert-begonia-su
+ pport/
+END:VEVENT
+END:VCALENDAR

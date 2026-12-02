@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-11-resident-lias-saoudi-readings-acoustic-set-signing@brightonw
+ eekend.co.uk
+DTSTAMP:20270211T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Lias Saoudi: Readings & Acoustic Set + Signing
+LOCATION:Resident\, Brighton
+DESCRIPTION:Tickets: https://dice.fm/event/6b056dc230b05900016bde7e\nMore: 
+ https://brightonweekend.co.uk/e/2027-02-11-resident-lias-saoudi-readings-a
+ coustic-set-signing/
+URL:https://brightonweekend.co.uk/e/2027-02-11-resident-lias-saoudi-reading
+ s-acoustic-set-signing/
+END:VEVENT
+END:VCALENDAR

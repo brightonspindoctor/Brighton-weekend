@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-29-concorde-2-brian-jonestown-massacre@brightonweekend.co.uk
+DTSTAMP:20270429T000000Z
+DTSTART:20270429T183000Z
+DTEND:20270429T213000Z
+SUMMARY:Brian Jonestown Massacre
+LOCATION:Concorde 2\, Brighton
+DESCRIPTION:Tickets: https://www.axs.com/uk/events/1723866/brian-jonestown-
+ massacre-tickets\nMore: https://brightonweekend.co.uk/e/2027-04-29-concord
+ e-2-brian-jonestown-massacre/
+URL:https://brightonweekend.co.uk/e/2027-04-29-concorde-2-brian-jonestown-m
+ assacre/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-31-theatre-royal-brighton-the-magic-of-motown@brightonweekend.c
+ o.uk
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:The Magic of Motown
+LOCATION:Theatre Royal Brighton\, Brighton
+DESCRIPTION:Tickets: https://www.atgtickets.com/shows/the-magic-of-motown/t
+ heatre-royal-brighton/calendar/\nMore: https://brightonweekend.co.uk/e/202
+ 7-01-31-theatre-royal-brighton-the-magic-of-motown/
+URL:https://brightonweekend.co.uk/e/2027-01-31-theatre-royal-brighton-the-m
+ agic-of-motown/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-11-the-brunswick-the-eastfield-quintet@brightonweekend.co.uk
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:The Eastfield Quintet
+LOCATION:The Brunswick\, Brighton
+DESCRIPTION:Tickets: https://www.brunswickpub.co.uk/event-details/the-eastf
+ ield-quintet-1\nMore: https://brightonweekend.co.uk/e/2026-12-11-the-bruns
+ wick-the-eastfield-quintet/
+URL:https://brightonweekend.co.uk/e/2026-12-11-the-brunswick-the-eastfield-
+ quintet/
+END:VEVENT
+END:VCALENDAR

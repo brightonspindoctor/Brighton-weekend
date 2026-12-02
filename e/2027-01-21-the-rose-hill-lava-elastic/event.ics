@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-21-the-rose-hill-lava-elastic@brightonweekend.co.uk
+DTSTAMP:20270121T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Lava Elastic
+LOCATION:The Rose Hill\, Brighton
+DESCRIPTION:Tickets: https://therosehill.co.uk/event/lava-elastic/\nMore: h
+ ttps://brightonweekend.co.uk/e/2027-01-21-the-rose-hill-lava-elastic/
+URL:https://brightonweekend.co.uk/e/2027-01-21-the-rose-hill-lava-elastic/
+END:VEVENT
+END:VCALENDAR

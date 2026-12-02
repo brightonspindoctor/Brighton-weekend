@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-31-the-rose-hill-new-years-eve-2026-training-for-27@brightonwee
+ kend.co.uk
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:New Years Eve 2026 – Training for 27
+LOCATION:The Rose Hill\, Brighton
+DESCRIPTION:Tickets: https://therosehill.co.uk/event/new-years-eve-2026-tra
+ ining-for-27/\nMore: https://brightonweekend.co.uk/e/2026-12-31-the-rose-h
+ ill-new-years-eve-2026-training-for-27/
+URL:https://brightonweekend.co.uk/e/2026-12-31-the-rose-hill-new-years-eve-
+ 2026-training-for-27/
+END:VEVENT
+END:VCALENDAR

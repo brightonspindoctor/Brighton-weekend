@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-12-brighton-dome-lucy-darling-simply-darling@brightonweekend.co
+ .uk
+DTSTAMP:20270512T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:Lucy Darling: Simply Darling
+LOCATION:Brighton Dome\, Brighton
+DESCRIPTION:Tickets: https://brightondome.org/whats-on/#genre=85&calendar=f
+ alse\,false&top_filter=all&page=4&view=list\nMore: https://brightonweekend
+ .co.uk/e/2027-05-12-brighton-dome-lucy-darling-simply-darling/
+URL:https://brightonweekend.co.uk/e/2027-05-12-brighton-dome-lucy-darling-s
+ imply-darling/
+END:VEVENT
+END:VCALENDAR

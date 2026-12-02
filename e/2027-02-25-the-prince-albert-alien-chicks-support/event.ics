@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-25-the-prince-albert-alien-chicks-support@brightonweekend.co.uk
+DTSTAMP:20270225T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Alien Chicks + support
+LOCATION:The Prince Albert\, Brighton
+DESCRIPTION:Tickets: https://www.seetickets.com/event/alien-chicks/the-prin
+ ce-albert/3727460\nMore: https://brightonweekend.co.uk/e/2027-02-25-the-pr
+ ince-albert-alien-chicks-support/
+URL:https://brightonweekend.co.uk/e/2027-02-25-the-prince-albert-alien-chic
+ ks-support/
+END:VEVENT
+END:VCALENDAR

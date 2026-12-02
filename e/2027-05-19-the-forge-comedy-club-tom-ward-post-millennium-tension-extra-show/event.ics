@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-19-the-forge-comedy-club-tom-ward-post-millennium-tension-extra
+ -show@brightonweekend.co.uk
+DTSTAMP:20270519T000000Z
+DTSTART:20270519T190000Z
+DTEND:20270519T203000Z
+SUMMARY:Tom Ward: Post-millennium Tension
+LOCATION:The Forge Comedy Club\, Brighton
+DESCRIPTION:Tickets: https://www.eventbrite.co.uk/e/tom-ward-post-millenniu
+ m-tension-extra-show-tickets-2005535858741\nMore: https://brightonweekend.
+ co.uk/e/2027-05-19-the-forge-comedy-club-tom-ward-post-millennium-tension-
+ extra-show/
+URL:https://brightonweekend.co.uk/e/2027-05-19-the-forge-comedy-club-tom-wa
+ rd-post-millennium-tension-extra-show/
+END:VEVENT
+END:VCALENDAR

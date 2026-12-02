@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-18-the-folklore-rooms-a-christmas-at-folklore@brightonweekend.c
+ o.uk
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:A Christmas at Folklore
+LOCATION:The Folklore Rooms\, Brighton
+DESCRIPTION:Tickets: https://www.seetickets.com/event/a-christmas-at-folklo
+ re-tabi-gervis-jukebx-fari/the-folklore-rooms/3763376\nMore: https://brigh
+ tonweekend.co.uk/e/2026-12-18-the-folklore-rooms-a-christmas-at-folklore/
+URL:https://brightonweekend.co.uk/e/2026-12-18-the-folklore-rooms-a-christm
+ as-at-folklore/
+END:VEVENT
+END:VCALENDAR

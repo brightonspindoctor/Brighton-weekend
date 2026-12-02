@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-27-brighton-centre-brighton-tattoo-convention@brightonweekend.c
+ o.uk
+DTSTAMP:20270227T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Brighton Tattoo Convention
+LOCATION:Brighton Centre\, Brighton
+DESCRIPTION:Tickets: https://brightoncentre.co.uk/whats-on/2027/brighton-ta
+ ttoo-convention/\nMore: https://brightonweekend.co.uk/e/2027-02-27-brighto
+ n-centre-brighton-tattoo-convention/
+URL:https://brightonweekend.co.uk/e/2027-02-27-brighton-centre-brighton-tat
+ too-convention/
+END:VEVENT
+END:VCALENDAR

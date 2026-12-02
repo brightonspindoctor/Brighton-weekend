@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-03-the-brunswick-hiraeth-folk-festival@brightonweekend.co.uk
+DTSTAMP:20270403T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Hiraeth Folk Festival
+LOCATION:The Brunswick\, Brighton
+DESCRIPTION:Tickets: https://www.brunswickpub.co.uk/event-details/hiraeth-f
+ olk-festival\nMore: https://brightonweekend.co.uk/e/2027-04-03-the-brunswi
+ ck-hiraeth-folk-festival/
+URL:https://brightonweekend.co.uk/e/2027-04-03-the-brunswick-hiraeth-folk-f
+ estival/
+END:VEVENT
+END:VCALENDAR

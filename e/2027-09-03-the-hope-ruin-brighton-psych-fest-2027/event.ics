@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-03-the-hope-ruin-brighton-psych-fest-2027@brightonweekend.co.uk
+DTSTAMP:20270903T000000Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+SUMMARY:Brighton Psych Fest 2027
+LOCATION:The Hope & Ruin\, Brighton
+DESCRIPTION:Tickets: https://www.hope.pub/event/brighton-psych-fest-2027/\n
+ More: https://brightonweekend.co.uk/e/2027-09-03-the-hope-ruin-brighton-ps
+ ych-fest-2027/
+URL:https://brightonweekend.co.uk/e/2027-09-03-the-hope-ruin-brighton-psych
+ -fest-2027/
+END:VEVENT
+END:VCALENDAR

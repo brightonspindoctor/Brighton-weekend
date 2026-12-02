@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-12-the-brunswick-saxshop-xmas-xtravaganza@brightonweekend.co.uk
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Saxshop Xmas Xtravaganza
+LOCATION:The Brunswick\, Brighton
+DESCRIPTION:Tickets: https://www.brunswickpub.co.uk/event-details/saxshop-x
+ mas-xtravaganza\nMore: https://brightonweekend.co.uk/e/2026-12-12-the-brun
+ swick-saxshop-xmas-xtravaganza/
+URL:https://brightonweekend.co.uk/e/2026-12-12-the-brunswick-saxshop-xmas-x
+ travaganza/
+END:VEVENT
+END:VCALENDAR

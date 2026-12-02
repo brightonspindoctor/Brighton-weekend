@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-21-the-hope-ruin-fomies@brightonweekend.co.uk
+DTSTAMP:20270421T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:Fomies
+LOCATION:The Hope & Ruin\, Brighton
+DESCRIPTION:Tickets: https://www.fatsoma.com/e/xqu3djzm/fomies\nMore: https
+ ://brightonweekend.co.uk/e/2027-04-21-the-hope-ruin-fomies/
+URL:https://brightonweekend.co.uk/e/2027-04-21-the-hope-ruin-fomies/
+END:VEVENT
+END:VCALENDAR

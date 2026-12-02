@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-22-the-brunswick-the-butchers-band-shakin-off-the-blues@brighto
+ nweekend.co.uk
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:THE BUTCHERS BAND Shakin’ off the Blues
+LOCATION:The Brunswick\, Brighton
+DESCRIPTION:Tickets: https://www.brunswickpub.co.uk/event-details/the-butch
+ ers-band-shakin-off-the-blues\nMore: https://brightonweekend.co.uk/e/2027-
+ 01-22-the-brunswick-the-butchers-band-shakin-off-the-blues/
+URL:https://brightonweekend.co.uk/e/2027-01-22-the-brunswick-the-butchers-b
+ and-shakin-off-the-blues/
+END:VEVENT
+END:VCALENDAR

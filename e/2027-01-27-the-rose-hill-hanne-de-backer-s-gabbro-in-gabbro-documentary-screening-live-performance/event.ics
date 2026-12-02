@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-27-the-rose-hill-hanne-de-backer-s-gabbro-in-gabbro-documentary
+ -screening-live-performance@brightonweekend.co.uk
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Hanne De Backer’s Gabbro in Gabbro: documentary screening + live 
+ performance
+LOCATION:The Rose Hill\, Brighton
+DESCRIPTION:Tickets: https://therosehill.co.uk/event/hanne-de-backers-gabbr
+ o-in-gabbro-documentary-screening-live-performance/\nMore: https://brighto
+ nweekend.co.uk/e/2027-01-27-the-rose-hill-hanne-de-backer-s-gabbro-in-gabb
+ ro-documentary-screening-live-performance/
+URL:https://brightonweekend.co.uk/e/2027-01-27-the-rose-hill-hanne-de-backe
+ r-s-gabbro-in-gabbro-documentary-screening-live-performance/
+END:VEVENT
+END:VCALENDAR

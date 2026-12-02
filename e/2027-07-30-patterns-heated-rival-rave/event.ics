@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-30-patterns-heated-rival-rave@brightonweekend.co.uk
+DTSTAMP:20270730T000000Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:Heated Rival Rave
+LOCATION:Patterns\, Brighton
+DESCRIPTION:Tickets: https://dice.fm/event/6afdd40f60786b0001efa456\nMore: 
+ https://brightonweekend.co.uk/e/2027-07-30-patterns-heated-rival-rave/
+URL:https://brightonweekend.co.uk/e/2027-07-30-patterns-heated-rival-rave/
+END:VEVENT
+END:VCALENDAR
