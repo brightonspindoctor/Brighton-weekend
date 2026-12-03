@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-13-komedia-bring-your-own-baby-comedy-brighton@brightonweekend.
+ co.uk
+DTSTAMP:20270413T000000Z
+DTSTART:20270413T110000Z
+DTEND:20270413T140000Z
+SUMMARY:Bring Your Own Baby Comedy Brighton
+LOCATION:Komedia\, Brighton
+DESCRIPTION:Tickets: https://www.komedia.co.uk/shows/bring-your-own-baby-co
+ medy-brighton/?eid=21908\nMore: https://brightonweekend.co.uk/e/2027-04-13
+ -komedia-bring-your-own-baby-comedy-brighton/
+URL:https://brightonweekend.co.uk/e/2027-04-13-komedia-bring-your-own-baby-
+ comedy-brighton/
+END:VEVENT
+END:VCALENDAR

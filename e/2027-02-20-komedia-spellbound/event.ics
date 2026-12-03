@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-20-komedia-spellbound@brightonweekend.co.uk
+DTSTAMP:20270220T000000Z
+DTSTART:20270220T210000Z
+DTEND:20270221T000000Z
+SUMMARY:Spellbound
+LOCATION:Komedia\, Brighton
+DESCRIPTION:Tickets: https://komediabrighton.ticketsolve.com/shows/702647/e
+ vents/128678738\nMore: https://brightonweekend.co.uk/e/2027-02-20-komedia-
+ spellbound/
+URL:https://brightonweekend.co.uk/e/2027-02-20-komedia-spellbound/
+END:VEVENT
+END:VCALENDAR

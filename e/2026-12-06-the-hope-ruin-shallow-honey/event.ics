@@ -6,8 +6,8 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-06-the-hope-ruin-shallow-honey@brightonweekend.co.uk
 DTSTAMP:20261206T000000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+DTSTART:20261206T183000Z
+DTEND:20261206T220000Z
 SUMMARY:Shallow Honey
 LOCATION:The Hope & Ruin\, Brighton
 DESCRIPTION:Tickets: https://www.fatsoma.com/e/cogou7ox/shallow-honey\nMore

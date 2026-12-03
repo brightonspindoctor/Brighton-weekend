@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-06-dice-saloon-kill-team-duos@brightonweekend.co.uk
+DTSTAMP:20270206T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Kill Team Duos
+LOCATION:Dice Saloon\, Brighton
+DESCRIPTION:Tickets: https://dicesaloon.co.uk/products/kill-team-duos-06-fe
+ bruary-2027\nMore: https://brightonweekend.co.uk/e/2027-02-06-dice-saloon-
+ kill-team-duos/
+URL:https://brightonweekend.co.uk/e/2027-02-06-dice-saloon-kill-team-duos/
+END:VEVENT
+END:VCALENDAR

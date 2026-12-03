@@ -3136,6 +3136,26 @@
   "checked": "2026-10-11",
   "v": 2
  },
+ "cordelia gartside": {
+  "mbid": "55896354-dea3-4d3e-9e85-77643f037564",
+  "name": "Cordelia Gartside",
+  "genres": [
+   {
+    "name": "alternative rock",
+    "count": 1
+   },
+   {
+    "name": "post-rock",
+    "count": 1
+   }
+  ],
+  "spotify": "3dvaL6yNcqOneqRzb6UsBP",
+  "bucket": "Indie & Rock",
+  "reason": "tagged",
+  "act": "Cordelia Gartside",
+  "checked": "2026-12-03",
+  "v": 4
+ },
  "corselette": {
   "bucket": null,
   "reason": "not in MusicBrainz",
@@ -8148,6 +8168,13 @@
   "reason": "tagged",
   "act": "John Digweed",
   "checked": "2026-10-06"
+ },
+ "john jones and friends": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "John Jones & Friends",
+  "checked": "2026-12-03",
+  "v": 4
  },
  "john kampfner": {
   "bucket": null,
@@ -16930,6 +16957,16 @@
   "checked": "2026-10-22",
   "v": 4,
   "spotify": "5X13o9WLdbg7D39RUr6YEF"
+ },
+ "undercover hippy": {
+  "mbid": "83bde443-318c-4d4e-8f31-1ca159df14f4",
+  "name": "The Undercover Hippy",
+  "genres": [],
+  "bucket": null,
+  "reason": "no genre tags",
+  "act": "Undercover Hippy",
+  "checked": "2026-12-03",
+  "v": 4
  },
  "underground audio": {
   "bucket": null,
