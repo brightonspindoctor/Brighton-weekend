@@ -2035,6 +2035,19 @@
       "location_display": "Birmingham"
     },
     {
+      "id": "festival:on-the-beach:2027-07-09",
+      "title": "On The Beach",
+      "date": "2027-07-09",
+      "date_end": "2027-07-25",
+      "location": "Brighton Beach",
+      "location_display": "Brighton Beach, Madeira Drive, Brighton",
+      "category": "Music",
+      "ticket_url": "https://www.onthebeachbrighton.com/",
+      "detail_url": "https://www.onthebeachbrighton.com/",
+      "official_url": "https://www.onthebeachbrighton.com/",
+      "source": "https://www.onthebeachbrighton.com/"
+    },
+    {
       "title": "Origin Festival",
       "date": "2027-07-09",
       "date_end": "2027-07-11",
@@ -3492,6 +3505,19 @@
       "location_display": "Faversham"
     },
     {
+      "id": "festival:all-points-east:2027-08-20",
+      "title": "All Points East",
+      "date": "2027-08-20",
+      "date_end": "2027-08-20",
+      "location": "London",
+      "location_display": "Victoria Park, London",
+      "category": "Music",
+      "ticket_url": "https://www.axs.com/uk/events/1705445/20th-august-2027-tickets?skin=allpointseast",
+      "detail_url": "https://www.allpointseastfestival.com/events/the-chemical-brothers-fri-20-aug",
+      "official_url": "https://www.allpointseastfestival.com/",
+      "source": "https://www.allpointseastfestival.com/events/the-chemical-brothers-fri-20-aug"
+    },
+    {
       "title": "Beautiful Days",
       "date": "2027-08-20",
       "date_end": "2027-08-22",
@@ -3702,17 +3728,17 @@
       "location_display": "East Midlands"
     },
     {
+      "id": "festival:all-points-east:2027-08-27",
       "title": "All Points East",
       "date": "2027-08-27",
       "date_end": "2027-08-27",
       "location": "London",
+      "location_display": "Victoria Park, London",
       "category": "Music",
       "ticket_url": "https://www.axs.com/uk/events/1637033/phoebe-bridgers-tickets?skin=allpointseast",
-      "source": "https://fezzy.uk/search/",
-      "detail_url": "https://fezzy.uk/festival/all-points-east/",
+      "detail_url": "https://www.allpointseastfestival.com/events/phoebe-bridgers-fri-27-aug",
       "official_url": "https://www.allpointseastfestival.com/",
-      "id": "festival:all-points-east:2027-08-27",
-      "location_display": "London"
+      "source": "https://www.allpointseastfestival.com/events/phoebe-bridgers-fri-27-aug"
     },
     {
       "id": "festival:brighton-mod-weekender:2027-08-27",

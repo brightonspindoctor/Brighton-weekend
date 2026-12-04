@@ -432,6 +432,78 @@
         ]
       },
       "days_source": "https://djmag.com/news/martin-garrix-and-alesso-play-debut-uk-b2b-set-creamfields-2027"
+    },
+    "festival:all-points-east:2027-08-20": {
+      "headliners": [
+        "The Chemical Brothers"
+      ],
+      "source": "https://www.allpointseastfestival.com/events/the-chemical-brothers-fri-20-aug",
+      "checked": "2026-12-04",
+      "acts": [
+        "The Streets",
+        "The Avalanches",
+        "300SkullsAndCounting & Jenny Sparks",
+        "Bassvictim",
+        "Ben UFO",
+        "Cannelle",
+        "DJ Q B2B Saint Ludo",
+        "Kelly Lee Owens",
+        "Mechatok B2B Skin on Skin",
+        "sim0ne"
+      ],
+      "acts_source": "https://www.allpointseastfestival.com/events/the-chemical-brothers-fri-20-aug"
+    },
+    "festival:on-the-beach:2027-07-09": {
+      "headliners": [
+        "Pete Tong Ibiza Classics",
+        "Royal Blood",
+        "Tom Jones",
+        "Two Door Cinema Club",
+        "Sonny Fodera",
+        "Jungle"
+      ],
+      "source": "https://www.onthebeachbrighton.com/",
+      "checked": "2026-12-04",
+      "acts": [
+        "Todd Terry",
+        "Greg Wilson",
+        "Soft Play",
+        "Bad Nerves",
+        "Beverley Knight",
+        "The Royston Club",
+        "Arkayla",
+        "Danny Griffiths"
+      ],
+      "acts_source": "https://www.onthebeachbrighton.com/",
+      "days": {
+        "2027-07-09": [
+          "Pete Tong Ibiza Classics",
+          "Todd Terry",
+          "Greg Wilson"
+        ],
+        "2027-07-11": [
+          "Royal Blood",
+          "Soft Play",
+          "Bad Nerves"
+        ],
+        "2027-07-18": [
+          "Tom Jones",
+          "Beverley Knight"
+        ],
+        "2027-07-22": [
+          "Two Door Cinema Club",
+          "The Royston Club",
+          "Arkayla",
+          "Danny Griffiths"
+        ],
+        "2027-07-24": [
+          "Sonny Fodera"
+        ],
+        "2027-07-25": [
+          "Jungle"
+        ]
+      },
+      "days_source": "https://www.onthebeachbrighton.com/"
     }
   }
 }
