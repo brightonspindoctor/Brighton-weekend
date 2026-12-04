@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03",
-  "range_start": "2026-12-03",
+  "updated": "2026-12-04",
+  "range_start": "2026-12-04",
   "range_end": "2027-12-31",
   "sources": [
     "VisitBrighton",
@@ -34,19 +34,6 @@
       "official_url": "https://hastingsfattuesday.co.uk/",
       "id": "festival:hastings-fat-tuesday:2027-02-05",
       "location_display": "Hastings"
-    },
-    {
-      "title": "JORVIK Viking Festival",
-      "date": "2027-02-08",
-      "date_end": "2027-02-14",
-      "location": "York",
-      "category": "Arts & Culture",
-      "ticket_url": "https://jorvikvikingfestival.co.uk/tickets/",
-      "source": "https://fezzy.uk/search/",
-      "detail_url": "https://fezzy.uk/festival/jorvik-viking-festival/",
-      "official_url": "https://jorvikvikingfestival.co.uk/",
-      "id": "festival:jorvik-viking-festival:2027-02-08",
-      "location_display": "York"
     },
     {
       "title": "Southport Weekender",
@@ -164,19 +151,6 @@
       "official_url": "https://www.bricklanejazzfestival.com/",
       "id": "festival:brick-lane-jazz-festival:2027-04-23",
       "location_display": "London"
-    },
-    {
-      "title": "FIA World Endurance Championship - 6 Hours of Silverstone",
-      "date": "2027-04-23",
-      "date_end": "2027-04-25",
-      "location": "East Midlands",
-      "category": "Other",
-      "ticket_url": "https://www.silverstone.co.uk/events/world-endurance-championship",
-      "source": "https://fezzy.uk/search/",
-      "detail_url": "https://fezzy.uk/festival/fia-world-endurance-championship-6-hours-of-silverstone/",
-      "official_url": "https://www.silverstone.co.uk/events/world-endurance-championship",
-      "id": "festival:fia-world-endurance-championship-6-hours-of-silverstone:2027-04-23",
-      "location_display": "East Midlands"
     },
     {
       "title": "VW Spring Social",
@@ -477,7 +451,7 @@
       "location": "Chepstow",
       "category": "Other",
       "ticket_url": "https://www.junglesyndicate.co.uk/",
-      "source": "https://fezzy.uk/search/",
+      "source": "https://fezzy.uk/collections/electronic-festivals-uk-2026/",
       "detail_url": "https://fezzy.uk/festival/jungle-syndicate-weekender/",
       "official_url": "https://www.junglesyndicate.co.uk/",
       "id": "festival:jungle-syndicate-weekender:2027-05-14",
@@ -497,19 +471,6 @@
       "location_display": "Various towns"
     },
     {
-      "title": "The Gralloch",
-      "date": "2027-05-14",
-      "date_end": "2027-05-16",
-      "location": "Scotland",
-      "category": "Food & Drink",
-      "ticket_url": "https://www.grallochgravel.com/",
-      "source": "https://fezzy.uk/search/",
-      "detail_url": "https://fezzy.uk/festival/the-gralloch/",
-      "official_url": "https://www.grallochgravel.com/",
-      "id": "festival:the-gralloch:2027-05-14",
-      "location_display": "Scotland"
-    },
-    {
       "title": "Manchester Jazz Festival",
       "date": "2027-05-21",
       "date_end": "2027-05-30",
@@ -521,19 +482,6 @@
       "official_url": "https://manchesterjazz.com/",
       "id": "festival:manchester-jazz-festival:2027-05-21",
       "location_display": "Manchester"
-    },
-    {
-      "title": "Springgrass",
-      "date": "2027-05-21",
-      "date_end": "2027-05-23",
-      "location": "Newton Stewart",
-      "category": "Arts & Culture",
-      "ticket_url": "https://www.tradmusic.com/springgrass-bluegrass-music-festival.php",
-      "source": "https://fezzy.uk/search/",
-      "detail_url": "https://fezzy.uk/festival/springgrass/",
-      "official_url": "https://www.tradmusic.com/springgrass-bluegrass-music-festival.php",
-      "id": "festival:springgrass:2027-05-21",
-      "location_display": "Newton Stewart"
     },
     {
       "title": "Wood Festival",
@@ -967,19 +915,6 @@
       "location_display": "Leeds"
     },
     {
-      "title": "The Great British Farm Fest",
-      "date": "2027-05-29",
-      "date_end": "2027-05-31",
-      "location": "Stoneleigh, Warwickshire",
-      "category": "Other",
-      "ticket_url": "https://farm-fest.org/",
-      "source": "https://fezzy.uk/search/",
-      "detail_url": "https://fezzy.uk/festival/the-great-british-farm-fest/",
-      "official_url": "https://farm-fest.org/",
-      "id": "festival:the-great-british-farm-fest:2027-05-29",
-      "location_display": "Stoneleigh, Warwickshire"
-    },
-    {
       "title": "Urdd Eisteddfod",
       "date": "2027-05-29",
       "date_end": "2027-06-04",
@@ -1042,19 +977,6 @@
       "official_url": "https://www.fireinthemountain.co.uk/",
       "id": "festival:fire-in-the-mountain:2027-06-03",
       "location_display": "Aberystwyth"
-    },
-    {
-      "title": "Royal Bath and West Show",
-      "date": "2027-06-03",
-      "date_end": "2027-06-05",
-      "location": "Shepton Mallet",
-      "category": "Other",
-      "ticket_url": "https://www.bathandwest.com/royal-bath-and-west-show",
-      "source": "https://fezzy.uk/search/",
-      "detail_url": "https://fezzy.uk/festival/royal-bath-and-west-show/",
-      "official_url": "https://www.bathandwest.com/royal-bath-and-west-show",
-      "id": "festival:royal-bath-and-west-show:2027-06-03",
-      "location_display": "Shepton Mallet"
     },
     {
       "title": "An Experience Festival",
@@ -1265,32 +1187,6 @@
       "location_display": "London"
     },
     {
-      "title": "Mighty Dub Fest",
-      "date": "2027-06-10",
-      "date_end": "2027-06-13",
-      "location": "Alnwick",
-      "category": "Music",
-      "ticket_url": "https://www.mightydubfest.com/tickets",
-      "source": "https://fezzy.uk/search/",
-      "detail_url": "https://fezzy.uk/festival/mighty-dub-fest/",
-      "official_url": "https://www.mightydubfest.com/",
-      "id": "festival:mighty-dub-fest:2027-06-10",
-      "location_display": "Alnwick"
-    },
-    {
-      "title": "Royal Cornwall Show",
-      "date": "2027-06-10",
-      "date_end": "2027-06-12",
-      "location": "Wadebridge",
-      "category": "Other",
-      "ticket_url": "https://www.royalcornwallshow.org/",
-      "source": "https://fezzy.uk/search/",
-      "detail_url": "https://fezzy.uk/festival/royal-cornwall-show/",
-      "official_url": "https://www.royalcornwallshow.org/",
-      "id": "festival:royal-cornwall-show:2027-06-10",
-      "location_display": "Wadebridge"
-    },
-    {
       "title": "Belsonic",
       "date": "2027-06-11",
       "date_end": "2027-06-11",
@@ -1328,19 +1224,6 @@
       "official_url": "https://homefarmfest.co.uk/",
       "id": "festival:home-farm-fest:2027-06-11",
       "location_display": "Yeovil"
-    },
-    {
-      "title": "Joyride Festival Isle of Wight",
-      "date": "2027-06-11",
-      "date_end": "2027-06-13",
-      "location": "South East",
-      "category": "Other",
-      "ticket_url": "https://www.leblanq.com/pages/isle-of-wight-2027",
-      "source": "https://fezzy.uk/search/",
-      "detail_url": "https://fezzy.uk/festival/joyride-festival-isle-of-wight/",
-      "official_url": "https://www.leblanq.com/pages/isle-of-wight-2027",
-      "id": "festival:joyride-festival-isle-of-wight:2027-06-11",
-      "location_display": "South East"
     },
     {
       "title": "Kick The Dust Up Festival",
@@ -1395,6 +1278,19 @@
       "official_url": "https://solasfestival.co.uk/",
       "id": "festival:solas-festival:2027-06-11",
       "location_display": "Errol"
+    },
+    {
+      "title": "Witney Music Festival",
+      "date": "2027-06-12",
+      "date_end": "2027-06-13",
+      "location": "Witney",
+      "category": "Music",
+      "ticket_url": "https://witneymusicfestival.com/",
+      "source": "https://fezzy.uk/search/",
+      "detail_url": "https://fezzy.uk/festival/witney-music-festival/",
+      "official_url": "https://witneymusicfestival.com/",
+      "id": "festival:witney-music-festival:2027-06-12",
+      "location_display": "Witney"
     },
     {
       "title": "Forest Live - High Lodge Thetford Forest",
@@ -1553,19 +1449,6 @@
       "location_display": "Blandford Forum"
     },
     {
-      "title": "Royal Three Counties Show",
-      "date": "2027-06-18",
-      "date_end": "2027-06-20",
-      "location": "Malvern",
-      "category": "Other",
-      "ticket_url": "https://royalthreecounties.co.uk/buy-tickets/",
-      "source": "https://fezzy.uk/search/",
-      "detail_url": "https://fezzy.uk/festival/royal-three-counties-show/",
-      "official_url": "https://royalthreecounties.co.uk/",
-      "id": "festival:royal-three-counties-show:2027-06-18",
-      "location_display": "Malvern"
-    },
-    {
       "title": "SolsticeFest",
       "date": "2027-06-18",
       "date_end": "2027-06-22",
@@ -1577,19 +1460,6 @@
       "official_url": "https://solsticefest.uk/",
       "id": "festival:solsticefest:2027-06-18",
       "location_display": "South West"
-    },
-    {
-      "title": "State Fayre Festival",
-      "date": "2027-06-18",
-      "date_end": "2027-06-20",
-      "location": "Chelmsford",
-      "category": "Music",
-      "ticket_url": "https://www.statefayre.com/information/tickets",
-      "source": "https://fezzy.uk/search/",
-      "detail_url": "https://fezzy.uk/festival/state-fayre-festival/",
-      "official_url": "https://www.statefayre.com/",
-      "id": "festival:state-fayre-festival:2027-06-18",
-      "location_display": "Chelmsford"
     },
     {
       "title": "The Wild Wood Disco",
@@ -1696,19 +1566,6 @@
       "location_display": "South West"
     },
     {
-      "title": "The Lincolnshire Show",
-      "date": "2027-06-23",
-      "date_end": "2027-06-24",
-      "location": "Lincoln",
-      "category": "Other",
-      "ticket_url": "https://www.lincolnshireshowground.co.uk/show",
-      "source": "https://fezzy.uk/search/",
-      "detail_url": "https://fezzy.uk/festival/the-lincolnshire-show/",
-      "official_url": "https://www.lincolnshireshowground.co.uk/show",
-      "id": "festival:the-lincolnshire-show:2027-06-23",
-      "location_display": "Lincoln"
-    },
-    {
       "title": "BST Hyde Park",
       "date": "2027-06-24",
       "date_end": "2027-07-11",
@@ -1787,19 +1644,6 @@
       "location_display": "Llangollen"
     },
     {
-      "title": "Royal Lancashire Show",
-      "date": "2027-06-25",
-      "date_end": "2027-06-27",
-      "location": "Ribchester",
-      "category": "Food & Drink",
-      "ticket_url": "https://www.royallancashireshow.co.uk/",
-      "source": "https://fezzy.uk/search/",
-      "detail_url": "https://fezzy.uk/festival/royal-lancashire-show/",
-      "official_url": "https://www.royallancashireshow.co.uk/",
-      "id": "festival:royal-lancashire-show:2027-06-25",
-      "location_display": "Ribchester"
-    },
-    {
       "title": "Wildfire Festival",
       "date": "2027-06-25",
       "date_end": "2027-06-27",
@@ -1865,19 +1709,6 @@
       "official_url": "https://lythamfestival.com/",
       "id": "festival:lytham-festival:2027-06-30",
       "location_display": "Lytham"
-    },
-    {
-      "title": "Royal Norfolk Show",
-      "date": "2027-06-30",
-      "date_end": "2027-07-01",
-      "location": "Norwich",
-      "category": "Music",
-      "ticket_url": "https://royalnorfolkshow.co.uk/",
-      "source": "https://fezzy.uk/search/",
-      "detail_url": "https://fezzy.uk/festival/royal-norfolk-show/",
-      "official_url": "https://royalnorfolkshow.co.uk/",
-      "id": "festival:royal-norfolk-show:2027-06-30",
-      "location_display": "Norwich"
     },
     {
       "title": "Elementary Festival",
@@ -2021,33 +1852,6 @@
       "official_url": "https://lovesupremefestival.com/",
       "id": "festival:love-supreme:2027-07-02",
       "location_display": "Glynde"
-    },
-    {
-      "title": "Maverick Festival",
-      "date": "2027-07-02",
-      "date_end": "2027-07-04",
-      "location": "East of England",
-      "category": "Music",
-      "ticket_url": "https://www.universe.com/events/maverick-festival-2027-weekend-tickets-CZBPYH",
-      "source": "https://fezzy.uk/search/",
-      "detail_url": "https://fezzy.uk/festival/maverick-festival/",
-      "official_url": "https://maverickfestival.co.uk/",
-      "id": "festival:maverick-festival:2027-07-02",
-      "location_display": "East of England"
-    },
-    {
-      "title": "The Weekend Rumble",
-      "date": "2027-07-02",
-      "date_end": "2027-07-04",
-      "location": "Wales",
-      "category": "Arts & Culture",
-      "ticket_url": "https://theweekendrumble.com/shop/",
-      "source": "https://fezzy.uk/search/",
-      "detail_url": "https://fezzy.uk/festival/the-weekend-rumble/",
-      "official_url": "https://theweekendrumble.com/",
-      "dates_from": "official site",
-      "id": "festival:the-weekend-rumble:2027-07-02",
-      "location_display": "Wales"
     },
     {
       "title": "Happy Place Festival",
@@ -2414,20 +2218,6 @@
       "location_display": "Usk"
     },
     {
-      "title": "Goodwood Festival of Speed",
-      "date": "2027-07-15",
-      "date_end": "2027-07-18",
-      "location": "Chichester",
-      "category": "Other",
-      "ticket_url": "https://www.goodwood.com/motorsport/festival-of-speed/",
-      "source": "https://fezzy.uk/search/",
-      "detail_url": "https://fezzy.uk/festival/goodwood-festival-of-speed/",
-      "official_url": "https://www.goodwood.com/motorsport/festival-of-speed/",
-      "dates_from": "official site",
-      "id": "festival:goodwood-festival-of-speed:2027-07-15",
-      "location_display": "Chichester"
-    },
-    {
       "title": "Magikana",
       "date": "2027-07-15",
       "date_end": "2027-07-20",
@@ -2635,19 +2425,6 @@
       "location_display": "Hatfield"
     },
     {
-      "title": "Royal Welsh Show",
-      "date": "2027-07-19",
-      "date_end": "2027-07-22",
-      "location": "Builth Wells",
-      "category": "Other",
-      "ticket_url": "https://rwas.wales/royal-welsh/",
-      "source": "https://fezzy.uk/search/",
-      "detail_url": "https://fezzy.uk/festival/royal-welsh-show/",
-      "official_url": "https://rwas.wales/royal-welsh/",
-      "id": "festival:royal-welsh-show:2027-07-19",
-      "location_display": "Builth Wells"
-    },
-    {
       "title": "Ecstatic Dance Festival UK",
       "date": "2027-07-21",
       "date_end": "2027-07-25",
@@ -2750,19 +2527,6 @@
       "official_url": "https://www.ardrock.co.uk/",
       "id": "festival:ardrock-enduro:2027-07-23",
       "location_display": "Yorkshire"
-    },
-    {
-      "title": "Bug Jam",
-      "date": "2027-07-23",
-      "date_end": "2027-07-25",
-      "location": "East of England",
-      "category": "Comedy",
-      "ticket_url": "https://bugjam.co.uk/",
-      "source": "https://fezzy.uk/search/",
-      "detail_url": "https://fezzy.uk/festival/bug-jam/",
-      "official_url": "https://bugjam.co.uk/",
-      "id": "festival:bug-jam:2027-07-23",
-      "location_display": "East of England"
     },
     {
       "title": "ButeFest",
@@ -3088,6 +2852,19 @@
       "location_display": "Bristol"
     },
     {
+      "title": "Wickham Festival",
+      "date": "2027-07-29",
+      "date_end": "2027-08-01",
+      "location": "Wickham",
+      "category": "Arts & Culture",
+      "ticket_url": "https://www.wickhamfestival.co.uk/",
+      "source": "https://fezzy.uk/search/",
+      "detail_url": "https://fezzy.uk/festival/wickham-festival/",
+      "official_url": "https://www.wickhamfestival.co.uk/",
+      "id": "festival:wickham-festival:2027-07-29",
+      "location_display": "Wickham"
+    },
+    {
       "title": "World Yoga Festival",
       "date": "2027-07-29",
       "date_end": "2027-08-01",
@@ -3244,19 +3021,6 @@
       "location_display": "East of England"
     },
     {
-      "title": "Dartmoor Big Day Out",
-      "date": "2027-07-31",
-      "date_end": "2027-07-31",
-      "location": "South West",
-      "category": "Arts & Culture",
-      "ticket_url": "https://outeredge-events.com/bigdayout/",
-      "source": "https://fezzy.uk/search/",
-      "detail_url": "https://fezzy.uk/festival/dartmoor-big-day-out/",
-      "official_url": "https://outeredge-events.com/bigdayout/",
-      "id": "festival:dartmoor-big-day-out:2027-07-31",
-      "location_display": "South West"
-    },
-    {
       "title": "National Eisteddfod (Eisteddfod Genedlaethol Cymru)",
       "date": "2027-07-31",
       "date_end": "2027-08-07",
@@ -3348,20 +3112,6 @@
       "location_display": "Blackpool"
     },
     {
-      "title": "Tokonatsu",
-      "date": "2027-08-05",
-      "date_end": "2027-08-09",
-      "location": "East of England",
-      "category": "Arts & Culture",
-      "ticket_url": "https://tokonatsu.org.uk/tickets/",
-      "source": "https://fezzy.uk/search/",
-      "detail_url": "https://fezzy.uk/festival/tokonatsu/",
-      "official_url": "https://tokonatsu.org.uk/",
-      "dates_from": "official site",
-      "id": "festival:tokonatsu:2027-08-05",
-      "location_display": "East of England"
-    },
-    {
       "title": "Wilderness Festival",
       "date": "2027-08-05",
       "date_end": "2027-08-08",
@@ -3409,6 +3159,7 @@
       "source": "https://fezzy.uk/search/",
       "detail_url": "https://fezzy.uk/festival/good-vibrations-society/",
       "official_url": "https://goodvibrationssociety.com/",
+      "dates_from": "official site",
       "id": "festival:good-vibrations-society:2027-08-06",
       "location_display": "Forest Row"
     },
@@ -3595,19 +3346,6 @@
       "official_url": "https://www.outoutevents.com/",
       "id": "festival:outout-festival:2027-08-13",
       "location_display": "Scunthorpe"
-    },
-    {
-      "title": "Royal Manx Show",
-      "date": "2027-08-13",
-      "date_end": "2027-08-14",
-      "location": "Patrick / Douglas",
-      "category": "Food & Drink",
-      "ticket_url": "https://royalmanx.com/",
-      "source": "https://fezzy.uk/search/",
-      "detail_url": "https://fezzy.uk/festival/royal-manx-show/",
-      "official_url": "https://royalmanx.com/",
-      "id": "festival:royal-manx-show:2027-08-13",
-      "location_display": "Patrick / Douglas"
     },
     {
       "title": "Summer's End Angus",
@@ -3804,19 +3542,6 @@
       "official_url": "https://rewindfestival.com/",
       "id": "festival:rewind-festival:2027-08-20",
       "location_display": "Henley-on-Thames"
-    },
-    {
-      "title": "The Big Retreat Cambridgeshire",
-      "date": "2027-08-20",
-      "date_end": "2027-08-22",
-      "location": "Huntingdon",
-      "category": "Other",
-      "ticket_url": "https://www.bigretreatcambridgeshire.com/Tickets-2027",
-      "source": "https://fezzy.uk/search/",
-      "detail_url": "https://fezzy.uk/festival/the-big-retreat-cambridgeshire/",
-      "official_url": "https://www.bigretreatcambridgeshire.com/",
-      "id": "festival:the-big-retreat-cambridgeshire:2027-08-20",
-      "location_display": "Huntingdon"
     },
     {
       "title": "Volksfest Wales",
@@ -4041,19 +3766,6 @@
       "location_display": "East Midlands"
     },
     {
-      "title": "CarFest Silverstone",
-      "date": "2027-08-27",
-      "date_end": "2027-08-29",
-      "location": "Towcester",
-      "category": "Family",
-      "ticket_url": "https://carfest.org/",
-      "source": "https://fezzy.uk/search/",
-      "detail_url": "https://fezzy.uk/festival/carfest-silverstone/",
-      "official_url": "https://carfest.org/",
-      "id": "festival:carfest-silverstone:2027-08-27",
-      "location_display": "Towcester"
-    },
-    {
       "title": "Electric Picnic",
       "date": "2027-08-27",
       "date_end": "2027-08-29",
@@ -4066,19 +3778,6 @@
       "dates_from": "official site",
       "id": "festival:electric-picnic:2027-08-27",
       "location_display": "Stradbally"
-    },
-    {
-      "title": "Found Festival",
-      "date": "2027-08-27",
-      "date_end": "2027-08-29",
-      "location": "Buckingham",
-      "category": "Music",
-      "ticket_url": "https://www.foundfestival.uk/",
-      "source": "https://fezzy.uk/search/",
-      "detail_url": "https://fezzy.uk/festival/found-festival/",
-      "official_url": "https://www.foundfestival.uk/",
-      "id": "festival:found-festival:2027-08-27",
-      "location_display": "Buckingham"
     },
     {
       "title": "Free Fest UK",
@@ -4131,19 +3830,6 @@
       "official_url": "https://infestuk.com/",
       "id": "festival:infest-uk:2027-08-27",
       "location_display": "Manchester"
-    },
-    {
-      "title": "Krankenhaus Festival",
-      "date": "2027-08-27",
-      "date_end": "2027-08-29",
-      "location": "Ravenglass",
-      "category": "Family",
-      "ticket_url": "https://krankenhausfestival.com/",
-      "source": "https://fezzy.uk/search/",
-      "detail_url": "https://fezzy.uk/festival/krankenhaus-festival/",
-      "official_url": "https://krankenhausfestival.com/",
-      "id": "festival:krankenhaus-festival:2027-08-27",
-      "location_display": "Ravenglass"
     },
     {
       "title": "Shrewsbury Folk Festival",
@@ -4613,18 +4299,6 @@
       "official_url": "https://www.woofstockuk.co.uk/",
       "id": "festival:woofstock-uk:2027-09-24",
       "location_display": "South West"
-    },
-    {
-      "title": "Dirt Fest Off Road Festival",
-      "date": "2027-10-16",
-      "date_end": "2027-10-17",
-      "location": "Wetherby",
-      "category": "Other",
-      "ticket_url": "https://www.tbfevents.co.uk/e/dirt-fest-15665",
-      "source": "https://fezzy.uk/search/",
-      "detail_url": "https://fezzy.uk/festival/dirt-fest-off-road-festival/",
-      "id": "festival:dirt-fest-off-road-festival:2027-10-16",
-      "location_display": "Wetherby"
     },
     {
       "title": "Damnation Festival",
