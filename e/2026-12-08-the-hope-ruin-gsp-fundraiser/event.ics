@@ -6,8 +6,8 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-08-the-hope-ruin-gsp-fundraiser@brightonweekend.co.uk
 DTSTAMP:20261208T000000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
+DTSTART:20261208T193000Z
+DTEND:20261208T230000Z
 SUMMARY:GSP Fundraiser
 LOCATION:The Hope & Ruin\, Brighton
 DESCRIPTION:Tickets: https://www.fatsoma.com/e/uffbipko/gsp-fundraiser\nMor

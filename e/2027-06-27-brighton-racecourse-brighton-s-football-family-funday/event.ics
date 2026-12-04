@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-27-brighton-racecourse-brighton-s-football-family-funday@bright
+ onweekend.co.uk
+DTSTAMP:20270627T000000Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:Brighton's Football Family Funday
+LOCATION:Brighton Racecourse\, Brighton
+DESCRIPTION:Tickets: https://tickets.brighton-racecourse.co.uk/cart/1041/99
+ 99000100403613\nMore: https://brightonweekend.co.uk/e/2027-06-27-brighton-
+ racecourse-brighton-s-football-family-funday/
+URL:https://brightonweekend.co.uk/e/2027-06-27-brighton-racecourse-brighton
+ -s-football-family-funday/
+END:VEVENT
+END:VCALENDAR

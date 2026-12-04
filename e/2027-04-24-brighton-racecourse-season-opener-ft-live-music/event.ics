@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-24-brighton-racecourse-season-opener-ft-live-music@brightonweek
+ end.co.uk
+DTSTAMP:20270424T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Season Opener ft Live Music
+LOCATION:Brighton Racecourse\, Brighton
+DESCRIPTION:Tickets: https://tickets.brighton-racecourse.co.uk/cart/1041/99
+ 99000100403238\nMore: https://brightonweekend.co.uk/e/2027-04-24-brighton-
+ racecourse-season-opener-ft-live-music/
+URL:https://brightonweekend.co.uk/e/2027-04-24-brighton-racecourse-season-o
+ pener-ft-live-music/
+END:VEVENT
+END:VCALENDAR

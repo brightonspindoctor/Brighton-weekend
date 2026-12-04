@@ -6,8 +6,8 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-09-the-hope-ruin-13-years-of-acidbox@brightonweekend.co.uk
 DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
+DTSTART:20261209T193000Z
+DTEND:20261209T235500Z
 SUMMARY:13 Years of AcidBox
 LOCATION:The Hope & Ruin\, Brighton
 DESCRIPTION:Tickets: https://www.fatsoma.com/e/dzplbrki/13-years-of-acidbox

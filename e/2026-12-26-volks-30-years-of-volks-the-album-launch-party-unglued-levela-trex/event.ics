@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-26-volks-30-years-of-volks-the-album-launch-party-unglued-level
+ a-trex@brightonweekend.co.uk
+DTSTAMP:20261226T000000Z
+DTSTART:20261226T220000Z
+DTEND:20261227T010000Z
+SUMMARY:30 Years of Volks: The Album Launch Party - Unglued\, Levela\,Trex
+LOCATION:Volks\, Brighton
+DESCRIPTION:Tickets: https://www.skiddle.com/whats-on/Brighton/The-Volks-Ni
+ ghtclub/30-Years-of-Volks-The-Album-Launch-Party---Unglued-LevelaTrex/4325
+ 6614/\nMore: https://brightonweekend.co.uk/e/2026-12-26-volks-30-years-of-
+ volks-the-album-launch-party-unglued-levela-trex/
+URL:https://brightonweekend.co.uk/e/2026-12-26-volks-30-years-of-volks-the-
+ album-launch-party-unglued-levela-trex/
+END:VEVENT
+END:VCALENDAR

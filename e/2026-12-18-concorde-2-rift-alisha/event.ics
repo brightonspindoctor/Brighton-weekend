@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-18-concorde-2-rift-alisha@brightonweekend.co.uk
+DTSTAMP:20261218T000000Z
+DTSTART:20261218T230000Z
+DTEND:20261219T020000Z
+SUMMARY:Rift - Alisha
+LOCATION:Concorde 2\, Brighton
+DESCRIPTION:Tickets: https://www.skiddle.com/whats-on/Brighton/Concorde-2/R
+ IFT-ONE-YEAR-ANNIVERSARY-w-ALISHA/43206897/\nMore: https://brightonweekend
+ .co.uk/e/2026-12-18-concorde-2-rift-alisha/
+URL:https://brightonweekend.co.uk/e/2026-12-18-concorde-2-rift-alisha/
+END:VEVENT
+END:VCALENDAR

@@ -6,8 +6,8 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-17-green-door-store-polite-bureaux@brightonweekend.co.uk
 DTSTAMP:20261217T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
+DTSTART:20261217T190000Z
+DTEND:20261217T220000Z
 SUMMARY:Polite Bureaux
 LOCATION:Green Door Store\, Brighton
 DESCRIPTION:Tickets: https://www.seetickets.com/event/polite-bureax-brighto

@@ -275,8 +275,8 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Abigail Lappell",
-  "checked": "2026-11-03",
-  "v": 3
+  "checked": "2026-12-04",
+  "v": 4
  },
  "abigail rose": {
   "bucket": null,
@@ -10872,6 +10872,7 @@
   "mbid": "c7162e23-1c2b-488b-b77a-f65824bfb24f",
   "name": "Noah Gundersen",
   "genres": [],
+  "spotify": "34482S5nfxR441wcnVfrHi",
   "wikidata": "Q16232610",
   "wd_genres": [
    "acoustic music"
@@ -10879,9 +10880,8 @@
   "bucket": null,
   "reason": "genres unclear",
   "act": "Noah Gundersen",
-  "checked": "2026-11-03",
-  "v": 4,
-  "spotify": "34482S5nfxR441wcnVfrHi"
+  "checked": "2026-12-04",
+  "v": 4
  },
  "noah guthrie": {
   "mbid": "af368247-36b7-48d7-9e47-2c996ff84147",
@@ -12774,6 +12774,13 @@
   "v": 4,
   "spotify": "6OVkHZQP8QoBYqr1ejCGDv"
  },
+ "season opener": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Season Opener",
+  "checked": "2026-12-04",
+  "v": 4
+ },
  "seb lowe": {
   "bucket": null,
   "reason": "2 artists share this name",
@@ -13380,8 +13387,8 @@
   "bucket": null,
   "reason": "3 artists share this name",
   "act": "So Good",
-  "checked": "2026-11-03",
-  "v": 3
+  "checked": "2026-12-04",
+  "v": 4
  },
  "sodomise pauline parker": {
   "bucket": null,
