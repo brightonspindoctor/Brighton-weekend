@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-02-dice-saloon-necromunda-intro-campaign-session-6@brightonweek
+ end.co.uk
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Necromunda Intro Campaign! Session 6
+LOCATION:Dice Saloon\, Brighton
+DESCRIPTION:Tickets: https://dicesaloon.co.uk/products/necromunda-intro-cam
+ paign-session-6-02-january-2027\nMore: https://brightonweekend.co.uk/e/202
+ 7-01-02-dice-saloon-necromunda-intro-campaign-session-6/
+URL:https://brightonweekend.co.uk/e/2027-01-02-dice-saloon-necromunda-intro
+ -campaign-session-6/
+END:VEVENT
+END:VCALENDAR

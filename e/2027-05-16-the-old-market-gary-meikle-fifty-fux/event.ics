@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-16-the-old-market-gary-meikle-fifty-fux@brightonweekend.co.uk
+DTSTAMP:20270516T000000Z
+DTSTART:20270516T183000Z
+DTEND:20270516T203000Z
+SUMMARY:Gary Meikle: Fifty Fux
+LOCATION:The Old Market\, Brighton
+DESCRIPTION:Tickets: https://www.theoldmarket.com/shows/gary-miekle-fifty-f
+ ux\nMore: https://brightonweekend.co.uk/e/2027-05-16-the-old-market-gary-m
+ eikle-fifty-fux/
+URL:https://brightonweekend.co.uk/e/2027-05-16-the-old-market-gary-meikle-f
+ ifty-fux/
+END:VEVENT
+END:VCALENDAR

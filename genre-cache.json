@@ -937,12 +937,12 @@
   "mbid": "00cecf76-3480-440a-bfb8-975661c72701",
   "name": "ASTRA Quartet",
   "genres": [],
+  "spotify": "1PrYHMDkwm6uq44DsLllzc",
   "bucket": null,
   "reason": "no genre tags",
   "act": "Astra Quartet",
-  "checked": "2026-11-04",
-  "v": 4,
-  "spotify": "1PrYHMDkwm6uq44DsLllzc"
+  "checked": "2026-12-05",
+  "v": 4
  },
  "astrid williamson": {
   "mbid": "238aa16e-fda5-47b6-b776-9d462ddfdc9d",
@@ -1442,10 +1442,10 @@
  },
  "bex": {
   "bucket": null,
-  "reason": "14 artists share this name",
+  "reason": "15 artists share this name",
   "act": "Bex",
-  "checked": "2026-11-04",
-  "v": 3
+  "checked": "2026-12-05",
+  "v": 4
  },
  "bexblu and paul stephan": {
   "bucket": null,
@@ -2858,7 +2858,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Church Andrews & Matt Davies",
-  "checked": "2026-11-04",
+  "checked": "2026-12-05",
   "v": 4
  },
  "city baby attacked by rats": {
@@ -4153,8 +4153,8 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Dianne and Vito Back in Business",
-  "checked": "2026-11-04",
-  "v": 3
+  "checked": "2026-12-05",
+  "v": 4
  },
  "dick valentine acoustic": {
   "bucket": null,
@@ -4332,8 +4332,8 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Dj Diffrent",
-  "checked": "2026-11-04",
-  "v": 3
+  "checked": "2026-12-05",
+  "v": 4
  },
  "dj freaking out the neighbourhood": {
   "bucket": null,
@@ -4558,8 +4558,8 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Edie Bens & Friends",
-  "checked": "2026-11-04",
-  "v": 3
+  "checked": "2026-12-05",
+  "v": 4
  },
  "editors": {
   "mbid": "0efe858c-89e5-4e47-906a-356fa953fd6e",
@@ -4912,8 +4912,8 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Evenings Sons",
-  "checked": "2026-11-04",
-  "v": 3
+  "checked": "2026-12-05",
+  "v": 4
  },
  "every hell": {
   "mbid": "370088dc-6316-4c44-b0a0-b596fe5bbc48",
@@ -9307,7 +9307,8 @@
   "reason": "tagged",
   "act": "Lo Fidelity Allstars",
   "checked": "2026-10-11",
-  "v": 2
+  "v": 4,
+  "spotify": "2YiWXa7E1raYyY0uQDLpgs"
  },
  "lo fidelity allstars dj set": {
   "bucket": null,
@@ -11063,8 +11064,8 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "One World Orchestra",
-  "checked": "2026-11-04",
-  "v": 3
+  "checked": "2026-12-05",
+  "v": 4
  },
  "open mic": {
   "bucket": null,
@@ -11455,8 +11456,8 @@
   "bucket": null,
   "reason": "2 artists share this name",
   "act": "Peter Doherty",
-  "checked": "2026-11-04",
-  "v": 3
+  "checked": "2026-12-05",
+  "v": 4
  },
  "peter kay": {
   "mbid": "c6b86e5b-fc0a-4ac9-9b6e-962fc27b3516",
@@ -12357,7 +12358,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Roots & Soul",
-  "checked": "2026-11-04",
+  "checked": "2026-12-05",
   "v": 4
  },
  "rootweave": {
@@ -13860,15 +13861,15 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "ST",
-  "checked": "2026-11-04",
+  "checked": "2026-12-05",
   "v": 4
  },
  "st ll": {
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "ST///LL",
-  "checked": "2026-11-04",
-  "v": 3
+  "checked": "2026-12-05",
+  "v": 4
  },
  "st paul and the broken bones": {
   "mbid": "4486702e-7b26-43fd-babc-c0df7be0e1d9",
@@ -13899,8 +13900,8 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Star Wars",
-  "checked": "2026-11-04",
-  "v": 3
+  "checked": "2026-12-05",
+  "v": 4
  },
  "stardust": {
   "bucket": null,
@@ -17363,8 +17364,8 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Wilting Flower",
-  "checked": "2026-11-04",
-  "v": 3
+  "checked": "2026-12-05",
+  "v": 4
  },
  "winter assault": {
   "bucket": null,
@@ -17576,8 +17577,8 @@
   "bucket": null,
   "reason": "9 artists share this name",
   "act": "Zeke",
-  "checked": "2026-11-04",
-  "v": 3
+  "checked": "2026-12-05",
+  "v": 4
  },
  "zelt and tashkezar": {
   "bucket": null,

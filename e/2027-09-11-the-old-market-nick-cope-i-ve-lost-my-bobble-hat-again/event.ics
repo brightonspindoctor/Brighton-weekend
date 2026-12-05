@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-11-the-old-market-nick-cope-i-ve-lost-my-bobble-hat-again@brigh
+ tonweekend.co.uk
+DTSTAMP:20270911T000000Z
+DTSTART:20270911T100000Z
+DTEND:20270911T120000Z
+SUMMARY:Nick Cope: I’ve Lost My Bobble Hat…Again!
+LOCATION:The Old Market\, Brighton
+DESCRIPTION:Tickets: https://www.theoldmarket.com/shows/nick-cope\nMore: ht
+ tps://brightonweekend.co.uk/e/2027-09-11-the-old-market-nick-cope-i-ve-los
+ t-my-bobble-hat-again/
+URL:https://brightonweekend.co.uk/e/2027-09-11-the-old-market-nick-cope-i-v
+ e-lost-my-bobble-hat-again/
+END:VEVENT
+END:VCALENDAR

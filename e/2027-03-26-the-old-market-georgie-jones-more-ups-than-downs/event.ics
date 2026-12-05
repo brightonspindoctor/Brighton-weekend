@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-26-the-old-market-georgie-jones-more-ups-than-downs@brightonwee
+ kend.co.uk
+DTSTAMP:20270326T000000Z
+DTSTART:20270326T200000Z
+DTEND:20270326T220000Z
+SUMMARY:Georgie Jones: More Ups Than Downs
+LOCATION:The Old Market\, Brighton
+DESCRIPTION:Tickets: https://www.theoldmarket.com/shows/georgie-jones-more-
+ ups-than-downs\nMore: https://brightonweekend.co.uk/e/2027-03-26-the-old-m
+ arket-georgie-jones-more-ups-than-downs/
+URL:https://brightonweekend.co.uk/e/2027-03-26-the-old-market-georgie-jones
+ -more-ups-than-downs/
+END:VEVENT
+END:VCALENDAR

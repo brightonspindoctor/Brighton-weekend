@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-12-the-hope-ruin-beast-of-no-nation-free-entry@brightonweekend.
+ co.uk
+DTSTAMP:20261212T000000Z
+DTSTART:20261212T210000Z
+DTEND:20261213T020000Z
+SUMMARY:Beast of No Nation
+LOCATION:The Hope & Ruin\, Brighton
+DESCRIPTION:Tickets: https://www.hope.pub/event/beast-of-no-nation-free-ent
+ ry/\nMore: https://brightonweekend.co.uk/e/2026-12-12-the-hope-ruin-beast-
+ of-no-nation-free-entry/
+URL:https://brightonweekend.co.uk/e/2026-12-12-the-hope-ruin-beast-of-no-na
+ tion-free-entry/
+END:VEVENT
+END:VCALENDAR
