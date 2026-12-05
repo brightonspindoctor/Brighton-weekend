@@ -702,6 +702,23 @@ body.guest .member-only,body:not(.guest) .guest-only{display:none}
 /* Brighton Weekend app logic. Loaded by index.html after supabase-js. */
 (() => {
 'use strict';
+// ---- Where a new visitor came from (v87) ----
+// On a device's very first visit, remember the site that linked here (host
+// name only) and any utm_ tags, so the guest count can say where people came
+// from. Only sent with the first guest visit; utm_ tags leave the address bar.
+const FIRST_SOURCE_KEY='bw_first_source';
+(function captureFirstSource(){
+ try{
+  const q=new URLSearchParams(location.search),utm=['utm_source','utm_medium','utm_campaign','utm_content','utm_term'];
+  const fresh=!localStorage.getItem(FIRST_SOURCE_KEY)&&!localStorage.getItem('bw_guest_id')&&localStorage.getItem('bw_no_count')!=='1';
+  if(fresh){
+   let ref='';try{const r=new URL(document.referrer);if(r.host&&r.host!==location.host)ref=r.host}catch(e){}
+   const t=k=>(q.get(k)||'').slice(0,100);
+   localStorage.setItem(FIRST_SOURCE_KEY,JSON.stringify({ref,us:t('utm_source'),um:t('utm_medium'),uc:t('utm_campaign')}));
+  }
+  if(utm.some(k=>q.has(k))){utm.forEach(k=>q.delete(k));const rest=q.toString();history.replaceState(history.state,document.title,location.pathname+(rest?'?'+rest:'')+location.hash)}
+ }catch(e){}
+})();
 // ---- Crew and shared-event links ----
 // Remember ?crew= / ?event= links before anything else runs, so they
 // survive Google or email-link sign-in (which return to the plain app address).
@@ -1262,7 +1279,9 @@ const GUEST_ID_KEY='bw_guest_id';
 // no visit or Get tickets counting from it (the statistics exemption needs a
 // simple way to object). Remembered on this device only.
 const NO_COUNT_KEY='bw_no_count';
-function countingOn(){try{return localStorage.getItem(NO_COUNT_KEY)!=='1'}catch(e){return true}}
+// Bots, crawlers and link previewers are never counted (v87).
+const IS_BOT=(()=>{try{return !!navigator.webdriver||/bot|crawl|spider|slurp|googleother|google-inspectiontool|headless|lighthouse|preview|facebookexternalhit|embedly|python|curl|wget|phantomjs/i.test(navigator.userAgent||'')}catch(e){return false}})();
+function countingOn(){if(IS_BOT)return false;try{return localStorage.getItem(NO_COUNT_KEY)!=='1'}catch(e){return true}}
 function setCounting(on){
  try{if(on)localStorage.removeItem(NO_COUNT_KEY);else{localStorage.setItem(NO_COUNT_KEY,'1');localStorage.removeItem(GUEST_ID_KEY)}}catch(e){}
 }
@@ -1283,7 +1302,11 @@ function trackTicketClick(eventId,source){
   body:JSON.stringify({p_event_id:eventId,p_source:source||'app',p_guest_id:authUser?null:(guestId(false)||null)})}).catch(()=>{})}catch(e){}
 }
 ['click','auxclick'].forEach(t=>document.addEventListener(t,e=>{const a=e.target.closest('a[data-ticket-event]');if(a)trackTicketClick(a.dataset.ticketEvent,a.dataset.ticketSource)}));
-function trackGuest(){const id=guestId(true);if(id)rpc('bw_track_guest',{p_guest_id:id}).catch(()=>{})}
+function trackGuest(){
+ const id=guestId(true);if(!id)return;
+ let f={};try{f=JSON.parse(localStorage.getItem(FIRST_SOURCE_KEY)||'{}')||{}}catch(e){}
+ rpc('bw_track_guest_v2',{p_guest_id:id,p_referrer:f.ref||null,p_utm_source:f.us||null,p_utm_medium:f.um||null,p_utm_campaign:f.uc||null}).catch(()=>{})
+}
 function linkGuest(){const id=guestId(false);if(id)rpc('bw_link_guest',{p_guest_id:id}).catch(()=>{})}
 // ---- Installs (v78) ----
 // Counts installs of the app and opens of the installed app for the admin
@@ -2432,7 +2455,7 @@ async function loadUserData(){
 </script>
 <script>
 if ('serviceWorker' in navigator) {
-  window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js?v=101', {updateViaCache: 'none'}).catch(console.warn));
+  window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js?v=102', {updateViaCache: 'none'}).catch(console.warn));
 }
 </script>
 </body>

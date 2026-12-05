@@ -17,7 +17,7 @@
 <div class="card"><h2>Reports <span id="reportCount" class="muted"></span></h2><div class="small">Community events people have reported in the app. Look at each within two days: remove anything illegal or against the terms, and keep the rest. Log what you decided in the online safety records.</div><div id="reports" class="muted" style="margin-top:12px">—</div></div>
 <div class="card"><div class="muted">Unique app users</div><div class="stat" id="count">—</div><div class="small">Unique browser/app IDs seen by Brighton Weekend</div></div>
 <div class="card"><h2>Last 30 days</h2><div class="stat" id="recent">—</div><div class="small">Unique IDs with a visit in the last 30 days</div></div>
-<div class="card"><h2>Guests</h2><div class="stat" id="guests30">—</div><div class="small">Guest devices with a visit in the last 30 days</div><div style="margin-top:12px" id="guestDetail" class="muted">—</div></div>
+<div class="card"><h2>Guests</h2><div class="stat" id="guests30">—</div><div class="small">Guest devices with a visit in the last 30 days</div><div style="margin-top:12px" id="guestDetail" class="muted">—</div><div style="margin-top:12px" class="small">New guests by source, last 30 days</div><ol id="guestSources" class="muted"></ol></div>
 <div class="card"><h2>Avatar switches</h2><div class="stat" id="avatarPeople">—</div><div class="small">People who have changed their avatar at least once (out of <span id="avatarProfiles">—</span> accounts)</div><div style="margin-top:12px" id="avatarDetail" class="muted">—</div></div>
 <div class="card"><h2>Get tickets taps</h2><div class="stat" id="tickets30">—</div><div class="small">Taps on a ticket link in the last 30 days</div><div style="margin-top:12px" id="ticketDetail" class="muted">—</div><ol id="ticketTop" class="muted"></ol></div>
 <div class="card"><h2>App installs</h2><div class="stat" id="installs30">—</div><div class="small">Installs in the last 30 days (home screen apps on phones, tablets and computers)</div><div style="margin-top:12px" id="installDetail" class="muted">—</div></div>
@@ -39,7 +39,8 @@ async function load(){
  $('count').textContent=data?.total_users ?? '0';
  $('recent').textContent=data?.recent_users ?? '0';
  $('guests30').textContent=data?.recent_guests ?? '0';
- {const g=Number(data?.total_guests)||0,c=Number(data?.converted_guests)||0;$('guestDetail').textContent=`${g} guest device${g===1?'':'s'} seen in total · ${c} signed up${g?` (${Math.round(c/g*100)}%)`:''}`;}
+ {const g=Number(data?.total_guests)||0,c=Number(data?.converted_guests)||0;$('guestDetail').textContent=`${g} guest device${g===1?'':'s'} seen in total · ${c} signed up${g?` (${Math.round(c/g*100)}%)`:''}`;
+  const ol=$('guestSources');ol.textContent='';(data?.guest_sources||[]).forEach(r=>{const li=document.createElement('li');li.textContent=`${r.source} (${r.n}${Number(r.signed_up)?`, ${r.signed_up} signed up`:''})`;ol.appendChild(li)});}
  {const a=data?.avatars||{},n=x=>Number(x)||0,since=d=>d?' · counting since '+new Date(d).toLocaleDateString('en-GB'):' · nothing recorded yet';
   $('avatarPeople').textContent=n(a.people);$('avatarProfiles').textContent=n(a.profiles);
   $('avatarDetail').textContent=`${n(a.total)} switch${n(a.total)===1?'':'es'} in total, ${n(a.recent)} in the last 30 days`+((a.popular||[]).length?' · most chosen: '+a.popular.map(p=>`${p.icon} (${p.n})`).join(', '):'')+since(a.since);

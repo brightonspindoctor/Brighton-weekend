@@ -199,6 +199,11 @@ festivals into `events.json`.
   each person ticked as seen, read and written only through
   `bw_my_acts_seen` and `bw_set_act_seen` (at most 3,000 ticks each); rows go
   with the account.
+- `v87` (guest sources, 5 December 2026): bots and crawlers are no longer
+  counted as guests (checked in the app and again by `bw_track_guest` from the
+  user agent). A new guest's first visit records the linking site's host name
+  and any `utm_source` / `utm_medium` / `utm_campaign` tags on
+  `bw_guest_visits` (via `bw_track_guest_v2`); the admin page lists new guests by source for 30 days.
 - Backups: an encrypted copy every night once two secrets are set; see
   `BACKUPS.md`.
 - When you change the database, add a new numbered file, run it in the
