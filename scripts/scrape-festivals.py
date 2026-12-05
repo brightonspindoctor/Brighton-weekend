@@ -478,7 +478,7 @@ def add_curated(festivals):
         keep.append(dict(c,date_end=de.isoformat(),source=c.get("source") or c.get("detail_url") or c.get("ticket_url")))
     names={norm(c["title"]) for c in keep}; ids={c["id"] for c in keep}
     out=[f for f in festivals if norm(f["title"]) not in names and f["id"] not in ids]
-    print(f"Curated Brighton festivals: {len(keep)} published, {len(festivals)-len(out)} scraped copies replaced")
+    print(f"Curated festivals: {len(keep)} published, {len(festivals)-len(out)} scraped copies replaced")
     return sorted(out+keep,key=lambda x:(x["date"],x["title"]))
 
 def merge(items):

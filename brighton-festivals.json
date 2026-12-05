@@ -1,5 +1,5 @@
 {
-  "description": "Hand-confirmed Brighton & Hove festivals. The daily festival refresh always includes these (replacing any scraped copy) until they end. To add one, copy an entry, give it a new id (festival:<name>:<start date>) and fill in the details. Keep an existing id unchanged when updating dates, so saved Interested/Going choices stay attached.",
+  "description": "Hand-confirmed festivals, mostly in Brighton & Hove, plus festivals elsewhere whose separate dates the sources don't list. The daily festival refresh always includes these (replacing any scraped copy) until they end. To add one, copy an entry, give it a new id (festival:<name>:<start date>) and fill in the details. Keep an existing id unchanged when updating dates, so saved Interested/Going choices stay attached.",
   "festivals": [
     {
       "id": "festival:brighton-festival:2027-05-01",
@@ -46,6 +46,18 @@
       "detail_url": "https://gloriousdayfestival.co.uk/"
     },
     {
+      "id": "festival:on-the-beach:2027-07-09",
+      "title": "On The Beach",
+      "date": "2027-07-09",
+      "date_end": "2027-07-25",
+      "location": "Brighton Beach",
+      "location_display": "Brighton Beach, Madeira Drive, Brighton",
+      "category": "Music",
+      "ticket_url": "https://www.onthebeachbrighton.com/",
+      "detail_url": "https://www.onthebeachbrighton.com/",
+      "official_url": "https://www.onthebeachbrighton.com/"
+    },
+    {
       "id": "festival:at-the-edge-of-the-sea-xvii:2027-08-06",
       "title": "At The Edge Of The Sea XVII",
       "date": "2027-08-06",
@@ -55,6 +67,30 @@
       "category": "Music",
       "ticket_url": "https://www.scopitones.co.uk/ateots",
       "detail_url": "https://www.scopitones.co.uk/ateots"
+    },
+    {
+      "id": "festival:all-points-east:2027-08-20",
+      "title": "All Points East",
+      "date": "2027-08-20",
+      "date_end": "2027-08-20",
+      "location": "London",
+      "location_display": "Victoria Park, London",
+      "category": "Music",
+      "ticket_url": "https://www.axs.com/uk/events/1705445/20th-august-2027-tickets?skin=allpointseast",
+      "detail_url": "https://www.allpointseastfestival.com/events/the-chemical-brothers-fri-20-aug",
+      "official_url": "https://www.allpointseastfestival.com/"
+    },
+    {
+      "id": "festival:all-points-east:2027-08-27",
+      "title": "All Points East",
+      "date": "2027-08-27",
+      "date_end": "2027-08-27",
+      "location": "London",
+      "location_display": "Victoria Park, London",
+      "category": "Music",
+      "ticket_url": "https://www.axs.com/uk/events/1637033/phoebe-bridgers-tickets?skin=allpointseast",
+      "detail_url": "https://www.allpointseastfestival.com/events/phoebe-bridgers-fri-27-aug",
+      "official_url": "https://www.allpointseastfestival.com/"
     },
     {
       "id": "festival:brighton-mod-weekender:2027-08-27",
