@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05",
-  "range_start": "2026-12-05",
+  "updated": "2026-12-06",
+  "range_start": "2026-12-06",
   "range_end": "2027-12-31",
   "sources": [
     "VisitBrighton",
@@ -354,6 +354,19 @@
       "location_display": "Oldham"
     },
     {
+      "title": "Are You Listening?",
+      "date": "2027-05-08",
+      "date_end": "2027-05-08",
+      "location": "Reading",
+      "category": "Other",
+      "ticket_url": "https://areyoulistening.gigantic.com/are-you-listening-festival-tickets",
+      "source": "https://fezzy.uk/search/",
+      "detail_url": "https://fezzy.uk/festival/are-you-listening/",
+      "official_url": "https://www.areyoulistening.org.uk/",
+      "id": "festival:are-you-listening:2027-05-08",
+      "location_display": "Reading"
+    },
+    {
       "title": "Incineration Festival",
       "date": "2027-05-08",
       "date_end": "2027-05-08",
@@ -363,20 +376,6 @@
       "source": "https://fezzy.uk/search/",
       "detail_url": "https://fezzy.uk/festival/incineration-festival/",
       "official_url": "https://incinerationfest.com/",
-      "dates_from": "official site",
-      "lineup": [
-        "Mayhem",
-        "Left to Die",
-        "Akercocke",
-        "Messa",
-        "Annotations of an Autopsy",
-        "Profanatica",
-        "BAEST",
-        "Underdark",
-        "Tithe",
-        "Lifelover"
-      ],
-      "lineup_from": "https://incinerationfest.com/",
       "id": "festival:incineration-festival:2027-05-08",
       "location_display": "Camden, London"
     },
@@ -496,6 +495,19 @@
       "official_url": "https://woodfestival.com/",
       "id": "festival:wood-festival:2027-05-21",
       "location_display": "Wallingford"
+    },
+    {
+      "title": "A Stone's Throw",
+      "date": "2027-05-22",
+      "date_end": "2027-05-22",
+      "location": "North East",
+      "category": "Other",
+      "ticket_url": "https://www.gigantic.com/a-stone-s-throw-tickets/north-shields-various-venues/2027-05-22-12-30",
+      "source": "https://fezzy.uk/search/",
+      "detail_url": "https://fezzy.uk/festival/a-stones-throw/",
+      "official_url": "https://astonesthrowfestival.co.uk/",
+      "id": "festival:a-stone-s-throw:2027-05-22",
+      "location_display": "North East"
     },
     {
       "title": "In It Together Festival",
@@ -678,6 +690,19 @@
       "official_url": "https://bournemouth7s.com/",
       "id": "festival:bournemouth-7s:2027-05-28",
       "location_display": "South West"
+    },
+    {
+      "title": "Chippenham Folk Festival",
+      "date": "2027-05-28",
+      "date_end": "2027-05-31",
+      "location": "Chippenham",
+      "category": "Music",
+      "ticket_url": "https://chippfolk.co.uk/",
+      "source": "https://fezzy.uk/search/",
+      "detail_url": "https://fezzy.uk/festival/chippenham-folk-festival/",
+      "official_url": "https://chippfolk.co.uk/",
+      "id": "festival:chippenham-folk-festival:2027-05-28",
+      "location_display": "Chippenham"
     },
     {
       "title": "ClubFest",
@@ -1007,6 +1032,19 @@
       "location_display": "West Midlands"
     },
     {
+      "title": "Sisters in the Wild Summer Gathering",
+      "date": "2027-06-04",
+      "date_end": "2027-06-06",
+      "location": "North West",
+      "category": "Other",
+      "ticket_url": "https://sistersinthewild.com/events/summer-gathering",
+      "source": "https://fezzy.uk/search/",
+      "detail_url": "https://fezzy.uk/festival/sisters-in-the-wild-summer-gathering/",
+      "official_url": "https://sistersinthewild.com/events/summer-gathering",
+      "id": "festival:sisters-in-the-wild-summer-gathering:2027-06-04",
+      "location_display": "North West"
+    },
+    {
       "title": "The Great Estate Festival",
       "date": "2027-06-04",
       "date_end": "2027-06-06",
@@ -1264,7 +1302,6 @@
       "source": "https://fezzy.uk/search/",
       "detail_url": "https://fezzy.uk/festival/north-downs-mountain-festival/",
       "official_url": "https://www.northdownsmountainfestival.com/",
-      "dates_from": "official site",
       "id": "festival:north-downs-mountain-festival:2027-06-11",
       "location_display": "South East"
     },
@@ -1510,6 +1547,19 @@
       "official_url": "https://wildwoodfestival.co.uk/",
       "id": "festival:the-wild-wood-disco:2027-06-18",
       "location_display": "Linton"
+    },
+    {
+      "title": "Vale of Evesham National Morris Weekend",
+      "date": "2027-06-18",
+      "date_end": "2027-06-20",
+      "location": "Evesham",
+      "category": "Other",
+      "ticket_url": "https://nationalmorrisweekend.co.uk/",
+      "source": "https://fezzy.uk/search/",
+      "detail_url": "https://fezzy.uk/festival/vale-of-evesham-national-morris-weekend/",
+      "official_url": "https://nationalmorrisweekend.co.uk/",
+      "id": "festival:vale-of-evesham-national-morris-weekend:2027-06-18",
+      "location_display": "Evesham"
     },
     {
       "title": "Africa Oye",
@@ -2198,7 +2248,6 @@
       "source": "https://fezzy.uk/search/",
       "detail_url": "https://fezzy.uk/festival/samadhi-fest/",
       "official_url": "https://www.samadhi.org.uk/event/samadhi-fest-2027/",
-      "dates_from": "official site",
       "id": "festival:samadhi-fest:2027-07-10",
       "location_display": "West Midlands"
     },
@@ -2343,6 +2392,19 @@
       "official_url": "https://fantasyforest.co.uk/",
       "id": "festival:fantasy-forest-sudeley:2027-07-16",
       "location_display": "South West"
+    },
+    {
+      "title": "Festival at the Edge",
+      "date": "2027-07-16",
+      "date_end": "2027-07-18",
+      "location": "Bromyard",
+      "category": "Food & Drink",
+      "ticket_url": "https://www.festivalattheedge.org/",
+      "source": "https://fezzy.uk/search/",
+      "detail_url": "https://fezzy.uk/festival/festival-at-the-edge/",
+      "official_url": "https://www.festivalattheedge.org/",
+      "id": "festival:festival-at-the-edge:2027-07-16",
+      "location_display": "Bromyard"
     },
     {
       "title": "Maid of Stone Festival",
@@ -2674,14 +2736,14 @@
       "title": "Out & Wild",
       "date": "2027-07-23",
       "date_end": "2027-07-26",
-      "location": "UK",
+      "location": "Ardingly",
       "category": "Wellness",
-      "ticket_url": "https://www.outandwild.co.uk/",
+      "ticket_url": "https://www.outandwild.co.uk/book-tickets",
       "source": "https://fezzy.uk/search/",
       "detail_url": "https://fezzy.uk/festival/out-wild/",
       "official_url": "https://www.outandwild.co.uk/",
       "id": "festival:out-wild:2027-07-23",
-      "location_display": "UK"
+      "location_display": "Ardingly"
     },
     {
       "title": "SeekOut Festival",
@@ -3590,6 +3652,50 @@
       "source": "https://fezzy.uk/search/",
       "detail_url": "https://fezzy.uk/festival/one-love-festival/",
       "official_url": "https://www.onelovefestival.co.uk/",
+      "dates_from": "official site",
+      "lineup": [
+        "The Sabres of Paradise",
+        "Sanchia Izbak",
+        "The Cimarons",
+        "Aba Shanti-I",
+        "Ross Harper",
+        "Jumpin Jack Frost",
+        "GOSIA",
+        "Saxon Sound System",
+        "Ray Keith",
+        "Qualitex Sound System",
+        "SuperCLAUD",
+        "Coxsone Sound System",
+        "Don Campbell",
+        "Future Sounds Radio Showcase",
+        "Luv Injection Music",
+        "Chris Coco",
+        "Nick Manasseh",
+        "Kezza Inna Jungle",
+        "V Rocket International Sound System",
+        "Love Express Sound Presents…",
+        "Drum Club Sound System",
+        "Mixmaster Morris",
+        "Earl Gateshead",
+        "Peter D Rose",
+        "PETRU…",
+        "Dan Wiltshire",
+        "Stika",
+        "Scratchalus & Empress Reggae",
+        "ALL TONE ROCKERS SOUND SYSTEM",
+        "Tape Twelve",
+        "Au",
+        "Supercharge Sound System",
+        "Princess Nadine",
+        "FURU",
+        "CITY WALL RECORDS – presents",
+        "ACROS & Rory Moran",
+        "DJ FATALITY",
+        "DJ Kooki",
+        "DJ Dan Watts",
+        "K-CO + Finesse Empress"
+      ],
+      "lineup_from": "https://www.onelovefestival.co.uk/",
       "id": "festival:one-love-festival:2027-08-20",
       "location_display": "Lewes"
     },
@@ -3668,7 +3774,6 @@
       "source": "https://fezzy.uk/search/",
       "detail_url": "https://fezzy.uk/festival/lincs-summer-sounds/",
       "official_url": "https://wildfestivals.co.uk/lincolnshire_wild_festival.html",
-      "dates_from": "official site",
       "id": "festival:lincs-summer-sounds:2027-08-23",
       "location_display": "Boston, Lincolnshire"
     },
@@ -3684,6 +3789,19 @@
       "official_url": "https://www.beermageddon.co.uk/",
       "id": "festival:beermageddon:2027-08-26",
       "location_display": "Bromsgrove"
+    },
+    {
+      "title": "Cornwall Folk Festival",
+      "date": "2027-08-26",
+      "date_end": "2027-08-30",
+      "location": "Wadebridge",
+      "category": "Music",
+      "ticket_url": "https://cornwallfolkfestival.com/wp/event/festival-tickets/",
+      "source": "https://fezzy.uk/search/",
+      "detail_url": "https://fezzy.uk/festival/cornwall-folk-festival/",
+      "official_url": "https://cornwallfolkfestival.com/wp/",
+      "id": "festival:cornwall-folk-festival:2027-08-26",
+      "location_display": "Wadebridge"
     },
     {
       "title": "Creamfields",
@@ -4219,6 +4337,19 @@
       "official_url": "https://busfest.org/",
       "id": "festival:busfest:2027-09-10",
       "location_display": "West Midlands"
+    },
+    {
+      "title": "Down at the Abbey",
+      "date": "2027-09-10",
+      "date_end": "2027-09-11",
+      "location": "Reading",
+      "category": "Other",
+      "ticket_url": "https://downattheabbey.gigantic.com/down-at-the-abbey-tickets-gcmp/575882999",
+      "source": "https://fezzy.uk/search/",
+      "detail_url": "https://fezzy.uk/festival/down-at-the-abbey/",
+      "official_url": "https://downattheabbey.co.uk/",
+      "id": "festival:down-at-the-abbey:2027-09-10",
+      "location_display": "Reading"
     },
     {
       "title": "Mucky Weekender",
