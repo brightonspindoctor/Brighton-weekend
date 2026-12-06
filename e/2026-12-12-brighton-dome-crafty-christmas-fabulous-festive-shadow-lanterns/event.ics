@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-12-brighton-dome-crafty-christmas-fabulous-festive-shadow-lante
+ rns@brightonweekend.co.uk
+DTSTAMP:20261212T000000Z
+DTSTART:20261212T110000Z
+DTEND:20261212T170000Z
+SUMMARY:Crafty Christmas: Fabulous Festive Shadow Lanterns
+LOCATION:Brighton Dome\, Brighton
+DESCRIPTION:Tickets: https://brightondome.org/whats-on/LMz-crafty-christmas
+ -fabulous-festive-shadow-lanterns/\nMore: https://brightonweekend.co.uk/e/
+ 2026-12-12-brighton-dome-crafty-christmas-fabulous-festive-shadow-lanterns
+ /
+URL:https://brightonweekend.co.uk/e/2026-12-12-brighton-dome-crafty-christm
+ as-fabulous-festive-shadow-lanterns/
+END:VEVENT
+END:VCALENDAR

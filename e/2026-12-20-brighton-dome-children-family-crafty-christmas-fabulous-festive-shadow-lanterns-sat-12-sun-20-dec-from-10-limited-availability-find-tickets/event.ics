@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-20-brighton-dome-children-family-crafty-christmas-fabulous-fest
+ ive-shadow-lanterns-sat-12-sun-20-dec-from-10-limited-availability-find-ti
+ ckets@brightonweekend.co.uk
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Children & Family Crafty Christmas: Fabulous Festive Shadow Lantern
+ s Sat 12
+LOCATION:Brighton Dome\, Brighton
+DESCRIPTION:Tickets: https://brightondome.org/whats-on/LMz-crafty-christmas
+ -fabulous-festive-shadow-lanterns/\nMore: https://brightonweekend.co.uk/e/
+ 2026-12-20-brighton-dome-children-family-crafty-christmas-fabulous-festive
+ -shadow-lanterns-sat-12-sun-20-dec-from-10-limited-availability-find-ticke
+ ts/
+URL:https://brightonweekend.co.uk/e/2026-12-20-brighton-dome-children-famil
+ y-crafty-christmas-fabulous-festive-shadow-lanterns-sat-12-sun-20-dec-from
+ -10-limited-availability-find-tickets/
+END:VEVENT
+END:VCALENDAR

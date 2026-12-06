@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-12-glyndebourne-view@brightonweekend.co.uk
+DTSTAMP:20261212T000000Z
+DTSTART:20261212T140000Z
+DTEND:20261212T170000Z
+SUMMARY:View
+LOCATION:Glyndebourne\, near Lewes
+DESCRIPTION:Tickets: https://tickets.glyndebourne.com/syos/performance/2845
+ 6\nMore: https://brightonweekend.co.uk/e/2026-12-12-glyndebourne-view/
+URL:https://brightonweekend.co.uk/e/2026-12-12-glyndebourne-view/
+END:VEVENT
+END:VCALENDAR

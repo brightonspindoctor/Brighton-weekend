@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-02-theatre-royal-brighton-agatha-christie-s-the-hollow@brighton
+ weekend.co.uk
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Agatha Christie's The Hollow
+LOCATION:Theatre Royal Brighton\, Brighton
+DESCRIPTION:Tickets: https://www.atgtickets.com/shows/agatha-christies-the-
+ hollow/theatre-royal-brighton/calendar/\nMore: https://brightonweekend.co.
+ uk/e/2027-02-02-theatre-royal-brighton-agatha-christie-s-the-hollow/
+URL:https://brightonweekend.co.uk/e/2027-02-02-theatre-royal-brighton-agath
+ a-christie-s-the-hollow/
+END:VEVENT
+END:VCALENDAR

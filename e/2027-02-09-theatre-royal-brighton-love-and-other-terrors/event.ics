@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-09-theatre-royal-brighton-love-and-other-terrors@brightonweeken
+ d.co.uk
+DTSTAMP:20270209T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Love and Other Terrors
+LOCATION:Theatre Royal Brighton\, Brighton
+DESCRIPTION:Tickets: https://www.atgtickets.com/shows/love-and-other-terror
+ s/theatre-royal-brighton/calendar/\nMore: https://brightonweekend.co.uk/e/
+ 2027-02-09-theatre-royal-brighton-love-and-other-terrors/
+URL:https://brightonweekend.co.uk/e/2027-02-09-theatre-royal-brighton-love-
+ and-other-terrors/
+END:VEVENT
+END:VCALENDAR

@@ -6,8 +6,8 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-01-28-green-door-store-tv-priest@brightonweekend.co.uk
 DTSTAMP:20270128T000000Z
-DTSTART;VALUE=DATE:20270128
-DTEND;VALUE=DATE:20270129
+DTSTART:20270128T190000Z
+DTEND:20270128T220000Z
 SUMMARY:TV Priest
 LOCATION:Green Door Store\, Brighton
 DESCRIPTION:Tickets: https://thegreendoorstore.co.uk/events/tv-priest/\nMor
