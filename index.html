@@ -359,6 +359,8 @@ input[type=date],input[type=time]{min-width:0;-webkit-appearance:none;appearance
 .festival-card .festival-location{font-size:var(--bw-text-sm);color:var(--bw-muted);margin-top:var(--bw-space-1)}
 .festival-card .festival-headliners{font-size:var(--bw-text-sm);color:var(--bw-cream);margin-top:var(--bw-space-1);font-weight:700}
 .festival-card .festival-headliners span{color:var(--bw-muted);font-weight:600}
+.people-card .festival-headliners{font-size:var(--bw-text-sm);color:var(--bw-cream);margin-top:var(--bw-space-1);font-weight:700}
+.people-card .festival-headliners span{color:var(--bw-muted);font-weight:600}
 .festival-card.has-lineup{cursor:pointer}
 .festival-card .lineup-bar{display:flex;align-items:center;gap:var(--bw-space-3);flex-wrap:wrap;margin-top:var(--bw-space-2)}
 .festival-card .lineup-bar .lineup-toggle{margin-top:0}
@@ -1966,7 +1968,7 @@ function renderPeople(){
   const sections=people.length?`<div class="happening-group"><div class="happening-people">${people.map(x=>`<div class="happening-person"><i class="social-icon profile"><img class="avatar" src="${iconSrc(userIcon(x.user_id))}" alt="" loading="lazy" decoding="async"></i><span class="happening-person-name">${esc(x.user_name)}</span>${statusPill(x.status)}</div>`).join('')}</div></div>`:'';
   const you=mine?`<div class="happening-you"><span class="happening-person-name">You</span>${statusPill(mine)}</div>`:'';
   const quiet=!sections&&inCrew?'<div class="note happening-quiet">No one in your crew has responded yet.</div>':'';
-  return `<div class="people-card card"><div class="top"><div><h3>${esc(e.title)}${e.is_custom?` <span class="added-by">community added</span>`:''}</h3><div class="meta">${String(e.id||'').startsWith('festival:')?esc((e.location_display||e.location||'UK')+' · '+festivalDateLabel(e)):[esc(e.venue_display||e.venue),esc((parseEventDate(e.date)||new Date()).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'})),timeRange(e)].filter(Boolean).join(' · ')}</div></div>${cardFlags(e)}</div>${you}${summary.length?`<div class="happening-summary">${summary.join('')}</div>`:''}${sections}${quiet}${commitmentButtons(e,mine?{status:mine}:null)}<div class="actions">${ticketLink(e)}${listenLink(e)}${moreMenu(e,{genre:false})}</div></div>`;
+  return `<div class="people-card card"><div class="top"><div><h3>${esc(e.title)}${e.is_custom?` <span class="added-by">community added</span>`:''}</h3><div class="meta">${String(e.id||'').startsWith('festival:')?esc((e.location_display||e.location||'UK')+' · '+festivalDateLabel(e)):[esc(e.venue_display||e.venue),esc((parseEventDate(e.date)||new Date()).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'})),timeRange(e)].filter(Boolean).join(' · ')}</div>${String(e.id||'').startsWith('festival:')?festivalHeadlinersHtml(e,3):''}</div>${cardFlags(e)}</div>${you}${summary.length?`<div class="happening-summary">${summary.join('')}</div>`:''}${sections}${quiet}${commitmentButtons(e,mine?{status:mine}:null)}<div class="actions">${ticketLink(e)}${listenLink(e)}${moreMenu(e,{genre:false})}</div></div>`;
  }).join('');
  $('peopleList').innerHTML=html+rosterHtml;
 }
@@ -2001,7 +2003,8 @@ function festivalTicketLink(f){const u=safeUrl(f.ticket_url);return u?'<a class=
 // festival id, so they only show for that year's edition).
 let festivalHeadliners={};
 function festivalNames(list,skip){const seen=new Set(skip||[]);return (Array.isArray(list)?list:[]).filter(x=>typeof x==='string'&&x.trim()&&!seen.has(x)&&seen.add(x))}
-function festivalHeadlinersHtml(f){const h=festivalNames(festivalHeadliners[f.id]?.headliners);return h.length?'<div class="festival-headliners"><span>Headliners</span> '+h.map(esc).join(', ')+'</div>':''}
+// max: show only the first few (Happenings cards show the top 3).
+function festivalHeadlinersHtml(f,max){const h=festivalNames(festivalHeadliners[f.id]?.headliners).slice(0,max||Infinity);return h.length?'<div class="festival-headliners"><span>Headliners</span> '+h.map(esc).join(', ')+'</div>':''}
 // The opened card: everyone announced beyond the card's headliners, A to Z (a
 // leading "The" is ignored). A multi-day festival whose entry has 'days' is
 // grouped by day, each day's headliners first; acts with no day come last.
@@ -2455,7 +2458,7 @@ async function loadUserData(){
 </script>
 <script>
 if ('serviceWorker' in navigator) {
-  window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js?v=102', {updateViaCache: 'none'}).catch(console.warn));
+  window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js?v=103', {updateViaCache: 'none'}).catch(console.warn));
 }
 </script>
 </body>
