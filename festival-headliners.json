@@ -504,6 +504,27 @@
         ]
       },
       "days_source": "https://www.onthebeachbrighton.com/"
+    },
+    "festival:foodies-festival-brighton:2027-05-01": {
+      "headliners": [
+        "Vengaboys",
+        "Scouting For Girls",
+        "Boyzlife"
+      ],
+      "source": "https://foodiesfestival.com/events/brighton-2/",
+      "checked": "2026-12-06",
+      "days": {
+        "2027-05-01": [
+          "Vengaboys"
+        ],
+        "2027-05-02": [
+          "Scouting For Girls"
+        ],
+        "2027-05-03": [
+          "Boyzlife"
+        ]
+      },
+      "days_source": "https://foodiesfestival.com/events/brighton-2/"
     }
   }
 }

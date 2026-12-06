@@ -13,6 +13,18 @@
       "detail_url": "https://brightonfestival.org/"
     },
     {
+      "id": "festival:foodies-festival-brighton:2027-05-01",
+      "title": "Foodies Festival Brighton",
+      "date": "2027-05-01",
+      "date_end": "2027-05-03",
+      "location": "Preston Park",
+      "location_display": "Preston Park, Brighton",
+      "category": "Food & Drink",
+      "ticket_url": "https://foodies.seetickets.com/tour/foodies-festival?startdate=01-05-2027&enddate=03-05-2027",
+      "detail_url": "https://foodiesfestival.com/events/brighton-2/",
+      "official_url": "https://foodiesfestival.com/events/brighton-2/"
+    },
+    {
       "id": "festival:brighton-fringe:2027-05-07",
       "title": "Brighton Fringe",
       "date": "2027-05-07",
