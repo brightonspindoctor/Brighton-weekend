@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-30-the-hope-ruin-that-70s-night-pride-glam-rock-edition@brighto
+ nweekend.co.uk
+DTSTAMP:20270730T000000Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:That 70s Night: Pride Glam Rock Edition
+LOCATION:The Hope & Ruin\, Brighton
+DESCRIPTION:Tickets: https://www.fatsoma.com/e/8ibm701f/that-70s-night-prid
+ e-glam-rock-edition\nMore: https://brightonweekend.co.uk/e/2027-07-30-the-
+ hope-ruin-that-70s-night-pride-glam-rock-edition/
+URL:https://brightonweekend.co.uk/e/2027-07-30-the-hope-ruin-that-70s-night
+ -pride-glam-rock-edition/
+END:VEVENT
+END:VCALENDAR

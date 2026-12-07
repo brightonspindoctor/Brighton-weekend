@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-03-the-pipeline-cob@brightonweekend.co.uk
+DTSTAMP:20270103T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Cob
+LOCATION:The Pipeline\, Brighton
+DESCRIPTION:Tickets: https://www.ents24.com/ticket/buy/url/aHR0cHM6Ly90aWNr
+ ZXRzLmVudHMyNC5jb20vZXZlbnQvY29iLWxpdmUtYXQtdGhlLXBpcGVsaW5lLWJyaWdodG9uL3
+ RoZS1waXBlbGluZS8zNzYzMTcw/supplier/SeeTickets/suppliedid/Mzc2MzE3MA/ticke
+ tid/8214433/checksum/d46559504acb3aa5b2f30bbf3c266c99/track/true?title=Cob
+ +Live+at+the+Pipeline%2C+Brighton&badge=&venueId=57176\nMore: https://brig
+ htonweekend.co.uk/e/2027-01-03-the-pipeline-cob/
+URL:https://brightonweekend.co.uk/e/2027-01-03-the-pipeline-cob/
+END:VEVENT
+END:VCALENDAR

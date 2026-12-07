@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-31-chalk-new-years-eve-2026@brightonweekend.co.uk
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:New Years Eve 2026
+LOCATION:CHALK\, Brighton
+DESCRIPTION:Tickets: https://chalkvenue.com/event/new-years-eve-2026-2026-1
+ 2-31\nMore: https://brightonweekend.co.uk/e/2026-12-31-chalk-new-years-eve
+ -2026/
+URL:https://brightonweekend.co.uk/e/2026-12-31-chalk-new-years-eve-2026/
+END:VEVENT
+END:VCALENDAR

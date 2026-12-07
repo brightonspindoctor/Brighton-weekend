@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-29-the-hope-ruin-she-keeps-bees@brightonweekend.co.uk
+DTSTAMP:20270329T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:She Keeps Bees
+LOCATION:The Hope & Ruin\, Brighton
+DESCRIPTION:Tickets: https://www.fatsoma.com/e/kcwi8r0f/she-keeps-bees\nMor
+ e: https://brightonweekend.co.uk/e/2027-03-29-the-hope-ruin-she-keeps-bees
+ /
+URL:https://brightonweekend.co.uk/e/2027-03-29-the-hope-ruin-she-keeps-bees
+ /
+END:VEVENT
+END:VCALENDAR

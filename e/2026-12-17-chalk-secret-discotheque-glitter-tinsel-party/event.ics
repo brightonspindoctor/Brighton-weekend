@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-17-chalk-secret-discotheque-glitter-tinsel-party@brightonweeken
+ d.co.uk
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Secret Discotheque Glitter Tinsel Party
+LOCATION:CHALK\, Brighton
+DESCRIPTION:Tickets: https://chalkvenue.com/event/secret-discotheque-glitte
+ r-tinsel-party\nMore: https://brightonweekend.co.uk/e/2026-12-17-chalk-sec
+ ret-discotheque-glitter-tinsel-party/
+URL:https://brightonweekend.co.uk/e/2026-12-17-chalk-secret-discotheque-gli
+ tter-tinsel-party/
+END:VEVENT
+END:VCALENDAR

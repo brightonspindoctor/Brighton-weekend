@@ -6,8 +6,8 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-13-brighton-dome-larry-dean-hellbent@brightonweekend.co.uk
 DTSTAMP:20261213T000000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTART:20261213T193000Z
+DTEND:20261213T230000Z
 SUMMARY:Larry Dean: Hellbent
 LOCATION:Brighton Dome\, Brighton
 DESCRIPTION:Tickets: https://brightondome.org/whats-on/L8h-larry-dean-hellb

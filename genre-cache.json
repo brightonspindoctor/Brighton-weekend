@@ -711,8 +711,8 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "And Now We're All Doomed",
-  "checked": "2026-10-13",
-  "v": 3
+  "checked": "2026-12-07",
+  "v": 4
  },
  "and now were all doomed luzz pocket lint": {
   "bucket": null,
@@ -2923,6 +2923,16 @@
   "checked": "2026-11-22",
   "v": 4
  },
+ "clericbeast": {
+  "mbid": "e03c9487-339f-4498-bd75-2d65387e37b7",
+  "name": "clericbeast",
+  "genres": [],
+  "bucket": null,
+  "reason": "no genre tags",
+  "act": "Clericbeast",
+  "checked": "2026-12-07",
+  "v": 4
+ },
  "closed for boxing day": {
   "bucket": null,
   "reason": "not in MusicBrainz",
@@ -2938,6 +2948,13 @@
   "reason": "no genre tags",
   "act": "Clover Stieve",
   "checked": "2026-10-11",
+  "v": 4
+ },
+ "cob": {
+  "bucket": null,
+  "reason": "5 artists share this name",
+  "act": "Cob",
+  "checked": "2026-12-07",
   "v": 4
  },
  "cockney rejects": {
@@ -4381,6 +4398,26 @@
   "checked": "2026-11-12",
   "v": 4
  },
+ "dog unit": {
+  "mbid": "99daf211-147c-4e6c-b458-2c8a42832429",
+  "name": "Dog Unit",
+  "genres": [
+   {
+    "name": "instrumental rock",
+    "count": 1
+   },
+   {
+    "name": "post-rock",
+    "count": 1
+   }
+  ],
+  "spotify": "6AgUBiASnQufBjqqNtE3qj",
+  "bucket": "Indie & Rock",
+  "reason": "tagged",
+  "act": "Dog Unit",
+  "checked": "2026-12-07",
+  "v": 4
+ },
  "dominik diamond sings the video games": {
   "bucket": null,
   "reason": "not in MusicBrainz",
@@ -4438,6 +4475,21 @@
   "reason": "not in MusicBrainz",
   "act": "Dr. Xand van Tulleken",
   "checked": "2026-10-06"
+ },
+ "dubinski": {
+  "mbid": "a476fdeb-f651-42cd-808e-25c52ce4dd27",
+  "name": "Dubinski",
+  "genres": [
+   {
+    "name": "indie rock",
+    "count": 1
+   }
+  ],
+  "bucket": null,
+  "reason": "genres unclear",
+  "act": "Dubinski",
+  "checked": "2026-12-07",
+  "v": 4
  },
  "duel family of strangers": {
   "bucket": null,
@@ -5170,6 +5222,13 @@
   "reason": "19 artists share this name",
   "act": "Feel",
   "checked": "2026-11-16",
+  "v": 4
+ },
+ "feet": {
+  "bucket": null,
+  "reason": "2 artists share this name",
+  "act": "FEET",
+  "checked": "2026-12-07",
   "v": 4
  },
  "field trip": {
@@ -7888,6 +7947,17 @@
   "checked": "2026-10-11",
   "v": 2
  },
+ "jayler": {
+  "mbid": "aa379228-6e3d-4d7d-8e76-0f7193efe9e8",
+  "name": "Jayler",
+  "genres": [],
+  "spotify": "2cqlQm5f8HXjQ7LCMVsZ7f",
+  "bucket": null,
+  "reason": "no genre tags",
+  "act": "Jayler",
+  "checked": "2026-12-07",
+  "v": 4
+ },
  "jaylor": {
   "bucket": null,
   "reason": "not in MusicBrainz",
@@ -8668,6 +8738,17 @@
   "reason": "not in MusicBrainz",
   "act": "King Effers / Not The Face / The Glitterbombs",
   "checked": "2026-10-06"
+ },
+ "king falcon": {
+  "mbid": "4b178212-67a8-4231-acc0-b5cde8f27017",
+  "name": "King Falcon",
+  "genres": [],
+  "spotify": "65CoIqXCFvKUzD0WfKhyq2",
+  "bucket": null,
+  "reason": "no genre tags",
+  "act": "King Falcon",
+  "checked": "2026-12-07",
+  "v": 4
  },
  "kings of the rollers": {
   "mbid": "21382a0a-d615-4c1e-81a4-ae610acbd627",
@@ -9461,6 +9542,27 @@
   "act": "Luke Kidgell",
   "checked": "2026-10-11",
   "v": 2
+ },
+ "luke sital singh": {
+  "mbid": "f03fe6bb-0fe6-42cf-843c-ef00d8759c8e",
+  "name": "Luke Sital‐Singh",
+  "genres": [
+   {
+    "name": "singer-songwriter",
+    "count": 1
+   }
+  ],
+  "spotify": "3Lw97gGh8bp1MftsYmwJHG",
+  "wikidata": "Q16232430",
+  "wd_genres": [
+   "acid jazz",
+   "traditional folk music"
+  ],
+  "bucket": null,
+  "reason": "genres unclear",
+  "act": "Luke Sital Singh",
+  "checked": "2026-12-07",
+  "v": 4
  },
  "lulu": {
   "bucket": null,
@@ -10552,6 +10654,20 @@
   "checked": "2026-10-13",
   "v": 3
  },
+ "narcolepsy": {
+  "bucket": null,
+  "reason": "2 artists share this name",
+  "act": "Narcolepsy",
+  "checked": "2026-12-07",
+  "v": 4
+ },
+ "narcolepsy quaking aspens and before you head off": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Narcolepsy, Quaking Aspens and Before You Head Off",
+  "checked": "2026-12-07",
+  "v": 4
+ },
  "natalie shay": {
   "mbid": "6d24b614-442a-49ea-ac3a-b5e55f63a4de",
   "name": "Natalie Shay",
@@ -10930,6 +11046,13 @@
   "checked": "2026-10-11",
   "v": 2
  },
+ "northern": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Northern",
+  "checked": "2026-12-07",
+  "v": 4
+ },
  "notes": {
   "bucket": null,
   "reason": "5 artists share this name",
@@ -10976,6 +11099,13 @@
   "reason": "not in MusicBrainz",
   "act": "NYE Special! Take Out the Trash",
   "checked": "2026-11-14",
+  "v": 4
+ },
+ "oakwood": {
+  "bucket": null,
+  "reason": "2 artists share this name",
+  "act": "Oakwood",
+  "checked": "2026-12-07",
   "v": 4
  },
  "ocean colour scene the enemy": {
@@ -11281,6 +11411,13 @@
   "checked": "2026-12-01",
   "v": 4
  },
+ "paradeath": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Paradeath",
+  "checked": "2026-12-07",
+  "v": 4
+ },
  "party 4 u": {
   "bucket": null,
   "reason": "not in MusicBrainz",
@@ -11560,6 +11697,13 @@
   "act": "Phoebe Bridgers",
   "checked": "2026-10-07",
   "spotify": "1r1uxoy19fzMxunt3ONAkG",
+  "v": 4
+ },
+ "phoebe bridgers matinee": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Phoebe Bridgers Matinee",
+  "checked": "2026-12-07",
   "v": 4
  },
  "pigeon": {
@@ -12206,6 +12350,13 @@
   "reason": "genres unclear",
   "act": "Ricky Gervais",
   "checked": "2026-11-11",
+  "v": 4
+ },
+ "rift": {
+  "bucket": null,
+  "reason": "16 artists share this name",
+  "act": "Rift",
+  "checked": "2026-12-07",
   "v": 4
  },
  "rikas": {
@@ -12933,6 +13084,31 @@
   "act": "She Is Risen",
   "checked": "2026-10-22",
   "v": 3
+ },
+ "she keeps bees": {
+  "mbid": "849a5e80-67d6-46b0-b986-657b13faaa10",
+  "name": "She Keeps Bees",
+  "genres": [
+   {
+    "name": "blues rock",
+    "count": 1
+   },
+   {
+    "name": "garage rock",
+    "count": 1
+   },
+   {
+    "name": "indie rock",
+    "count": 1
+   }
+  ],
+  "spotify": "1dhUEswrKf1aUf6375EPSx",
+  "wikidata": "Q3481675",
+  "bucket": "Indie & Rock",
+  "reason": "tagged",
+  "act": "She Keeps Bees",
+  "checked": "2026-12-07",
+  "v": 4
  },
  "she wants revenge": {
   "mbid": "f434ae2b-b203-490d-a8ac-aa9cd51c0e73",
@@ -14372,6 +14548,13 @@
   "checked": "2026-10-24",
   "v": 3
  },
+ "that 70s night": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "That 70s Night",
+  "checked": "2026-12-07",
+  "v": 4
+ },
  "the 32nd air guitar championship final": {
   "bucket": null,
   "reason": "not in MusicBrainz",
@@ -14632,6 +14815,13 @@
   "reason": "not in MusicBrainz",
   "act": "THE BUTCHERS BAND Shakin’ off the Blues",
   "checked": "2026-12-02",
+  "v": 4
+ },
+ "the cases": {
+  "bucket": null,
+  "reason": "2 artists share this name",
+  "act": "The Cases",
+  "checked": "2026-12-07",
   "v": 4
  },
  "the chicago blues brothers": {
@@ -15236,6 +15426,16 @@
   "reason": "not in MusicBrainz",
   "act": "The Miramars & The Space Agency",
   "checked": "2026-11-11",
+  "v": 4
+ },
+ "the mountain firework company": {
+  "mbid": "6cfca3d9-94d6-46b2-a8b4-6aadb1544788",
+  "name": "The Mountain Firework Company",
+  "genres": [],
+  "bucket": null,
+  "reason": "no genre tags",
+  "act": "The Mountain Firework Company",
+  "checked": "2026-12-07",
   "v": 4
  },
  "the mouse outfit": {
@@ -17171,6 +17371,13 @@
   "act": "Von Hertzen Brothers",
   "checked": "2026-10-13",
   "v": 3
+ },
+ "vulva": {
+  "bucket": null,
+  "reason": "5 artists share this name",
+  "act": "Vulva",
+  "checked": "2026-12-07",
+  "v": 4
  },
  "wasabi": {
   "bucket": null,

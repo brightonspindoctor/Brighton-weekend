@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-02-the-rose-hill-the-mountain-firework-company@brightonweekend.
+ co.uk
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:The Mountain Firework Company
+LOCATION:The Rose Hill\, Brighton
+DESCRIPTION:Tickets: https://therosehill.co.uk/event/the-mountain-firework-
+ company/\nMore: https://brightonweekend.co.uk/e/2027-01-02-the-rose-hill-t
+ he-mountain-firework-company/
+URL:https://brightonweekend.co.uk/e/2027-01-02-the-rose-hill-the-mountain-f
+ irework-company/
+END:VEVENT
+END:VCALENDAR

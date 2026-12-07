@@ -7,14 +7,13 @@ BEGIN:VEVENT
 UID:2026-12-13-brighton-dome-christmas-with-the-royal-philharmonic-orchestr
  a@brightonweekend.co.uk
 DTSTAMP:20261213T000000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTART:20261213T160000Z
+DTEND:20261213T200000Z
 SUMMARY:Christmas with the Royal Philharmonic Orchestra
 LOCATION:Brighton Dome\, Brighton
-DESCRIPTION:Tickets: https://brightondome.org/whats-on/#genre=85&calendar=f
- alse\,false&top_filter=all&page=1&view=list\nMore: https://brightonweekend
- .co.uk/e/2026-12-13-brighton-dome-christmas-with-the-royal-philharmonic-or
- chestra/
+DESCRIPTION:Tickets: https://brightondome.org/whats-on/LGW-christmas-with-t
+ he-royal-philharmonic-orchestra/\nMore: https://brightonweekend.co.uk/e/20
+ 26-12-13-brighton-dome-christmas-with-the-royal-philharmonic-orchestra/
 URL:https://brightonweekend.co.uk/e/2026-12-13-brighton-dome-christmas-with
  -the-royal-philharmonic-orchestra/
 END:VEVENT

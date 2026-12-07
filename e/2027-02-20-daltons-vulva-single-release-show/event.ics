@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-20-daltons-vulva-single-release-show@brightonweekend.co.uk
+DTSTAMP:20270220T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Vulva Single Release Show
+LOCATION:Daltons\, Brighton
+DESCRIPTION:Tickets: https://www.daltonsbrighton.com/event-details/vulva-si
+ ngle-release-show\nMore: https://brightonweekend.co.uk/e/2027-02-20-dalton
+ s-vulva-single-release-show/
+URL:https://brightonweekend.co.uk/e/2027-02-20-daltons-vulva-single-release
+ -show/
+END:VEVENT
+END:VCALENDAR

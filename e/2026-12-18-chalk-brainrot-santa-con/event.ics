@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-18-chalk-brainrot-santa-con@brightonweekend.co.uk
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Brainrot Santa Con
+LOCATION:CHALK\, Brighton
+DESCRIPTION:Tickets: https://chalkvenue.com/event/brainrot-santa-con\nMore:
+  https://brightonweekend.co.uk/e/2026-12-18-chalk-brainrot-santa-con/
+URL:https://brightonweekend.co.uk/e/2026-12-18-chalk-brainrot-santa-con/
+END:VEVENT
+END:VCALENDAR

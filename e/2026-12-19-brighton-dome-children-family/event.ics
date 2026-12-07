@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-19-brighton-dome-children-family@brightonweekend.co.uk
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Children & Family
+LOCATION:Brighton Dome\, Brighton
+DESCRIPTION:Tickets: https://brightondome.org/whats-on/LM3-crafty-christmas
+ -wonderful-winter-in-a-box/\nMore: https://brightonweekend.co.uk/e/2026-12
+ -19-brighton-dome-children-family/
+URL:https://brightonweekend.co.uk/e/2026-12-19-brighton-dome-children-famil
+ y/
+END:VEVENT
+END:VCALENDAR

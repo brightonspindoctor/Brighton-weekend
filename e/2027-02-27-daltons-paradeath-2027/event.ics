@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-27-daltons-paradeath-2027@brightonweekend.co.uk
+DTSTAMP:20270227T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Paradeath 2027
+LOCATION:Daltons\, Brighton
+DESCRIPTION:Tickets: https://www.ents24.com/ticket/buy/url/aHR0cHM6Ly90aWNr
+ ZXRzLmVudHMyNC5jb20vZXZlbnQvdGlja2V0cy9ldmVudGlkLzM3NDc4MzU/supplier/SeeTi
+ ckets/suppliedid/Mzc0NzgzNQ/ticketid/8185237/checksum/fc71442757ff1a895f91
+ 6941c0b23b81/track/true?title=PARADEATH+2027&badge=&venueId=119652\nMore: 
+ https://brightonweekend.co.uk/e/2027-02-27-daltons-paradeath-2027/
+URL:https://brightonweekend.co.uk/e/2027-02-27-daltons-paradeath-2027/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-11-theatre-royal-brighton-northern-live-do-i-love-you@brightonw
+ eekend.co.uk
+DTSTAMP:20270211T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Northern Live - Do I Love You
+LOCATION:Theatre Royal Brighton\, Brighton
+DESCRIPTION:Tickets: https://www.atgtickets.com/shows/northern-live-do-i-lo
+ ve-you/theatre-royal-brighton/calendar/\nMore: https://brightonweekend.co.
+ uk/e/2027-02-11-theatre-royal-brighton-northern-live-do-i-love-you/
+URL:https://brightonweekend.co.uk/e/2027-02-11-theatre-royal-brighton-north
+ ern-live-do-i-love-you/
+END:VEVENT
+END:VCALENDAR

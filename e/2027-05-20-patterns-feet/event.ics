@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-20-patterns-feet@brightonweekend.co.uk
+DTSTAMP:20270520T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:FEET
+LOCATION:Patterns\, Brighton
+DESCRIPTION:Tickets: https://dice.fm/event/6b0fcd66c1abd1000172b379\nMore: 
+ https://brightonweekend.co.uk/e/2027-05-20-patterns-feet/
+URL:https://brightonweekend.co.uk/e/2027-05-20-patterns-feet/
+END:VEVENT
+END:VCALENDAR

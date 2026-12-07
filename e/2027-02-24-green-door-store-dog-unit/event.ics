@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-24-green-door-store-dog-unit@brightonweekend.co.uk
+DTSTAMP:20270224T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Dog Unit
+LOCATION:Green Door Store\, Brighton
+DESCRIPTION:Tickets: https://formpresents.seetickets.com/event/dog-unit/the
+ -green-door-store/3722698\nMore: https://brightonweekend.co.uk/e/2027-02-2
+ 4-green-door-store-dog-unit/
+URL:https://brightonweekend.co.uk/e/2027-02-24-green-door-store-dog-unit/
+END:VEVENT
+END:VCALENDAR
