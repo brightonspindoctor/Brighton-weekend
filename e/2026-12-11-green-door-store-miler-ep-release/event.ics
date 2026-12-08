@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-11-green-door-store-miler-ep-release@brightonweekend.co.uk
+DTSTAMP:20261211T000000Z
+DTSTART:20261211T190000Z
+DTEND:20261211T220000Z
+SUMMARY:Miler – EP Release
+LOCATION:Green Door Store\, Brighton
+DESCRIPTION:Tickets: https://www.fatsoma.com/e/zmlu9x1k/miler-ep-release-sh
+ ow\nMore: https://brightonweekend.co.uk/e/2026-12-11-green-door-store-mile
+ r-ep-release/
+URL:https://brightonweekend.co.uk/e/2026-12-11-green-door-store-miler-ep-re
+ lease/
+END:VEVENT
+END:VCALENDAR

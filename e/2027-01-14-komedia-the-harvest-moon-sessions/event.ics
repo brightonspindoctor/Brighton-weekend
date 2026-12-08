@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-14-komedia-the-harvest-moon-sessions@brightonweekend.co.uk
+DTSTAMP:20270114T000000Z
+DTSTART:20270114T193000Z
+DTEND:20270114T223000Z
+SUMMARY:The Harvest Moon Sessions
+LOCATION:Komedia\, Brighton
+DESCRIPTION:Tickets: https://www.fatsoma.com/e/v4t9i6ar/harvest-moon-sessio
+ ns-new-year-party?utm_campaign=prom_ss&utm_medium=social&utm_source=dynami
+ c\nMore: https://brightonweekend.co.uk/e/2027-01-14-komedia-the-harvest-mo
+ on-sessions/
+URL:https://brightonweekend.co.uk/e/2027-01-14-komedia-the-harvest-moon-ses
+ sions/
+END:VEVENT
+END:VCALENDAR

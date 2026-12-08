@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-05-quarters-20-years-of-symmetry-w-break@brightonweekend.co.uk
+DTSTAMP:20270205T000000Z
+DTSTART:20270205T230000Z
+DTEND:20270206T040000Z
+SUMMARY:20 Years Of Symmetry w/ Break
+LOCATION:Quarters\, Brighton
+DESCRIPTION:Tickets: https://quarters.seetickets.com/event/20-years-of-symm
+ etry-w-break-more-tba/quarters/3759035\nMore: https://brightonweekend.co.u
+ k/e/2027-02-05-quarters-20-years-of-symmetry-w-break/
+URL:https://brightonweekend.co.uk/e/2027-02-05-quarters-20-years-of-symmetr
+ y-w-break/
+END:VEVENT
+END:VCALENDAR

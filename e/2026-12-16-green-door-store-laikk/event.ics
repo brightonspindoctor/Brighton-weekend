@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-16-green-door-store-laikk@brightonweekend.co.uk
+DTSTAMP:20261216T000000Z
+DTSTART:20261216T190000Z
+DTEND:20261216T220000Z
+SUMMARY:Laikk
+LOCATION:Green Door Store\, Brighton
+DESCRIPTION:Tickets: https://thegreendoorstore.co.uk/events/laikk/\nMore: h
+ ttps://brightonweekend.co.uk/e/2026-12-16-green-door-store-laikk/
+URL:https://brightonweekend.co.uk/e/2026-12-16-green-door-store-laikk/
+END:VEVENT
+END:VCALENDAR

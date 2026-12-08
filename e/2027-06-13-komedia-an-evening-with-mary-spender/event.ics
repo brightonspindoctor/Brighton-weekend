@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-13-komedia-an-evening-with-mary-spender@brightonweekend.co.uk
+DTSTAMP:20270613T000000Z
+DTSTART:20270613T180000Z
+DTEND:20270613T210000Z
+SUMMARY:An Evening with Mary Spender
+LOCATION:Komedia\, Brighton
+DESCRIPTION:Tickets: https://tickets.maryspender.com/events/maryspenderltd/
+ 2543619\nMore: https://brightonweekend.co.uk/e/2027-06-13-komedia-an-eveni
+ ng-with-mary-spender/
+URL:https://brightonweekend.co.uk/e/2027-06-13-komedia-an-evening-with-mary
+ -spender/
+END:VEVENT
+END:VCALENDAR

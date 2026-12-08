@@ -8750,6 +8750,16 @@
   "checked": "2026-12-07",
   "v": 4
  },
+ "king no one": {
+  "mbid": "9c703ea7-7e3a-4986-ab0f-a6ffc8338a72",
+  "name": "King No-One",
+  "genres": [],
+  "bucket": null,
+  "reason": "no genre tags",
+  "act": "King No One",
+  "checked": "2026-12-08",
+  "v": 4
+ },
  "kings of the rollers": {
   "mbid": "21382a0a-d615-4c1e-81a4-ae610acbd627",
   "name": "Kings of the Rollers",
@@ -15014,6 +15024,13 @@
   "checked": "2026-10-11",
   "v": 2
  },
+ "the harvest moon sessions": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "The Harvest Moon Sessions",
+  "checked": "2026-12-08",
+  "v": 4
+ },
  "the haunted masquerade symptoms of balf": {
   "bucket": null,
   "reason": "not in MusicBrainz",
@@ -17282,8 +17299,8 @@
   "bucket": null,
   "reason": "6 artists share this name",
   "act": "Vehicle",
-  "checked": "2026-11-07",
-  "v": 3
+  "checked": "2026-12-08",
+  "v": 4
  },
  "victor jones": {
   "bucket": null,

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-14-green-door-store-the-brighton-beatles-fundraiser-for-the-add
+ ison-s-disease-self-help-group@brightonweekend.co.uk
+DTSTAMP:20261214T000000Z
+DTSTART:20261214T190000Z
+DTEND:20261214T220000Z
+SUMMARY:The Brighton Beatles – Fundraiser for the Addison’s Disease Sel
+ f-Help Group
+LOCATION:Green Door Store\, Brighton
+DESCRIPTION:Tickets: https://www.eventbrite.co.uk/e/the-brighton-beatles-at
+ -green-door-store-tickets-2005220080239?aff=oddtdtcreator\nMore: https://b
+ rightonweekend.co.uk/e/2026-12-14-green-door-store-the-brighton-beatles-fu
+ ndraiser-for-the-addison-s-disease-self-help-group/
+URL:https://brightonweekend.co.uk/e/2026-12-14-green-door-store-the-brighto
+ n-beatles-fundraiser-for-the-addison-s-disease-self-help-group/
+END:VEVENT
+END:VCALENDAR
