@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08",
-  "range_start": "2026-12-08",
+  "updated": "2026-12-09",
+  "range_start": "2026-12-09",
   "range_end": "2027-12-31",
   "sources": [
     "VisitBrighton",
@@ -354,6 +354,19 @@
       "source": "https://www.brightonfringe.org/"
     },
     {
+      "title": "Ey Up Me Duck Festival",
+      "date": "2027-05-07",
+      "date_end": "2027-05-09",
+      "location": "Yorkshire",
+      "category": "Family",
+      "ticket_url": "https://www.wrootrocks.com/store/p/ey-up-mi-duck-elbbx",
+      "source": "https://fezzy.uk/search/",
+      "detail_url": "https://fezzy.uk/festival/ey-up-me-duck-festival/",
+      "official_url": "https://www.wrootrocks.com/",
+      "id": "festival:ey-up-me-duck-festival:2027-05-07",
+      "location_display": "Yorkshire"
+    },
+    {
       "title": "Holmfirth Festival of Folk",
       "date": "2027-05-07",
       "date_end": "2027-05-09",
@@ -400,7 +413,8 @@
         "BAEST",
         "Underdark",
         "Tithe",
-        "Lifelover"
+        "Lifelover",
+        "Wyatt E."
       ],
       "lineup_from": "https://incinerationfest.com/",
       "id": "festival:incineration-festival:2027-05-08",
@@ -1417,7 +1431,7 @@
       "date_end": "2027-06-20",
       "location": "UK",
       "category": "Music",
-      "ticket_url": "https://www.gemfest.co.uk/",
+      "ticket_url": "https://www.skiddle.com/whats-on/Swindon/Charlton-Park-Estate/GemFest-2027/42462731/?sktag=15441&skcampaign=fezzy",
       "source": "https://fezzy.uk/search/",
       "detail_url": "https://fezzy.uk/festival/gemfest/",
       "official_url": "https://www.gemfest.co.uk/",
@@ -1601,6 +1615,19 @@
       "official_url": "https://africaoye.com/",
       "id": "festival:africa-oye:2027-06-19",
       "location_display": "Liverpool"
+    },
+    {
+      "title": "Billing Off Road Show",
+      "date": "2027-06-19",
+      "date_end": "2027-06-20",
+      "location": "East Midlands",
+      "category": "Other",
+      "ticket_url": "https://www.thebillingoffroadexperience.co.uk/book-now",
+      "source": "https://fezzy.uk/search/",
+      "detail_url": "https://fezzy.uk/festival/billing-off-road-show/",
+      "official_url": "https://www.thebillingoffroadexperience.co.uk/",
+      "id": "festival:billing-off-road-show:2027-06-19",
+      "location_display": "East Midlands"
     },
     {
       "title": "First Light Festival",
@@ -2797,6 +2824,15 @@
       "source": "https://fezzy.uk/search/",
       "detail_url": "https://fezzy.uk/festival/speyfest/",
       "official_url": "https://speyfest.com/",
+      "dates_from": "official site",
+      "lineup": [
+        "Skerryvore",
+        "Natalie MacMaster and Donnell Leahy",
+        "Duncan Chisholm",
+        "Hamish Napier",
+        "Tour Bus Fortune"
+      ],
+      "lineup_from": "https://speyfest.com/",
       "id": "festival:speyfest:2027-07-23",
       "location_display": "Fochabers"
     },
@@ -2864,6 +2900,20 @@
       "official_url": "https://www.scoutsni.org/nijam-2027/",
       "id": "festival:nijam:2027-07-24",
       "location_display": "Northern Ireland"
+    },
+    {
+      "title": "BushMoot",
+      "date": "2027-07-26",
+      "date_end": "2027-08-07",
+      "location": "West Midlands",
+      "category": "Other",
+      "ticket_url": "https://www.bushmoot.com/tickets",
+      "source": "https://fezzy.uk/search/",
+      "detail_url": "https://fezzy.uk/festival/bushmoot/",
+      "official_url": "https://www.bushmoot.com/eventsall/bushmoot",
+      "dates_from": "official site",
+      "id": "festival:bushmoot:2027-07-26",
+      "location_display": "West Midlands"
     },
     {
       "title": "Dance Camp Wales",
@@ -3357,6 +3407,7 @@
       "source": "https://fezzy.uk/search/",
       "detail_url": "https://fezzy.uk/festival/thump-festival/",
       "official_url": "https://ehtickets.com/organiser/thump-festival/",
+      "dates_from": "official site",
       "id": "festival:thump-festival:2027-08-06",
       "location_display": "Warminster"
     },
@@ -3438,6 +3489,19 @@
       "official_url": "https://fairportconvention.com/",
       "id": "festival:fairport-s-cropredy-convention:2027-08-12",
       "location_display": "Cropredy"
+    },
+    {
+      "title": "Northern Green Gathering",
+      "date": "2027-08-12",
+      "date_end": "2027-08-15",
+      "location": "Huddersfield",
+      "category": "Other",
+      "ticket_url": "https://www.skiddle.com/e/43238953",
+      "source": "https://fezzy.uk/search/",
+      "detail_url": "https://fezzy.uk/festival/northern-green-gathering/",
+      "official_url": "https://nggonline.org.uk/",
+      "id": "festival:northern-green-gathering:2027-08-12",
+      "location_display": "Huddersfield"
     },
     {
       "title": "Camp Kindling",
@@ -3671,50 +3735,6 @@
       "source": "https://fezzy.uk/search/",
       "detail_url": "https://fezzy.uk/festival/one-love-festival/",
       "official_url": "https://www.onelovefestival.co.uk/",
-      "dates_from": "official site",
-      "lineup": [
-        "The Sabres of Paradise",
-        "Sanchia Izbak",
-        "The Cimarons",
-        "Aba Shanti-I",
-        "Ross Harper",
-        "Jumpin Jack Frost",
-        "GOSIA",
-        "Saxon Sound System",
-        "Ray Keith",
-        "Qualitex Sound System",
-        "SuperCLAUD",
-        "Coxsone Sound System",
-        "Don Campbell",
-        "Future Sounds Radio Showcase",
-        "Luv Injection Music",
-        "Chris Coco",
-        "Nick Manasseh",
-        "Kezza Inna Jungle",
-        "V Rocket International Sound System",
-        "Love Express Sound Presents…",
-        "Drum Club Sound System",
-        "Mixmaster Morris",
-        "Earl Gateshead",
-        "Peter D Rose",
-        "PETRU…",
-        "Dan Wiltshire",
-        "Stika",
-        "Scratchalus & Empress Reggae",
-        "ALL TONE ROCKERS SOUND SYSTEM",
-        "Tape Twelve",
-        "Au",
-        "Supercharge Sound System",
-        "Princess Nadine",
-        "FURU",
-        "CITY WALL RECORDS – presents",
-        "ACROS & Rory Moran",
-        "DJ FATALITY",
-        "DJ Kooki",
-        "DJ Dan Watts",
-        "K-CO + Finesse Empress"
-      ],
-      "lineup_from": "https://www.onelovefestival.co.uk/",
       "id": "festival:one-love-festival:2027-08-20",
       "location_display": "Lewes"
     },
