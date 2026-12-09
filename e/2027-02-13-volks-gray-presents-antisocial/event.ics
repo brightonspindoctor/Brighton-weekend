@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-13-volks-gray-presents-antisocial@brightonweekend.co.uk
+DTSTAMP:20270213T000000Z
+DTSTART:20270213T230000Z
+DTEND:20270214T020000Z
+SUMMARY:Gray presents: Antisocial
+LOCATION:Volks\, Brighton
+DESCRIPTION:Tickets: https://www.skiddle.com/whats-on/Brighton/The-Volks-Ni
+ ghtclub/Gray-presents-Antisocial/43270412/\nMore: https://brightonweekend.
+ co.uk/e/2027-02-13-volks-gray-presents-antisocial/
+URL:https://brightonweekend.co.uk/e/2027-02-13-volks-gray-presents-antisoci
+ al/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-01-the-forge-comedy-club-barry-castagnola-the-last-of-the-barry
+ s@brightonweekend.co.uk
+DTSTAMP:20270401T000000Z
+DTSTART:20270401T183000Z
+DTEND:20270401T201500Z
+SUMMARY:Barry Castagnola: The Last of the Barrys
+LOCATION:The Forge Comedy Club\, Brighton
+DESCRIPTION:Tickets: https://www.eventbrite.co.uk/e/barry-castagnola-the-la
+ st-of-the-barrys-tickets-2006113744212\nMore: https://brightonweekend.co.u
+ k/e/2027-04-01-the-forge-comedy-club-barry-castagnola-the-last-of-the-barr
+ ys/
+URL:https://brightonweekend.co.uk/e/2027-04-01-the-forge-comedy-club-barry-
+ castagnola-the-last-of-the-barrys/
+END:VEVENT
+END:VCALENDAR

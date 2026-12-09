@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-20-quarters-eats-everything-presents-history-of-rave@brightonwe
+ ekend.co.uk
+DTSTAMP:20270220T000000Z
+DTSTART:20270220T150000Z
+DTEND:20270220T220000Z
+SUMMARY:Eats Everything Presents: History Of Rave
+LOCATION:Quarters\, Brighton
+DESCRIPTION:Tickets: https://www.quartersbrighton.co.uk/whatson/eats-everyt
+ hing-presents-history-of-rave\nMore: https://brightonweekend.co.uk/e/2027-
+ 02-20-quarters-eats-everything-presents-history-of-rave/
+URL:https://brightonweekend.co.uk/e/2027-02-20-quarters-eats-everything-pre
+ sents-history-of-rave/
+END:VEVENT
+END:VCALENDAR

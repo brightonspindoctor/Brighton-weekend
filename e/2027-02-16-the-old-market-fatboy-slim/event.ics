@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-16-the-old-market-fatboy-slim@brightonweekend.co.uk
+DTSTAMP:20270216T000000Z
+DTSTART:20270216T193000Z
+DTEND:20270216T230000Z
+SUMMARY:Fatboy Slim
+LOCATION:The Old Market\, Brighton
+DESCRIPTION:Tickets: https://www.theoldmarket.com/fatboy-slim\nMore: https:
+ //brightonweekend.co.uk/e/2027-02-16-the-old-market-fatboy-slim/
+URL:https://brightonweekend.co.uk/e/2027-02-16-the-old-market-fatboy-slim/
+END:VEVENT
+END:VCALENDAR
