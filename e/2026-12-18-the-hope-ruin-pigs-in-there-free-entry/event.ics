@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-18-the-hope-ruin-pigs-in-there-free-entry@brightonweekend.co.uk
+DTSTAMP:20261218T000000Z
+DTSTART:20261218T210000Z
+DTEND:20261219T020000Z
+SUMMARY:Pigs In There
+LOCATION:The Hope & Ruin\, Brighton
+DESCRIPTION:Tickets: https://www.hope.pub/event/pigs-in-there-free-entry-2/
+ \nMore: https://brightonweekend.co.uk/e/2026-12-18-the-hope-ruin-pigs-in-t
+ here-free-entry/
+URL:https://brightonweekend.co.uk/e/2026-12-18-the-hope-ruin-pigs-in-there-
+ free-entry/
+END:VEVENT
+END:VCALENDAR

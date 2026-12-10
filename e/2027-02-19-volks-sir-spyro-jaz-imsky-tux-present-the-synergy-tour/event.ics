@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-19-volks-sir-spyro-jaz-imsky-tux-present-the-synergy-tour@brigh
+ tonweekend.co.uk
+DTSTAMP:20270219T000000Z
+DTSTART:20270219T230000Z
+DTEND:20270220T020000Z
+SUMMARY:Sir Spyro\, Jaz Imsky & Tux present: The Synergy Tour
+LOCATION:Volks\, Brighton
+DESCRIPTION:Tickets: https://www.skiddle.com/whats-on/Brighton/The-Volks-Ni
+ ghtclub/Sir-Spyro-Jaz-Imsky--Tux-present-The-Synergy-Tour/43276724/\nMore:
+  https://brightonweekend.co.uk/e/2027-02-19-volks-sir-spyro-jaz-imsky-tux-
+ present-the-synergy-tour/
+URL:https://brightonweekend.co.uk/e/2027-02-19-volks-sir-spyro-jaz-imsky-tu
+ x-present-the-synergy-tour/
+END:VEVENT
+END:VCALENDAR

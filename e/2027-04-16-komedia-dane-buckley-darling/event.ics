@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-16-komedia-dane-buckley-darling@brightonweekend.co.uk
+DTSTAMP:20270416T000000Z
+DTSTART:20270416T180000Z
+DTEND:20270416T210000Z
+SUMMARY:Dane Buckley: Darling
+LOCATION:Komedia\, Brighton
+DESCRIPTION:Tickets: https://komediabrighton.ticketsolve.com/shows/87366984
+ 1/events/128678749\nMore: https://brightonweekend.co.uk/e/2027-04-16-komed
+ ia-dane-buckley-darling/
+URL:https://brightonweekend.co.uk/e/2027-04-16-komedia-dane-buckley-darling
+ /
+END:VEVENT
+END:VCALENDAR

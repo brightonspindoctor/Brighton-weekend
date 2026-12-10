@@ -2629,6 +2629,13 @@
   "checked": "2026-10-11",
   "v": 2
  },
+ "ceilidh the musical": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Ceilidh the Musical",
+  "checked": "2026-12-10",
+  "v": 4
+ },
  "chailey rocks": {
   "bucket": null,
   "reason": "not in MusicBrainz",
@@ -5077,6 +5084,13 @@
   "act": "Family Ties",
   "checked": "2026-10-11",
   "v": 2
+ },
+ "fanna fi allah sufi qawwali": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Fanna-Fi Allah Sufi Qawwali",
+  "checked": "2026-12-10",
+  "v": 4
  },
  "farma g": {
   "mbid": "b51a512e-087d-476f-b39a-fc1e8cba7bb7",
@@ -9799,6 +9813,29 @@
   "reason": "no genre tags",
   "act": "Marta",
   "checked": "2026-11-14",
+  "v": 4
+ },
+ "marti pellow": {
+  "mbid": "c7472c12-7bd1-4d61-8698-ceb2496f2c70",
+  "name": "Marti Pellow",
+  "genres": [
+   {
+    "name": "ballad",
+    "count": 1
+   },
+   {
+    "name": "pop",
+    "count": 1
+   }
+  ],
+  "wikidata": "Q49881",
+  "wd_genres": [
+   "pop music"
+  ],
+  "bucket": "Pop",
+  "reason": "tagged",
+  "act": "Marti Pellow",
+  "checked": "2026-12-10",
   "v": 4
  },
  "martin chambers and mike christie": {
@@ -15980,6 +16017,16 @@
   "reason": "not in MusicBrainz",
   "act": "The Stravinsky Connection",
   "checked": "2026-10-06"
+ },
+ "the synergy": {
+  "mbid": "9b82fe6a-9858-4f16-ad3a-a1c50e3c6d0f",
+  "name": "The Synergy",
+  "genres": [],
+  "bucket": null,
+  "reason": "no genre tags",
+  "act": "The Synergy",
+  "checked": "2026-12-10",
+  "v": 4
  },
  "the terrorvision song contest 3": {
   "bucket": null,

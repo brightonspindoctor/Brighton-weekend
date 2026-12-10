@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-12-theatre-royal-brighton-murder-trial-tonight-v-death-in-the-f
+ amily@brightonweekend.co.uk
+DTSTAMP:20270212T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Murder Trial Tonight V: Death in the Family
+LOCATION:Theatre Royal Brighton\, Brighton
+DESCRIPTION:Tickets: https://www.atgtickets.com/shows/murder-trial-tonight-
+ v-death-in-the-family/theatre-royal-brighton/calendar/\nMore: https://brig
+ htonweekend.co.uk/e/2027-02-12-theatre-royal-brighton-murder-trial-tonight
+ -v-death-in-the-family/
+URL:https://brightonweekend.co.uk/e/2027-02-12-theatre-royal-brighton-murde
+ r-trial-tonight-v-death-in-the-family/
+END:VEVENT
+END:VCALENDAR
