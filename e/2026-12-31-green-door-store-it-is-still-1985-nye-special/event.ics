@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-31-green-door-store-it-is-still-1985-nye-special@brightonweeken
+ d.co.uk
+DTSTAMP:20261231T000000Z
+DTSTART:20261231T220000Z
+DTEND:20270101T010000Z
+SUMMARY:It Is Still 1985 – NYE Special
+LOCATION:Green Door Store\, Brighton
+DESCRIPTION:Tickets: https://wegottickets.com/f/33802\nMore: https://bright
+ onweekend.co.uk/e/2026-12-31-green-door-store-it-is-still-1985-nye-special
+ /
+URL:https://brightonweekend.co.uk/e/2026-12-31-green-door-store-it-is-still
+ -1985-nye-special/
+END:VEVENT
+END:VCALENDAR

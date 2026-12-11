@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-09-volks-alpha-circuit-presents-full-circuit-ac13-atmos-trimer-
+ tjb@brightonweekend.co.uk
+DTSTAMP:20270109T000000Z
+DTSTART:20270109T230000Z
+DTEND:20270110T020000Z
+SUMMARY:Alpha Circuit Presents: Full Circuit - AC13\, Atmos\, Trimer\, TJB
+LOCATION:Volks\, Brighton
+DESCRIPTION:Tickets: https://www.skiddle.com/whats-on/Brighton/The-Volks-Ni
+ ghtclub/ALPHA-CIRCUIT-PRESENTS-FULL-CIRCUIT---AC13-Atmos-Trimer-TJB/433526
+ 37/\nMore: https://brightonweekend.co.uk/e/2027-01-09-volks-alpha-circuit-
+ presents-full-circuit-ac13-atmos-trimer-tjb/
+URL:https://brightonweekend.co.uk/e/2027-01-09-volks-alpha-circuit-presents
+ -full-circuit-ac13-atmos-trimer-tjb/
+END:VEVENT
+END:VCALENDAR

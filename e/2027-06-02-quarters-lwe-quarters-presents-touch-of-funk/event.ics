@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-02-quarters-lwe-quarters-presents-touch-of-funk@brightonweekend
+ .co.uk
+DTSTAMP:20270602T000000Z
+DTSTART:20270602T150000Z
+DTEND:20270602T210000Z
+SUMMARY:LWE & Quarters Presents: Touch of funk
+LOCATION:Quarters\, Brighton
+DESCRIPTION:Tickets: https://quarters.seetickets.com/event/quarters-lwe-pre
+ sent-touch-of-funk/quarters/3766841\nMore: https://brightonweekend.co.uk/e
+ /2027-06-02-quarters-lwe-quarters-presents-touch-of-funk/
+URL:https://brightonweekend.co.uk/e/2027-06-02-quarters-lwe-quarters-presen
+ ts-touch-of-funk/
+END:VEVENT
+END:VCALENDAR

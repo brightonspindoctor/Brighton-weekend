@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-13-theatre-royal-brighton-sky-full-of-stars-a-tribute-to-coldpl
+ ay@brightonweekend.co.uk
+DTSTAMP:20270213T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Sky Full of Stars - A Tribute to Coldplay
+LOCATION:Theatre Royal Brighton\, Brighton
+DESCRIPTION:Tickets: https://www.atgtickets.com/shows/sky-full-of-stars-a-t
+ ribute-to-coldplay/theatre-royal-brighton/calendar/\nMore: https://brighto
+ nweekend.co.uk/e/2027-02-13-theatre-royal-brighton-sky-full-of-stars-a-tri
+ bute-to-coldplay/
+URL:https://brightonweekend.co.uk/e/2027-02-13-theatre-royal-brighton-sky-f
+ ull-of-stars-a-tribute-to-coldplay/
+END:VEVENT
+END:VCALENDAR

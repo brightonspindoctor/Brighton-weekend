@@ -6,8 +6,8 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-19-brighton-dome-the-snowman@brightonweekend.co.uk
 DTSTAMP:20261219T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
+DTSTART:20261219T133000Z
+DTEND:20261219T235000Z
 SUMMARY:The Snowman
 LOCATION:Brighton Dome\, Brighton
 DESCRIPTION:Tickets: https://brightondome.org/whats-on/LxN-the-snowman/\nMo
