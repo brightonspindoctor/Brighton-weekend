@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11",
-  "range_start": "2026-12-11",
+  "updated": "2026-12-12",
+  "range_start": "2026-12-12",
   "range_end": "2027-12-31",
   "sources": [
     "VisitBrighton",
@@ -1574,6 +1574,7 @@
       "source": "https://fezzy.uk/search/",
       "detail_url": "https://fezzy.uk/festival/solsticefest/",
       "official_url": "https://solsticefest.uk/",
+      "dates_from": "official site",
       "id": "festival:solsticefest:2027-06-18",
       "location_display": "South West"
     },
