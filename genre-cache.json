@@ -125,7 +125,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "80s RE-MIX",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "999": {
@@ -306,7 +306,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Absolute Bowie",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "absolute bowie christmas special": {
@@ -335,7 +335,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Adam Otmar",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "admt": {
@@ -345,7 +345,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "ADMT",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "adult dvd": {
@@ -437,7 +437,7 @@
   "bucket": null,
   "reason": "2 artists share this name",
   "act": "AJJ",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "alborosie": {
@@ -462,6 +462,17 @@
   "act": "Alborosie",
   "checked": "2026-10-06",
   "spotify": "78u1jLVBjPSXQVmHBV43yG",
+  "v": 4
+ },
+ "alex amor": {
+  "mbid": "d90abd1d-7e07-4805-87d2-6ad10dcf0771",
+  "name": "Alex Amor",
+  "genres": [],
+  "spotify": "5Zyv8W3WkYfo1PTbVBBHs0",
+  "bucket": null,
+  "reason": "no genre tags",
+  "act": "Alex Amor",
+  "checked": "2026-12-12",
   "v": 4
  },
  "alex downey": {
@@ -645,6 +656,13 @@
   "act": "An Afternoon of Indie",
   "checked": "2026-10-07"
  },
+ "an afternoon of live music": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "An Afternoon of Live Music",
+  "checked": "2026-12-12",
+  "v": 4
+ },
  "an dannsa dub": {
   "mbid": "5ed76531-b6ce-41aa-9db9-b047f38b6042",
   "name": "An Dannsa Dub",
@@ -823,7 +841,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Anton at Christmas",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "antony szmierek": {
@@ -892,6 +910,17 @@
   "reason": "not in MusicBrainz",
   "act": "ARKAYLA Raynor",
   "checked": "2026-10-06"
+ },
+ "artemisia nathair": {
+  "mbid": "5d59be3b-f7ea-4d81-a388-3602a4911610",
+  "name": "Artemisia Nathair",
+  "genres": [],
+  "spotify": "2mH3LhX4FCSwpgdkVTBcCS",
+  "bucket": null,
+  "reason": "no genre tags",
+  "act": "Artemisia Nathair",
+  "checked": "2026-12-12",
+  "v": 4
  },
  "arxx": {
   "mbid": "f9846e76-7562-4252-b718-b37a27dca7b0",
@@ -1005,6 +1034,13 @@
   "checked": "2026-11-26",
   "v": 4
  },
+ "azzures": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Azzures",
+  "checked": "2026-12-12",
+  "v": 4
+ },
  "babe haven": {
   "mbid": "526c63a9-842c-4d6c-9aad-e9830fe521e0",
   "name": "Babe Haven",
@@ -1039,7 +1075,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Bad Girls and Heartbreakers",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "badmouth": {
@@ -1067,7 +1103,7 @@
   "bucket": null,
   "reason": "2 artists share this name",
   "act": "Barbara",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "barbican estate": {
@@ -1133,7 +1169,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Battle Hymns",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "bby": {
@@ -1162,7 +1198,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Beatles Complete",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "bec o malley": {
@@ -1181,7 +1217,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Bec O'Malley",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "beefmince": {
@@ -1252,14 +1288,14 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Bela Fool The Decadent Dayze",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "bela fool the decadent dayze neepo babies psycho jenny": {
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Bela Fool The Decadent Dayze, Neepo Babies, Psycho Jenny",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "bellowhead": {
@@ -1469,7 +1505,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Beyond Extinction",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "bhafc foundation benefit": {
@@ -1585,7 +1621,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Big Red Bath",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "big sandy": {
@@ -1741,7 +1777,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Björn Again",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "black groove": {
@@ -1779,12 +1815,21 @@
  "bleech 9 3": {
   "mbid": "77127115-2daf-4ca8-81c2-c3acb4ce0c31",
   "name": "Bleech 9:3",
-  "genres": [],
+  "genres": [
+   {
+    "name": "alternative rock",
+    "count": 1
+   },
+   {
+    "name": "indie rock",
+    "count": 1
+   }
+  ],
   "spotify": "2S6eJYUlnmZL5XOaC3nvRL",
-  "bucket": null,
-  "reason": "no genre tags",
+  "bucket": "Indie & Rock",
+  "reason": "tagged",
   "act": "Bleech 9:3",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "bleed from within": {
@@ -1923,14 +1968,21 @@
   "bucket": null,
   "reason": "11 artists share this name",
   "act": "Bodega",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
+  "v": 4
+ },
+ "boilermaker workshop": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Boilermaker Workshop",
+  "checked": "2026-12-12",
   "v": 4
  },
  "bonobo": {
   "bucket": null,
   "reason": "4 artists share this name",
   "act": "Bonobo",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "boogie wonderland": {
@@ -2164,7 +2216,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Brighton Day of Death 3",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "brighton dome backstage tours": {
@@ -2184,21 +2236,21 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Brighton Festival of Racing",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "brighton festival of racing finale": {
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Brighton Festival of Racing Finale",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "brighton festival of racing opener": {
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Brighton Festival of Racing Opener",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "brighton gay mens chorus": {
@@ -2233,6 +2285,13 @@
   "reason": "not in MusicBrainz",
   "act": "Brighton's Big Drag Pageant",
   "checked": "2026-11-30",
+  "v": 4
+ },
+ "brightons next top comic the launch": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Brighton's Next Top Comic....The Launch",
+  "checked": "2026-12-12",
   "v": 4
  },
  "brooke combe": {
@@ -2319,14 +2378,14 @@
   "bucket": null,
   "reason": "5 artists share this name",
   "act": "Burglar",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "burn it smith and friends": {
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "burn.it.smith & friends",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "burner": {
@@ -2358,7 +2417,7 @@
   "bucket": null,
   "reason": "2 artists share this name",
   "act": "Buzzcocks",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "byrnes night": {
@@ -2439,6 +2498,22 @@
   "checked": "2026-11-12",
   "v": 4
  },
+ "cafe del mar": {
+  "mbid": "67c5183c-c8ad-4d0c-8203-3d5a565c12aa",
+  "name": "Café del Mar",
+  "genres": [
+   {
+    "name": "chillout",
+    "count": 1
+   }
+  ],
+  "spotify": "4L74W177Wc8s7WrQHbVaXt",
+  "bucket": null,
+  "reason": "genres unclear",
+  "act": "Cafe Del Mar",
+  "checked": "2026-12-12",
+  "v": 4
+ },
  "caleb caudle": {
   "mbid": "b550c259-b545-43f1-b1a0-f2f8d121332a",
   "name": "Caleb Caudle",
@@ -2447,7 +2522,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Caleb Caudle",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "call me franco": {
@@ -2650,7 +2725,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Champion Trees",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "channel one sound system": {
@@ -3370,7 +3445,7 @@
   "bucket": null,
   "reason": "9 artists share this name",
   "act": "Creatures",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "creeping embers": {
@@ -3384,14 +3459,14 @@
   "bucket": null,
   "reason": "2 artists share this name",
   "act": "Criminal Damage",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "criminal damage face up not the face city riot": {
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Criminal Damage / Face Up! / Not The Face / City Riot",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "crosby stills nash and young": {
@@ -3488,6 +3563,16 @@
   "act": "DADDY G",
   "checked": "2026-10-06"
  },
+ "daft funk": {
+  "mbid": "00ed6585-726c-4d21-9eec-f7548cb3a926",
+  "name": "Daft Funk",
+  "genres": [],
+  "bucket": null,
+  "reason": "no genre tags",
+  "act": "Daft Funk",
+  "checked": "2026-12-12",
+  "v": 4
+ },
  "dakhabrakha": {
   "mbid": "208334a1-abf0-4791-9705-b45838244b29",
   "name": "DakhaBrakha",
@@ -3575,7 +3660,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Daniel Martinez Flamenco Company",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "dansu discs": {
@@ -3712,7 +3797,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "David Byrne's Night",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "david cross": {
@@ -3741,7 +3826,7 @@
   "bucket": null,
   "reason": "2 artists share this name",
   "act": "DAVID J",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "day fever": {
@@ -3974,7 +4059,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Dekker",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "delirium x": {
@@ -4304,7 +4389,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Dirty DC",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "disco in the round": {
@@ -4329,7 +4414,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Disney Princess",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "dissent": {
@@ -5330,7 +5415,7 @@
   "bucket": null,
   "reason": "2 artists share this name",
   "act": "First Aid Kit",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "first time flyers": {
@@ -5340,7 +5425,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "First Time Flyers",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "flamenco express": {
@@ -5591,7 +5676,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Frankie Stew & Harvey Gunn",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "frazey ford": {
@@ -5657,6 +5742,13 @@
   "checked": "2026-10-11",
   "v": 4,
   "spotify": "3mZqziCJj4pq3P2VBpmK6p"
+ },
+ "froglord": {
+  "bucket": null,
+  "reason": "3 artists share this name",
+  "act": "Froglord",
+  "checked": "2026-12-12",
+  "v": 4
  },
  "from shaman to starman": {
   "bucket": null,
@@ -5917,7 +6009,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "George Boomsma",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "george fitzgerald": {
@@ -5952,7 +6044,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Get Your Rocks Off Karaoke",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "getdown services": {
@@ -6201,7 +6293,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Go Your Own Way",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "goetia": {
@@ -6483,7 +6575,7 @@
   "bucket": null,
   "reason": "6 artists share this name",
   "act": "Greg Freeman",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "gresty": {
@@ -6688,7 +6780,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Hamish Hawk",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "hang massive": {
@@ -6747,7 +6839,7 @@
   "bucket": null,
   "reason": "4 artists share this name",
   "act": "Harmonium",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "harry hudson taylor": {
@@ -6761,7 +6853,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Hattie Chandler",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "haunted harmonies": {
@@ -6801,14 +6893,14 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Helen McCookerybook",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "helen mccookerybook asbo derek": {
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Helen McCookerybook / ASBO Derek",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "helicopter pirates": {
@@ -6824,7 +6916,7 @@
   "bucket": null,
   "reason": "2 artists share this name",
   "act": "Henge",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "henry": {
@@ -6886,7 +6978,7 @@
   "bucket": null,
   "reason": "genres unclear",
   "act": "Hermanos Gutiérrez",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "hh": {
@@ -6961,7 +7053,7 @@
   "bucket": null,
   "reason": "genres unclear",
   "act": "Hit Like A Girl",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "hitman sheela": {
@@ -7415,6 +7507,13 @@
   "spotify": "03hlOXqRyyXO3ectp3eEbU",
   "v": 4
  },
+ "iflippingluvnyes": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Iflippingluvnye’s",
+  "checked": "2026-12-12",
+  "v": 4
+ },
  "ila": {
   "bucket": null,
   "reason": "7 artists share this name",
@@ -7496,6 +7595,13 @@
   "reason": "tagged",
   "act": "Inner Terrestrials",
   "checked": "2026-10-06",
+  "v": 4
+ },
+ "insomnia": {
+  "bucket": null,
+  "reason": "20 artists share this name",
+  "act": "Insomnia",
+  "checked": "2026-12-12",
   "v": 4
  },
  "inspiral carpets": {
@@ -7701,7 +7807,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Jack Barry",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "jack whitehall": {
@@ -7713,7 +7819,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Jack Whitehall",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "jake bugg": {
@@ -7883,6 +7989,19 @@
   "v": 4,
   "spotify": "3QvyLNQBqeJXW4ujagJVjZ"
  },
+ "james marriott": {
+  "mbid": "afe148c6-63ed-43c7-9db1-36fb7c87a44f",
+  "name": "James Marriott",
+  "genres": [],
+  "spotify": "14apS9tKI3K30GK92BNQUL",
+  "wikidata": "Q105758249",
+  "wd_genres": [],
+  "bucket": null,
+  "reason": "no genre tags",
+  "act": "James Marriott",
+  "checked": "2026-12-12",
+  "v": 4
+ },
  "jamie lenman": {
   "mbid": "eeba16fb-beaa-4eef-a039-b54b7c7f9c92",
   "name": "Jamie Lenman",
@@ -8026,6 +8145,23 @@
   "act": "Jesca Hoop",
   "checked": "2026-10-06",
   "spotify": "0fqE57gXXTTqxXlFYVNG2u",
+  "v": 4
+ },
+ "jessica ackerley": {
+  "mbid": "b2729396-2ce4-4076-aa51-e9424fd57890",
+  "name": "Jessica Ackerley",
+  "genres": [],
+  "bucket": null,
+  "reason": "no genre tags",
+  "act": "Jessica Ackerley",
+  "checked": "2026-12-12",
+  "v": 4
+ },
+ "jessica ackerley eli wallace mark hanslip and nick branton": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Jessica Ackerley, Eli Wallace, Mark Hanslip and Nick Branton",
+  "checked": "2026-12-12",
   "v": 4
  },
  "jetstream pony": {
@@ -8284,14 +8420,14 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Jools Holland & His Rhythm & Blues Orchestra Roachford",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "jools holland and his rhythm and blues orchestra roachford joe webb": {
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Jools Holland & His Rhythm & Blues Orchestra Roachford, Joe Webb",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "jordan rakei": {
@@ -8335,7 +8471,7 @@
   "bucket": null,
   "reason": "3 artists share this name",
   "act": "José Gonzales",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "josephine foster": {
@@ -8496,7 +8632,9 @@
   "bucket": "Folk & Country",
   "reason": "tagged",
   "act": "Kacy & Clayton",
-  "checked": "2026-10-06"
+  "checked": "2026-10-06",
+  "spotify": "7oJ1EabmX7ejrie3NBzn0p",
+  "v": 4
  },
  "kaleidoscope": {
   "bucket": null,
@@ -8575,11 +8713,22 @@
   "checked": "2026-11-21",
   "v": 4
  },
+ "katie gregson macleod": {
+  "mbid": "3b5c0127-27de-449a-9d08-c308361fde82",
+  "name": "Katie Gregson-MacLeod",
+  "genres": [],
+  "spotify": "2xCYQunn7ZXK6qOwXWPvcF",
+  "bucket": null,
+  "reason": "no genre tags",
+  "act": "Katie Gregson-Macleod",
+  "checked": "2026-12-12",
+  "v": 4
+ },
  "keeno": {
   "bucket": null,
   "reason": "3 artists share this name",
   "act": "Keeno",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "keep ya nose out": {
@@ -8618,7 +8767,7 @@
   "bucket": null,
   "reason": "genres unclear",
   "act": "Ken Yates",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "kendall lujan": {
@@ -8629,7 +8778,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Kendall Lujan",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "kepler": {
@@ -8653,7 +8802,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Keywest",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "kid bookie": {
@@ -8680,7 +8829,7 @@
   "bucket": null,
   "reason": "3 artists share this name",
   "act": "Killer Queen",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "killer tone jones": {
@@ -9092,6 +9241,13 @@
   "checked": "2026-10-11",
   "v": 2
  },
+ "laikk": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Laikk",
+  "checked": "2026-12-12",
+  "v": 4
+ },
  "lamiia": {
   "bucket": null,
   "reason": "not in MusicBrainz",
@@ -9386,6 +9542,13 @@
   "checked": "2026-11-17",
   "v": 4
  },
+ "lithapheric the cracked porcelain doll": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Lithapheric the Cracked Porcelain Doll",
+  "checked": "2026-12-12",
+  "v": 4
+ },
  "little grandad": {
   "mbid": "4d60a679-0156-43c2-8bcd-fc19fb99060c",
   "name": "Little Grandad",
@@ -9509,7 +9672,7 @@
   "bucket": null,
   "reason": "2 artists share this name",
   "act": "Love",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "love is everywhere": {
@@ -9609,6 +9772,32 @@
   "reason": "no genre tags",
   "act": "Luna Marble",
   "checked": "2026-11-18",
+  "v": 4
+ },
+ "lust for youth": {
+  "mbid": "887d9ae7-583c-424e-bd29-a4f63b04f9f5",
+  "name": "Lust for Youth",
+  "genres": [
+   {
+    "name": "electronic",
+    "count": 1
+   },
+   {
+    "name": "experimental",
+    "count": 1
+   },
+   {
+    "name": "pop",
+    "count": 1
+   }
+  ],
+  "spotify": "18x7cMASHAS2NJ4kcLJa1u",
+  "wikidata": "Q116785285",
+  "wd_genres": [],
+  "bucket": null,
+  "reason": "genres unclear",
+  "act": "Lust For Youth",
+  "checked": "2026-12-12",
   "v": 4
  },
  "lynks": {
@@ -9795,7 +9984,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Marky Ramone's Blitzkrieg",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "mart": {
@@ -9890,7 +10079,7 @@
   "bucket": null,
   "reason": "3 artists share this name",
   "act": "Matinee",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "matt king aka super hans": {
@@ -10013,14 +10202,14 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Meow Meows Hakuna Pesa",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "meow meows hakuna pesa family of strangers": {
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Meow Meows Hakuna Pesa, Family of Strangers",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "mercy girl": {
@@ -10271,7 +10460,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Modern Woman",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "monster mash 100": {
@@ -10708,6 +10897,13 @@
   "checked": "2026-10-13",
   "v": 3
  },
+ "nagaski dog": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Nagaski Dog",
+  "checked": "2026-12-12",
+  "v": 4
+ },
  "narcolepsy": {
   "bucket": null,
   "reason": "2 artists share this name",
@@ -11071,7 +11267,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Noasis",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "noite brasileira": {
@@ -11124,7 +11320,7 @@
   "bucket": null,
   "reason": "3 artists share this name",
   "act": "Nouvelle Vague",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "novo speed": {
@@ -11134,11 +11330,18 @@
   "checked": "2026-10-16",
   "v": 3
  },
+ "nye": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "NYE",
+  "checked": "2026-12-12",
+  "v": 4
+ },
  "nye family daytime disco": {
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "NYE Family Daytime Disco",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "nye hours": {
@@ -11187,6 +11390,13 @@
   "reason": "not in MusicBrainz",
   "act": "Offie Mag Social",
   "checked": "2026-11-18",
+  "v": 4
+ },
+ "offie mag social christmas": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Offie Mag Social Christmas",
+  "checked": "2026-12-12",
   "v": 4
  },
  "offie mag social halloween": {
@@ -11269,7 +11479,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Open Mic Night",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "opus kink": {
@@ -11355,7 +11565,7 @@
   "bucket": null,
   "reason": "genres unclear",
   "act": "Oscar Jerome",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "osk": {
@@ -11400,7 +11610,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Our Man in the Field",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "outpost drive": {
@@ -11698,7 +11908,7 @@
   "bucket": null,
   "reason": "14 artists share this name",
   "act": "Phil Jones",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "phinius gage": {
@@ -11764,7 +11974,7 @@
   "bucket": null,
   "reason": "8 artists share this name",
   "act": "Pigeon",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "pillow fort": {
@@ -11922,6 +12132,13 @@
   "act": "Possessed by Paul James",
   "checked": "2026-10-07",
   "spotify": "3OKWUEJ7JsoqJdsgtviUvk",
+  "v": 4
+ },
+ "post christmas blues matinee": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Post-Christmas Blues Matinee",
+  "checked": "2026-12-12",
   "v": 4
  },
  "post common": {
@@ -12212,7 +12429,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Release the Bats",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "renegade soundwave rewired": {
@@ -12336,7 +12553,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Rhythm Of The 90s",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "rich wilson": {
@@ -12705,6 +12922,31 @@
   "checked": "2026-10-11",
   "v": 2
  },
+ "ryley walker": {
+  "mbid": "795d12c3-099e-4195-8f40-6764472db494",
+  "name": "Ryley Walker",
+  "genres": [
+   {
+    "name": "indie folk",
+    "count": 1
+   },
+   {
+    "name": "indie rock",
+    "count": 1
+   },
+   {
+    "name": "singer-songwriter",
+    "count": 1
+   }
+  ],
+  "spotify": "7xwppARWdjgnJSKLhbGzFc",
+  "wikidata": "Q19787209",
+  "bucket": "Folk & Country",
+  "reason": "tagged",
+  "act": "Ryley Walker",
+  "checked": "2026-12-12",
+  "v": 4
+ },
  "ryotei": {
   "bucket": null,
   "reason": "not in MusicBrainz",
@@ -12716,7 +12958,7 @@
   "bucket": null,
   "reason": "7 artists share this name",
   "act": "Sadness",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "safehouse open session": {
@@ -12890,7 +13132,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Scarlet Reading",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "schur": {
@@ -12904,7 +13146,7 @@
   "bucket": null,
   "reason": "9 artists share this name",
   "act": "Scientist",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "scratch meet 18": {
@@ -13044,6 +13286,22 @@
   "checked": "2026-11-14",
   "v": 4
  },
+ "sex mask": {
+  "mbid": "ce890917-f15b-4158-bce2-8b061451d43a",
+  "name": "Sex Mask",
+  "genres": [
+   {
+    "name": "post-punk",
+    "count": 1
+   }
+  ],
+  "spotify": "58TcB8X9Cr1VpR9PrXJeTQ",
+  "bucket": null,
+  "reason": "genres unclear",
+  "act": "Sex Mask",
+  "checked": "2026-12-12",
+  "v": 4
+ },
  "sexy lady massive presents": {
   "bucket": null,
   "reason": "not in MusicBrainz",
@@ -13136,8 +13394,8 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "She Is Risen",
-  "checked": "2026-10-22",
-  "v": 3
+  "checked": "2026-12-12",
+  "v": 4
  },
  "she keeps bees": {
   "mbid": "849a5e80-67d6-46b0-b986-657b13faaa10",
@@ -13222,7 +13480,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Shen Yun",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "shovel dance collective": {
@@ -13307,7 +13565,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Sindhu Vee",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "sing a long a wicker man": {
@@ -13596,6 +13854,13 @@
   "checked": "2026-11-11",
   "v": 4
  },
+ "slowly slowly": {
+  "bucket": null,
+  "reason": "2 artists share this name",
+  "act": "Slowly Slowly",
+  "checked": "2026-12-12",
+  "v": 4
+ },
  "slumber": {
   "bucket": null,
   "reason": "13 artists share this name",
@@ -13682,11 +13947,27 @@
   "checked": "2026-11-25",
   "v": 4
  },
+ "solemn brigham": {
+  "mbid": "9cb396f2-0ae2-4b37-a535-3707a8580b6d",
+  "name": "Solemn Brigham",
+  "genres": [
+   {
+    "name": "hip hop",
+    "count": 1
+   }
+  ],
+  "spotify": "75vP2W1S1HhYmpi5cL14Oz",
+  "bucket": null,
+  "reason": "genres unclear",
+  "act": "Solemn Brigham",
+  "checked": "2026-12-12",
+  "v": 4
+ },
  "soma dolls": {
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Soma Dolls",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "something very odd is going on the fifty one": {
@@ -13740,7 +14021,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Sonny Tennet",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "soot sprite": {
@@ -13856,7 +14137,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Sound of The Sirens",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "sounds from the city": {
@@ -13883,6 +14164,13 @@
   "checked": "2026-10-13",
   "v": 4,
   "spotify": "03pMYqc3CmNCN1XsN1dWPN"
+ },
+ "space angel": {
+  "bucket": null,
+  "reason": "3 artists share this name",
+  "act": "Space Angel",
+  "checked": "2026-12-12",
+  "v": 4
  },
  "sparks fan convention": {
   "bucket": null,
@@ -14041,7 +14329,7 @@
   "bucket": null,
   "reason": "genres unclear",
   "act": "Split Dogs",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "splitting the atom lxxxii experimental": {
@@ -14068,7 +14356,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Spring Awakening",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "squeeze": {
@@ -14145,11 +14433,32 @@
   "act": "State of Us Presents",
   "checked": "2026-10-06"
  },
+ "steel pulse": {
+  "mbid": "37367b2f-69e4-4df2-9e64-75ca6204764b",
+  "name": "Steel Pulse",
+  "genres": [
+   {
+    "name": "reggae",
+    "count": 2
+   },
+   {
+    "name": "roots reggae",
+    "count": 2
+   }
+  ],
+  "spotify": "6UL7BodGc5iVmQGlMwHR0g",
+  "wikidata": "Q1542680",
+  "bucket": "Reggae & Ska",
+  "reason": "tagged",
+  "act": "Steel Pulse",
+  "checked": "2026-12-12",
+  "v": 4
+ },
  "step into christmas": {
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Step Into Christmas",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "steve ashley": {
@@ -14227,7 +14536,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Stop Making Sense",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "storefront church": {
@@ -14372,7 +14681,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Sunset Sounds",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "superbloom tickets": {
@@ -14459,6 +14768,20 @@
   "reason": "not in MusicBrainz",
   "act": "Synch Pulse",
   "checked": "2026-11-28",
+  "v": 4
+ },
+ "t4k soul": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "T4K Soul",
+  "checked": "2026-12-12",
+  "v": 4
+ },
+ "t4k soul funk and ska evening": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "T4K Soul, Funk and Ska Evening",
+  "checked": "2026-12-12",
   "v": 4
  },
  "t4t": {
@@ -14850,6 +15173,13 @@
   "checked": "2026-10-06",
   "v": 4
  },
+ "the brighton beatles": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "The Brighton Beatles",
+  "checked": "2026-12-12",
+  "v": 4
+ },
  "the brunswick open mic night": {
   "bucket": null,
   "reason": "not in MusicBrainz",
@@ -14899,7 +15229,7 @@
   "bucket": null,
   "reason": "genres unclear",
   "act": "The Cureheads",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "the damned": {
@@ -14913,7 +15243,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "The Darkness Brothers Osborne",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "the darts": {
@@ -15223,7 +15553,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "The Humbuckers",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "the jack cades": {
@@ -15312,14 +15642,14 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "The Len Price 3",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "the lilacs": {
   "bucket": null,
   "reason": "3 artists share this name",
   "act": "The Lilacs",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "the long tall texans": {
@@ -15686,14 +16016,14 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "The Rachel Parris Songbook",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "the rasmus skarlett riot": {
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "The Rasmus Skarlett Riot",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "the rock house": {
@@ -15786,7 +16116,7 @@
   "bucket": null,
   "reason": "2 artists share this name",
   "act": "The Scratch",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "the script": {
@@ -15944,7 +16274,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "The Smyths",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "the snowman": {
@@ -16003,6 +16333,27 @@
   "reason": "5 artists share this name",
   "act": "The Spitfires",
   "checked": "2026-11-11",
+  "v": 4
+ },
+ "the spook school": {
+  "mbid": "451da3af-6af1-4445-aeca-499707ddcaa6",
+  "name": "The Spook School",
+  "genres": [
+   {
+    "name": "indie pop",
+    "count": 2
+   },
+   {
+    "name": "pop punk",
+    "count": 1
+   }
+  ],
+  "spotify": "1K9hZ7uYbiVLEYhV4SFrOA",
+  "wikidata": "Q18163405",
+  "bucket": "Indie & Rock",
+  "reason": "tagged",
+  "act": "The Spook School",
+  "checked": "2026-12-12",
   "v": 4
  },
  "the station": {
@@ -16070,7 +16421,7 @@
   "bucket": null,
   "reason": "2 artists share this name",
   "act": "The Velveteers",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "the virgin vinyls": {
@@ -16245,7 +16596,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "These New South Whales",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "thimble": {
@@ -16484,7 +16835,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Tom High",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "tom jones": {
@@ -16534,7 +16885,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Tommy Ashby",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
   "v": 4
  },
  "tommy wa": {
@@ -16666,7 +17017,17 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Toria Wooff",
-  "checked": "2026-11-11",
+  "checked": "2026-12-12",
+  "v": 4
+ },
+ "touch of funk": {
+  "mbid": "b3318218-77af-49e7-94ea-b15570b1174b",
+  "name": "Touch of Funk",
+  "genres": [],
+  "bucket": null,
+  "reason": "no genre tags",
+  "act": "Touch Of Funk",
+  "checked": "2026-12-12",
   "v": 4
  },
  "tra phaidin": {
@@ -17657,6 +18018,13 @@
   "reason": "not in MusicBrainz",
   "act": "Winter Assault",
   "checked": "2026-11-11",
+  "v": 4
+ },
+ "winter rising ll": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Winter Rising ll",
+  "checked": "2026-12-12",
   "v": 4
  },
  "witchrot": {

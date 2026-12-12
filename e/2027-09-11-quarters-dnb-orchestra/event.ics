@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-11-quarters-dnb-orchestra@brightonweekend.co.uk
+DTSTAMP:20270911T000000Z
+DTSTART:20270911T180000Z
+DTEND:20270911T210000Z
+SUMMARY:DnB Orchestra
+LOCATION:Quarters\, Brighton
+DESCRIPTION:Tickets: https://quarters.seetickets.com/event/the-dnb-orchestr
+ a-in-brighton-/quarters/3765853\nMore: https://brightonweekend.co.uk/e/202
+ 7-09-11-quarters-dnb-orchestra/
+URL:https://brightonweekend.co.uk/e/2027-09-11-quarters-dnb-orchestra/
+END:VEVENT
+END:VCALENDAR

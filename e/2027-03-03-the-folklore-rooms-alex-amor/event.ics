@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-03-the-folklore-rooms-alex-amor@brightonweekend.co.uk
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Alex Amor
+LOCATION:The Folklore Rooms\, Brighton
+DESCRIPTION:Tickets: https://www.seetickets.com/event/alex-amor/the-folklor
+ e-rooms/3766177\nMore: https://brightonweekend.co.uk/e/2027-03-03-the-folk
+ lore-rooms-alex-amor/
+URL:https://brightonweekend.co.uk/e/2027-03-03-the-folklore-rooms-alex-amor
+ /
+END:VEVENT
+END:VCALENDAR

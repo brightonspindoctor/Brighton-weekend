@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-09-daltons-lithapheric-the-cracked-porcelain-doll@brightonweeke
+ nd.co.uk
+DTSTAMP:20270609T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:Lithapheric the Cracked Porcelain Doll
+LOCATION:Daltons\, Brighton
+DESCRIPTION:Tickets: https://www.daltonsbrighton.com/event-details/lithaphe
+ ric-the-cracked-porcelain-doll\nMore: https://brightonweekend.co.uk/e/2027
+ -06-09-daltons-lithapheric-the-cracked-porcelain-doll/
+URL:https://brightonweekend.co.uk/e/2027-06-09-daltons-lithapheric-the-crac
+ ked-porcelain-doll/
+END:VEVENT
+END:VCALENDAR

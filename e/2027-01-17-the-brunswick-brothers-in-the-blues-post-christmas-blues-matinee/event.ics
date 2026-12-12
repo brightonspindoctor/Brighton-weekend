@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-17-the-brunswick-brothers-in-the-blues-post-christmas-blues-mat
+ inee@brightonweekend.co.uk
+DTSTAMP:20270117T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:‘BROTHERS IN THE BLUES’ Post-Christmas Blues Matinee
+LOCATION:The Brunswick\, Brighton
+DESCRIPTION:Tickets: https://www.brunswickpub.co.uk/event-details/brothers-
+ in-the-blues-post-christmas-blues-matinee\nMore: https://brightonweekend.c
+ o.uk/e/2027-01-17-the-brunswick-brothers-in-the-blues-post-christmas-blues
+ -matinee/
+URL:https://brightonweekend.co.uk/e/2027-01-17-the-brunswick-brothers-in-th
+ e-blues-post-christmas-blues-matinee/
+END:VEVENT
+END:VCALENDAR

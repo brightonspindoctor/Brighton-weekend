@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-19-brighton-dome-christmas-craft-and-chat-wonderful-winter-in-a
+ -box-2@brightonweekend.co.uk
+DTSTAMP:20261219T000000Z
+DTSTART:20261219T153000Z
+DTEND:20261219T180000Z
+SUMMARY:Christmas Craft and Chat: Wonderful Winter in a Box
+LOCATION:Brighton Dome\, Brighton
+DESCRIPTION:Tickets: https://brightondome.org/whats-on/Ln4-christmas-craft-
+ and-chat-wonderful-winter-in-a-box/\nMore: https://brightonweekend.co.uk/e
+ /2026-12-19-brighton-dome-christmas-craft-and-chat-wonderful-winter-in-a-b
+ ox-2/
+URL:https://brightonweekend.co.uk/e/2026-12-19-brighton-dome-christmas-craf
+ t-and-chat-wonderful-winter-in-a-box-2/
+END:VEVENT
+END:VCALENDAR

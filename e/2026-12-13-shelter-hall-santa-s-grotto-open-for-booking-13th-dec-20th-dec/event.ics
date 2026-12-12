@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-13-shelter-hall-santa-s-grotto-open-for-booking-13th-dec-20th-d
+ ec@brightonweekend.co.uk
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Santa's Grotto Open for Booking | 13th Dec & 20th Dec
+LOCATION:Shelter Hall\, Brighton
+DESCRIPTION:Tickets: https://shelterhall.co.uk/whats-on/santas-grotto/\nMor
+ e: https://brightonweekend.co.uk/e/2026-12-13-shelter-hall-santa-s-grotto-
+ open-for-booking-13th-dec-20th-dec/
+URL:https://brightonweekend.co.uk/e/2026-12-13-shelter-hall-santa-s-grotto-
+ open-for-booking-13th-dec-20th-dec/
+END:VEVENT
+END:VCALENDAR

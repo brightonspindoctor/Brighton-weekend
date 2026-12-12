@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-08-green-door-store-i-f-ing-h8-clubbing@brightonweekend.co.uk
+DTSTAMP:20270108T000000Z
+DTSTART:20270108T230000Z
+DTEND:20270109T020000Z
+SUMMARY:i f***ing h8 clubbing
+LOCATION:Green Door Store\, Brighton
+DESCRIPTION:Tickets: https://thegreendoorstore.co.uk/events/i-fing-h8-clubb
+ ing/\nMore: https://brightonweekend.co.uk/e/2027-01-08-green-door-store-i-
+ f-ing-h8-clubbing/
+URL:https://brightonweekend.co.uk/e/2027-01-08-green-door-store-i-f-ing-h8-
+ clubbing/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-14-chalk-james-marriott@brightonweekend.co.uk
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:James Marriott
+LOCATION:CHALK\, Brighton
+DESCRIPTION:Tickets: https://link.dice.fm/Ud00bc97a83d\nMore: https://brigh
+ tonweekend.co.uk/e/2027-01-14-chalk-james-marriott/
+URL:https://brightonweekend.co.uk/e/2027-01-14-chalk-james-marriott/
+END:VEVENT
+END:VCALENDAR

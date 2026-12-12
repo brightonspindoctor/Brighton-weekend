@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-10-concorde-2-daft-funk-live@brightonweekend.co.uk
+DTSTAMP:20270910T000000Z
+DTSTART:20270910T180000Z
+DTEND:20270910T210000Z
+SUMMARY:Daft Funk Live
+LOCATION:Concorde 2\, Brighton
+DESCRIPTION:Tickets: https://www.axs.com/uk/events/1737132/daft-funk-a-retr
+ ospective-celebration-of-daft-punk-performed-live-tickets/promos/1259003\n
+ More: https://brightonweekend.co.uk/e/2027-09-10-concorde-2-daft-funk-live
+ /
+URL:https://brightonweekend.co.uk/e/2027-09-10-concorde-2-daft-funk-live/
+END:VEVENT
+END:VCALENDAR

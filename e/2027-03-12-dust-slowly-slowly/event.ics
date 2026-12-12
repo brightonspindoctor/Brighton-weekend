@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-12-dust-slowly-slowly@brightonweekend.co.uk
+DTSTAMP:20270312T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Slowly Slowly
+LOCATION:DUST\, Brighton
+DESCRIPTION:Tickets: https://dice.fm/event/6b17ce1f891cfb0001f3bcc2\nMore: 
+ https://brightonweekend.co.uk/e/2027-03-12-dust-slowly-slowly/
+URL:https://brightonweekend.co.uk/e/2027-03-12-dust-slowly-slowly/
+END:VEVENT
+END:VCALENDAR

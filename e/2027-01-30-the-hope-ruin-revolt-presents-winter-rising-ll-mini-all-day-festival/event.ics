@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-30-the-hope-ruin-revolt-presents-winter-rising-ll-mini-all-day-
+ festival@brightonweekend.co.uk
+DTSTAMP:20270130T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:REVOLT Presents: Winter Rising ll (Mini All-Day Festival)
+LOCATION:The Hope & Ruin\, Brighton
+DESCRIPTION:Tickets: https://www.fatsoma.com/e/z2m3853s/revolt-presents-win
+ ter-rising-ll-mini-all-day-festival\nMore: https://brightonweekend.co.uk/e
+ /2027-01-30-the-hope-ruin-revolt-presents-winter-rising-ll-mini-all-day-fe
+ stival/
+URL:https://brightonweekend.co.uk/e/2027-01-30-the-hope-ruin-revolt-present
+ s-winter-rising-ll-mini-all-day-festival/
+END:VEVENT
+END:VCALENDAR

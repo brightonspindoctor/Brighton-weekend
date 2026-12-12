@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-16-the-brunswick-rattus-play-the-music-of-the-stranglers@bright
+ onweekend.co.uk
+DTSTAMP:20270716T000000Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270717
+SUMMARY:Rattus play the music of the Stranglers
+LOCATION:The Brunswick\, Brighton
+DESCRIPTION:Tickets: https://www.brunswickpub.co.uk/event-details/rattus-pl
+ ay-the-music-of-the-stranglers\nMore: https://brightonweekend.co.uk/e/2027
+ -07-16-the-brunswick-rattus-play-the-music-of-the-stranglers/
+URL:https://brightonweekend.co.uk/e/2027-07-16-the-brunswick-rattus-play-th
+ e-music-of-the-stranglers/
+END:VEVENT
+END:VCALENDAR

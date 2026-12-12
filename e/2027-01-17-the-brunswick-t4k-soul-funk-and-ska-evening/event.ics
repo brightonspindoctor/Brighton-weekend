@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-17-the-brunswick-t4k-soul-funk-and-ska-evening@brightonweekend.
+ co.uk
+DTSTAMP:20270117T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:T4K Soul\, Funk and Ska Evening
+LOCATION:The Brunswick\, Brighton
+DESCRIPTION:Tickets: https://www.brunswickpub.co.uk/event-details/t4k-soul-
+ funk-and-ska-evening\nMore: https://brightonweekend.co.uk/e/2027-01-17-the
+ -brunswick-t4k-soul-funk-and-ska-evening/
+URL:https://brightonweekend.co.uk/e/2027-01-17-the-brunswick-t4k-soul-funk-
+ and-ska-evening/
+END:VEVENT
+END:VCALENDAR

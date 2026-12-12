@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-09-daltons-artemisia-nathair-hannah-louve-benedum-world-coda@br
+ ightonweekend.co.uk
+DTSTAMP:20270409T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Artemisia Nathair + Hannah Louve Benedum + World Coda
+LOCATION:Daltons\, Brighton
+DESCRIPTION:Tickets: https://www.daltonsbrighton.com/event-details/artemisi
+ a-nathair-hannah-louve-benedum-world-coda\nMore: https://brightonweekend.c
+ o.uk/e/2027-04-09-daltons-artemisia-nathair-hannah-louve-benedum-world-cod
+ a/
+URL:https://brightonweekend.co.uk/e/2027-04-09-daltons-artemisia-nathair-ha
+ nnah-louve-benedum-world-coda/
+END:VEVENT
+END:VCALENDAR

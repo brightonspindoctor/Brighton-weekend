@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-16-the-hope-ruin-solemn-brigham-of-marlowe@brightonweekend.co.u
+ k
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:Solemn Brigham (Of Marlowe)
+LOCATION:The Hope & Ruin\, Brighton
+DESCRIPTION:Tickets: https://www.fatsoma.com/e/ac0hlxm5/solemn-brigham-of-m
+ arlowe\nMore: https://brightonweekend.co.uk/e/2027-03-16-the-hope-ruin-sol
+ emn-brigham-of-marlowe/
+URL:https://brightonweekend.co.uk/e/2027-03-16-the-hope-ruin-solemn-brigham
+ -of-marlowe/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-31-the-folklore-rooms-nye-tfr@brightonweekend.co.uk
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:NYE
+LOCATION:The Folklore Rooms\, Brighton
+DESCRIPTION:Tickets: https://link.dice.fm/n163addca7f4\nMore: https://brigh
+ tonweekend.co.uk/e/2026-12-31-the-folklore-rooms-nye-tfr/
+URL:https://brightonweekend.co.uk/e/2026-12-31-the-folklore-rooms-nye-tfr/
+END:VEVENT
+END:VCALENDAR

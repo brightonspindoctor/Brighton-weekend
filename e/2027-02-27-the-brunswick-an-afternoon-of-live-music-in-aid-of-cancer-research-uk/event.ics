@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-27-the-brunswick-an-afternoon-of-live-music-in-aid-of-cancer-re
+ search-uk@brightonweekend.co.uk
+DTSTAMP:20270227T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:An Afternoon of Live Music – In Aid of Cancer Research UK
+LOCATION:The Brunswick\, Brighton
+DESCRIPTION:Tickets: https://www.brunswickpub.co.uk/event-details/an-aftern
+ oon-of-live-music-in-aid-of-cancer-research-uk\nMore: https://brightonweek
+ end.co.uk/e/2027-02-27-the-brunswick-an-afternoon-of-live-music-in-aid-of-
+ cancer-research-uk/
+URL:https://brightonweekend.co.uk/e/2027-02-27-the-brunswick-an-afternoon-o
+ f-live-music-in-aid-of-cancer-research-uk/
+END:VEVENT
+END:VCALENDAR

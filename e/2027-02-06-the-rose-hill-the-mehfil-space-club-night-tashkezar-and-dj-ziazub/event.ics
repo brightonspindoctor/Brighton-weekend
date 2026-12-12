@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-06-the-rose-hill-the-mehfil-space-club-night-tashkezar-and-dj-z
+ iazub@brightonweekend.co.uk
+DTSTAMP:20270206T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:The Mehfil Space Club Night – Tashkezar and DJ ZiaZub
+LOCATION:The Rose Hill\, Brighton
+DESCRIPTION:Tickets: https://therosehill.co.uk/event/the-mehfil-space-club-
+ night-tashkezar-and-dj-ziazub/\nMore: https://brightonweekend.co.uk/e/2027
+ -02-06-the-rose-hill-the-mehfil-space-club-night-tashkezar-and-dj-ziazub/
+URL:https://brightonweekend.co.uk/e/2027-02-06-the-rose-hill-the-mehfil-spa
+ ce-club-night-tashkezar-and-dj-ziazub/
+END:VEVENT
+END:VCALENDAR

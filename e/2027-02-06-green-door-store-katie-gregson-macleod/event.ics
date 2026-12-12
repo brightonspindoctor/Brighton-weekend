@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-06-green-door-store-katie-gregson-macleod@brightonweekend.co.uk
+DTSTAMP:20270206T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Katie Gregson-Macleod
+LOCATION:Green Door Store\, Brighton
+DESCRIPTION:Tickets: https://dice.fm/partner/tickets/event/aavnkq-katie-gre
+ gson-macleod-6th-feb-green-door-store-brighton-tickets?dice_id=11288304&di
+ ce_channel=web&dice_tags=organic&dice_campaign=FORM&dice_feature=mio_marke
+ ting&_branch_match_id=1179729593120726408&utm_source=web&utm_campaign=FORM
+ &utm_medium=mio_marketing&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9Z
+ LyUxO1UvL1Xc1TTNJMTeySDY1MLWvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQDJ5fpIOwAAA
+ A%3D%3D\nMore: https://brightonweekend.co.uk/e/2027-02-06-green-door-store
+ -katie-gregson-macleod/
+URL:https://brightonweekend.co.uk/e/2027-02-06-green-door-store-katie-gregs
+ on-macleod/
+END:VEVENT
+END:VCALENDAR

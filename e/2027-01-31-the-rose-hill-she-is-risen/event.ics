@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-31-the-rose-hill-she-is-risen@brightonweekend.co.uk
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:She Is Risen
+LOCATION:The Rose Hill\, Brighton
+DESCRIPTION:Tickets: https://therosehill.co.uk/event/she-is-risen-jan-2027/
+ \nMore: https://brightonweekend.co.uk/e/2027-01-31-the-rose-hill-she-is-ri
+ sen/
+URL:https://brightonweekend.co.uk/e/2027-01-31-the-rose-hill-she-is-risen/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-18-the-rose-hill-safehouse-presents-jessica-ackerley-eli-wallac
+ e-mark-hanslip-and-nick-branton@brightonweekend.co.uk
+DTSTAMP:20270218T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Safehouse presents: Jessica Ackerley\, Eli Wallace\, Mark Hanslip a
+ nd Nick Branton
+LOCATION:The Rose Hill\, Brighton
+DESCRIPTION:Tickets: https://therosehill.co.uk/event/jessica-ackerley-eli-w
+ allace-quartet/\nMore: https://brightonweekend.co.uk/e/2027-02-18-the-rose
+ -hill-safehouse-presents-jessica-ackerley-eli-wallace-mark-hanslip-and-nic
+ k-branton/
+URL:https://brightonweekend.co.uk/e/2027-02-18-the-rose-hill-safehouse-pres
+ ents-jessica-ackerley-eli-wallace-mark-hanslip-and-nick-branton/
+END:VEVENT
+END:VCALENDAR

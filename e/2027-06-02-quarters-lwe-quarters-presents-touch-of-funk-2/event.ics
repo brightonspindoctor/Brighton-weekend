@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-02-quarters-lwe-quarters-presents-touch-of-funk-2@brightonweeke
+ nd.co.uk
+DTSTAMP:20270602T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:LWE & Quarters Presents: Touch Of Funk
+LOCATION:Quarters\, Brighton
+DESCRIPTION:Tickets: https://quartersbrighton.co.uk/whatson/lwe-quarters-pr
+ esents-touch-of-funk\nMore: https://brightonweekend.co.uk/e/2027-06-02-qua
+ rters-lwe-quarters-presents-touch-of-funk-2/
+URL:https://brightonweekend.co.uk/e/2027-06-02-quarters-lwe-quarters-presen
+ ts-touch-of-funk-2/
+END:VEVENT
+END:VCALENDAR

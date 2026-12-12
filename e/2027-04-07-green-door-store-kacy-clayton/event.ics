@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-07-green-door-store-kacy-clayton@brightonweekend.co.uk
+DTSTAMP:20270407T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:Kacy & Clayton
+LOCATION:Green Door Store\, Brighton
+DESCRIPTION:Tickets: https://lovethyneighbour.seetickets.com/event/kacy-cla
+ yton/the-green-door-store/3764983\nMore: https://brightonweekend.co.uk/e/2
+ 027-04-07-green-door-store-kacy-clayton/
+URL:https://brightonweekend.co.uk/e/2027-04-07-green-door-store-kacy-clayto
+ n/
+END:VEVENT
+END:VCALENDAR

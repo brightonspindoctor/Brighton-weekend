@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-15-theatre-royal-brighton-work-in-theatre-course@brightonweeken
+ d.co.uk
+DTSTAMP:20270215T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Work in Theatre Course
+LOCATION:Theatre Royal Brighton\, Brighton
+DESCRIPTION:Tickets: https://www.atgtickets.com/shows/work-in-theatre-cours
+ e/theatre-royal-brighton/calendar/\nMore: https://brightonweekend.co.uk/e/
+ 2027-02-15-theatre-royal-brighton-work-in-theatre-course/
+URL:https://brightonweekend.co.uk/e/2027-02-15-theatre-royal-brighton-work-
+ in-theatre-course/
+END:VEVENT
+END:VCALENDAR

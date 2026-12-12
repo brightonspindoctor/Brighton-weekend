@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-20-the-hope-ruin-lust-for-youth@brightonweekend.co.uk
+DTSTAMP:20270420T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Lust For Youth
+LOCATION:The Hope & Ruin\, Brighton
+DESCRIPTION:Tickets: https://www.fatsoma.com/e/zb4ag8vm/lust-for-youth\nMor
+ e: https://brightonweekend.co.uk/e/2027-04-20-the-hope-ruin-lust-for-youth
+ /
+URL:https://brightonweekend.co.uk/e/2027-04-20-the-hope-ruin-lust-for-youth
+ /
+END:VEVENT
+END:VCALENDAR

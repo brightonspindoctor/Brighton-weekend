@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-08-the-prince-albert-space-angel-the-sixx-fad-maggots@brightonw
+ eekend.co.uk
+DTSTAMP:20270108T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Space Angel + The Sixx + Fad Maggots
+LOCATION:The Prince Albert\, Brighton
+DESCRIPTION:Tickets: https://www.universe.com/events/space-angel-the-sixx-f
+ ad-maggots-tickets-Q97C8L\nMore: https://brightonweekend.co.uk/e/2027-01-0
+ 8-the-prince-albert-space-angel-the-sixx-fad-maggots/
+URL:https://brightonweekend.co.uk/e/2027-01-08-the-prince-albert-space-ange
+ l-the-sixx-fad-maggots/
+END:VEVENT
+END:VCALENDAR

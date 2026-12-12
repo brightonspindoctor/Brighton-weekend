@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-20-the-brunswick-boilermaker-workshop-with-cut-your-wolf-loose@
+ brightonweekend.co.uk
+DTSTAMP:20270220T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Boilermaker Workshop with Cut Your Wolf Loose
+LOCATION:The Brunswick\, Brighton
+DESCRIPTION:Tickets: https://www.brunswickpub.co.uk/event-details/boilermak
+ er-workshop-with-cut-your-wolf-loose\nMore: https://brightonweekend.co.uk/
+ e/2027-02-20-the-brunswick-boilermaker-workshop-with-cut-your-wolf-loose/
+URL:https://brightonweekend.co.uk/e/2027-02-20-the-brunswick-boilermaker-wo
+ rkshop-with-cut-your-wolf-loose/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-31-the-hope-ruin-iflippingluvnye-s@brightonweekend.co.uk
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Iflippingluvnye’s
+LOCATION:The Hope & Ruin\, Brighton
+DESCRIPTION:Tickets: https://www.hope.pub/event/iflippingluvnyes/\nMore: ht
+ tps://brightonweekend.co.uk/e/2026-12-31-the-hope-ruin-iflippingluvnye-s/
+URL:https://brightonweekend.co.uk/e/2026-12-31-the-hope-ruin-iflippingluvny
+ e-s/
+END:VEVENT
+END:VCALENDAR

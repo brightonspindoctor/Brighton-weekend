@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-16-brighton-dome-cafe-del-mar@brightonweekend.co.uk
+DTSTAMP:20270416T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:Cafe Del Mar
+LOCATION:Brighton Dome\, Brighton
+DESCRIPTION:Tickets: https://forms.sonymusicfans.com/campaign/cafe-del-mar-
+ classical/\nMore: https://brightonweekend.co.uk/e/2027-04-16-brighton-dome
+ -cafe-del-mar/
+URL:https://brightonweekend.co.uk/e/2027-04-16-brighton-dome-cafe-del-mar/
+END:VEVENT
+END:VCALENDAR
