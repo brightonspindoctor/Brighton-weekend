@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12",
-  "range_start": "2026-12-12",
+  "updated": "2026-12-13",
+  "range_start": "2026-12-13",
   "range_end": "2027-12-31",
   "sources": [
     "VisitBrighton",
@@ -230,6 +230,19 @@
       "dates_from": "official site",
       "id": "festival:crossover-festival:2027-04-30",
       "location_display": "Calverton, Nottinghamshire"
+    },
+    {
+      "title": "Donington Historic Festival",
+      "date": "2027-04-30",
+      "date_end": "2027-05-02",
+      "location": "UK",
+      "category": "Other",
+      "ticket_url": "https://motorracinglegends.com/2026-events/donington-historic-festival/",
+      "source": "https://fezzy.uk/search/",
+      "detail_url": "https://fezzy.uk/festival/donington-historic-festival/",
+      "official_url": "https://motorracinglegends.com/2026-events/donington-historic-festival/",
+      "id": "festival:donington-historic-festival:2027-04-30",
+      "location_display": "UK"
     },
     {
       "title": "Teddy Rocks Festival",
@@ -575,6 +588,19 @@
       "official_url": "https://burningnest.co.uk/",
       "id": "festival:burning-nest:2027-05-24",
       "location_display": "Newton Abbot"
+    },
+    {
+      "title": "Campbeltown Malts Festival",
+      "date": "2027-05-24",
+      "date_end": "2027-05-29",
+      "location": "Scotland",
+      "category": "Other",
+      "ticket_url": "https://www.cadenhead.scot/2026/01/campbeltown-malts-festival-2026/",
+      "source": "https://fezzy.uk/search/",
+      "detail_url": "https://fezzy.uk/festival/campbeltown-malts-festival/",
+      "official_url": "https://www.cadenhead.scot/2026/01/campbeltown-malts-festival-2026/",
+      "id": "festival:campbeltown-malts-festival:2027-05-24",
+      "location_display": "Scotland"
     },
     {
       "title": "Bearded Theory",
@@ -2646,19 +2672,6 @@
       "location_display": "East of England"
     },
     {
-      "title": "Together Again Festival",
-      "date": "2027-07-22",
-      "date_end": "2027-07-25",
-      "location": "Chester",
-      "category": "Music",
-      "ticket_url": "https://togetheragainfestival.co.uk/sign-up/",
-      "source": "https://fezzy.uk/search/",
-      "detail_url": "https://fezzy.uk/festival/together-again-festival/",
-      "official_url": "https://togetheragainfestival.co.uk/",
-      "id": "festival:together-again-festival:2027-07-22",
-      "location_display": "Chester"
-    },
-    {
       "title": "WOMAD (UK)",
       "date": "2027-07-22",
       "date_end": "2027-07-25",
@@ -2862,6 +2875,19 @@
       "official_url": "https://thegamefair.org/",
       "id": "festival:the-game-fair:2027-07-23",
       "location_display": "South East"
+    },
+    {
+      "title": "Together Again Festival",
+      "date": "2027-07-23",
+      "date_end": "2027-07-25",
+      "location": "Chester",
+      "category": "Music",
+      "ticket_url": "https://www.togetheragainfestival.co.uk/tickets",
+      "source": "https://fezzy.uk/search/",
+      "detail_url": "https://fezzy.uk/festival/together-again-festival/",
+      "official_url": "https://togetheragainfestival.co.uk/",
+      "id": "festival:together-again-festival:2027-07-22",
+      "location_display": "Chester"
     },
     {
       "title": "Tramlines",
@@ -3331,6 +3357,19 @@
       "official_url": "https://broadstairsfolkweek.org.uk/",
       "id": "festival:broadstairs-folk-week:2027-08-06",
       "location_display": "Broadstairs"
+    },
+    {
+      "title": "Gig In A Field",
+      "date": "2027-08-06",
+      "date_end": "2027-08-07",
+      "location": "Yorkshire",
+      "category": "Music",
+      "ticket_url": "https://www.wrootrocks.com/store/p/gig-in-a-field-2027",
+      "source": "https://fezzy.uk/search/",
+      "detail_url": "https://fezzy.uk/festival/gig-in-a-field/",
+      "official_url": "https://www.wrootrocks.com/",
+      "id": "festival:gig-in-a-field:2027-08-06",
+      "location_display": "Yorkshire"
     },
     {
       "title": "Good Vibrations Society",
@@ -3962,12 +4001,25 @@
       "location_display": "Sevenoaks"
     },
     {
+      "title": "Camper Calling",
+      "date": "2027-08-27",
+      "date_end": "2027-08-29",
+      "location": "West Midlands",
+      "category": "Family",
+      "ticket_url": "https://www.campercalling.com/tickets",
+      "source": "https://fezzy.uk/search/",
+      "detail_url": "https://fezzy.uk/festival/camper-calling/",
+      "official_url": "https://www.campercalling.com/",
+      "id": "festival:camper-calling:2027-08-27",
+      "location_display": "West Midlands"
+    },
+    {
       "title": "Campsoul Music Festival",
       "date": "2027-08-27",
       "date_end": "2027-08-30",
       "location": "Wantage",
       "category": "Music",
-      "ticket_url": "https://campsoulfestival.com/tickets/",
+      "ticket_url": "https://campsoulfestival.com/",
       "source": "https://fezzy.uk/search/",
       "detail_url": "https://fezzy.uk/festival/campsoul-music-festival/",
       "official_url": "https://campsoulfestival.com/",
