@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-28-brighton-racecourse-residents-community-raceday@brightonweek
+ end.co.uk
+DTSTAMP:20270428T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:Residents & Community Raceday
+LOCATION:Brighton Racecourse\, Brighton
+DESCRIPTION:Tickets: https://tickets.brighton-racecourse.co.uk/cart/1041/99
+ 99000100403274\nMore: https://brightonweekend.co.uk/e/2027-04-28-brighton-
+ racecourse-residents-community-raceday/
+URL:https://brightonweekend.co.uk/e/2027-04-28-brighton-racecourse-resident
+ s-community-raceday/
+END:VEVENT
+END:VCALENDAR

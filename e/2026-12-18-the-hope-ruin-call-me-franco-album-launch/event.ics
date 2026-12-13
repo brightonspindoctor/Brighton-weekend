@@ -7,8 +7,8 @@ BEGIN:VEVENT
 UID:2026-12-18-the-hope-ruin-call-me-franco-album-launch@brightonweekend.co
  .uk
 DTSTAMP:20261218T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
+DTSTART:20261218T193000Z
+DTEND:20261218T230000Z
 SUMMARY:Call Me Franco Album Launch
 LOCATION:The Hope & Ruin\, Brighton
 DESCRIPTION:Tickets: https://www.hope.pub/event/call-me-franco-album-launch

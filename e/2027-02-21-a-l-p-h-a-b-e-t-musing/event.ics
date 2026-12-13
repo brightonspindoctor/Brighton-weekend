@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-21-a-l-p-h-a-b-e-t-musing@brightonweekend.co.uk
+DTSTAMP:20270221T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Musing
+LOCATION:A L P H A B E T\, Brighton
+DESCRIPTION:Tickets: https://link.dice.fm/j6706edb2c38\nMore: https://brigh
+ tonweekend.co.uk/e/2027-02-21-a-l-p-h-a-b-e-t-musing/
+URL:https://brightonweekend.co.uk/e/2027-02-21-a-l-p-h-a-b-e-t-musing/
+END:VEVENT
+END:VCALENDAR

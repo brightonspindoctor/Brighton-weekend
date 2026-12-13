@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-16-theatre-royal-brighton-jeeves-and-wooster-in-perfect-nonsens
+ e@brightonweekend.co.uk
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Jeeves and Wooster in Perfect Nonsense
+LOCATION:Theatre Royal Brighton\, Brighton
+DESCRIPTION:Tickets: https://www.atgtickets.com/shows/jeeves-and-wooster-in
+ -perfect-nonsense/theatre-royal-brighton/calendar/\nMore: https://brighton
+ weekend.co.uk/e/2027-02-16-theatre-royal-brighton-jeeves-and-wooster-in-pe
+ rfect-nonsense/
+URL:https://brightonweekend.co.uk/e/2027-02-16-theatre-royal-brighton-jeeve
+ s-and-wooster-in-perfect-nonsense/
+END:VEVENT
+END:VCALENDAR
