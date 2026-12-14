@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-17-brighton-centre-urzila-carlson@brightonweekend.co.uk
+DTSTAMP:20270917T000000Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+SUMMARY:Urzila Carlson
+LOCATION:Brighton Centre\, Brighton
+DESCRIPTION:Tickets: https://www.ticketmaster.co.uk/event/3E006558E347750E\
+ nMore: https://brightonweekend.co.uk/e/2027-09-17-brighton-centre-urzila-c
+ arlson/
+URL:https://brightonweekend.co.uk/e/2027-09-17-brighton-centre-urzila-carls
+ on/
+END:VEVENT
+END:VCALENDAR

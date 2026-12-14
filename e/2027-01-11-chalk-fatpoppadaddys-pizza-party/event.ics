@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-11-chalk-fatpoppadaddys-pizza-party@brightonweekend.co.uk
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Fatpoppadaddys Pizza Party
+LOCATION:CHALK\, Brighton
+DESCRIPTION:Tickets: https://chalkvenue.com/event/fatpoppadaddys-pizza-part
+ y-2027-01-11\nMore: https://brightonweekend.co.uk/e/2027-01-11-chalk-fatpo
+ ppadaddys-pizza-party/
+URL:https://brightonweekend.co.uk/e/2027-01-11-chalk-fatpoppadaddys-pizza-p
+ arty/
+END:VEVENT
+END:VCALENDAR

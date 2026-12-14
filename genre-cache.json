@@ -239,7 +239,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "ABBA Re-Bjorn at Christmas",
-  "checked": "2026-11-13",
+  "checked": "2026-12-14",
   "v": 4
  },
  "abba revival": {
@@ -627,7 +627,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Amelia Coburn",
-  "checked": "2026-11-13",
+  "checked": "2026-12-14",
   "v": 4
  },
  "amplify and basstripper": {
@@ -2196,7 +2196,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Brighton Beach Boys",
-  "checked": "2026-11-12",
+  "checked": "2026-12-14",
   "v": 4
  },
  "brighton big band": {
@@ -2421,14 +2421,11 @@
   "v": 4
  },
  "byrnes night": {
-  "mbid": "601b12e5-b5e2-4d9c-9c6e-d0d24cae79ed",
-  "name": "Byrne's Night",
-  "genres": [],
   "bucket": null,
-  "reason": "no genre tags",
-  "act": "Byrne’s Night",
-  "checked": "2026-10-11",
-  "v": 2
+  "reason": "not in MusicBrainz",
+  "act": "Byrnes Night",
+  "checked": "2026-12-14",
+  "v": 4
  },
  "cabana": {
   "bucket": null,
@@ -2670,7 +2667,7 @@
   "bucket": null,
   "reason": "genres unclear",
   "act": "Carsie Blanton",
-  "checked": "2026-11-13",
+  "checked": "2026-12-14",
   "v": 4
  },
  "cassia": {
@@ -2989,7 +2986,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "City Wall",
-  "checked": "2026-11-13",
+  "checked": "2026-12-14",
   "v": 4
  },
  "city wall x mark broom": {
@@ -3002,7 +2999,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "City Wall x Saytek",
-  "checked": "2026-11-13",
+  "checked": "2026-12-14",
   "v": 4
  },
  "clash n sleazy": {
@@ -4403,7 +4400,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Disco In The Round",
-  "checked": "2026-11-13",
+  "checked": "2026-12-14",
   "v": 4
  },
  "disgusting sisters": {
@@ -7330,7 +7327,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Hudson Freeman",
-  "checked": "2026-11-13",
+  "checked": "2026-12-14",
   "v": 4
  },
  "huey morgan": {
@@ -8268,7 +8265,7 @@
   "bucket": null,
   "reason": "6 artists share this name",
   "act": "Jim White",
-  "checked": "2026-11-13",
+  "checked": "2026-12-14",
   "v": 4
  },
  "jimmy": {
@@ -8342,7 +8339,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Joel Paterson",
-  "checked": "2026-11-13",
+  "checked": "2026-12-14",
   "v": 4
  },
  "joes academy of music brighton christmas show": {
@@ -8530,7 +8527,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Joshua Burnside",
-  "checked": "2026-11-13",
+  "checked": "2026-12-14",
   "v": 4
  },
  "joshua idehen": {
@@ -8904,7 +8901,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "King Awesome",
-  "checked": "2026-11-13",
+  "checked": "2026-12-14",
   "v": 4
  },
  "king effers": {
@@ -9402,7 +9399,7 @@
   "bucket": null,
   "reason": "8 artists share this name",
   "act": "Legacy",
-  "checked": "2026-11-13",
+  "checked": "2026-12-14",
   "v": 4
  },
  "legends": {
@@ -10086,7 +10083,7 @@
   "bucket": null,
   "reason": "2 artists share this name",
   "act": "Master Peace",
-  "checked": "2026-11-13",
+  "checked": "2026-12-14",
   "v": 4
  },
  "matinee": {
@@ -10331,7 +10328,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Michael Starring Ben",
-  "checked": "2026-11-13",
+  "checked": "2026-12-14",
   "v": 4
  },
  "midge ure": {
@@ -10606,7 +10603,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Motorheadache",
-  "checked": "2026-11-13",
+  "checked": "2026-12-14",
   "v": 4
  },
  "mould": {
@@ -10670,7 +10667,7 @@
   "bucket": null,
   "reason": "genres unclear",
   "act": "Mr.B The Gentleman Rhymer",
-  "checked": "2026-11-12",
+  "checked": "2026-12-14",
   "v": 4
  },
  "mr cutts": {
@@ -10895,7 +10892,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Mynolia",
-  "checked": "2026-11-13",
+  "checked": "2026-12-14",
   "v": 4
  },
  "mystery musicals day party": {
@@ -11103,7 +11100,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Nic Cage Against The Machine",
-  "checked": "2026-11-13",
+  "checked": "2026-12-14",
   "v": 4
  },
  "nick hakim": {
@@ -11336,7 +11333,7 @@
   "bucket": null,
   "reason": "5 artists share this name",
   "act": "Notes",
-  "checked": "2026-11-13",
+  "checked": "2026-12-14",
   "v": 4
  },
  "notion": {
@@ -12129,7 +12126,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Popstars The Originals",
-  "checked": "2026-11-13",
+  "checked": "2026-12-14",
   "v": 4
  },
  "portrayal of guilt": {
@@ -12611,9 +12608,9 @@
  },
  "rhiannon": {
   "bucket": null,
-  "reason": "7 artists share this name",
+  "reason": "8 artists share this name",
   "act": "Rhiannon",
-  "checked": "2026-11-13",
+  "checked": "2026-12-14",
   "v": 4
  },
  "rhododendron": {
@@ -12941,7 +12938,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Roxanne de Bastion",
-  "checked": "2026-11-13",
+  "checked": "2026-12-14",
   "v": 4
  },
  "royal blood": {
@@ -13042,7 +13039,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Safehouse Open Session",
-  "checked": "2026-11-13",
+  "checked": "2026-12-14",
   "v": 4
  },
  "safenath": {
@@ -13152,9 +13149,9 @@
  },
  "sasha": {
   "bucket": null,
-  "reason": "4 artists share this name",
+  "reason": "3 artists share this name",
   "act": "Sasha",
-  "checked": "2026-11-13",
+  "checked": "2026-12-14",
   "v": 4
  },
  "saul williams": {
@@ -13565,15 +13562,23 @@
   "name": "Shovel Dance Collective",
   "genres": [
    {
+    "name": "avant-folk",
+    "count": 1
+   },
+   {
     "name": "folk",
+    "count": 2
+   },
+   {
+    "name": "progressive folk",
     "count": 1
    }
   ],
   "spotify": "1xyaWjnqi42AlEzaXcr7IY",
-  "bucket": null,
-  "reason": "genres unclear",
+  "bucket": "Folk & Country",
+  "reason": "tagged",
   "act": "Shovel Dance Collective",
-  "checked": "2026-11-13",
+  "checked": "2026-12-14",
   "v": 4
  },
  "show me the body": {
@@ -14284,7 +14289,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Spencer Cullum, Erin Rae & Hollow Hand",
-  "checked": "2026-11-12",
+  "checked": "2026-12-14",
   "v": 4
  },
  "spice girls": {
@@ -14772,7 +14777,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Suspiciously Elvis",
-  "checked": "2026-11-13",
+  "checked": "2026-12-14",
   "v": 4
  },
  "sutej singh": {
@@ -15097,14 +15102,14 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "The Best of Mike Oldfield's Tubular Bells I",
-  "checked": "2026-11-13",
+  "checked": "2026-12-14",
   "v": 4
  },
  "the best of mike oldfields tubular bells i ii and iii": {
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "The Best of Mike Oldfield's Tubular Bells I, II & III",
-  "checked": "2026-11-13",
+  "checked": "2026-12-14",
   "v": 4
  },
  "the better dead": {
@@ -16531,7 +16536,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "The Witchcraft and Vagrancy Act",
-  "checked": "2026-11-13",
+  "checked": "2026-12-14",
   "v": 4
  },
  "the witchcraft and vagrancy act halloween party": {
@@ -16554,10 +16559,11 @@
   "mbid": "cf572373-0100-40b5-826a-522ccf4f797f",
   "name": "The Woodgies",
   "genres": [],
+  "spotify": "64DSS793ZBMjWyEvhsXjzc",
   "bucket": null,
   "reason": "no genre tags",
   "act": "The Woodgies",
-  "checked": "2026-11-13",
+  "checked": "2026-12-14",
   "v": 4
  },
  "the worst kept secret": {
@@ -18050,7 +18056,7 @@
   "bucket": null,
   "reason": "4 artists share this name",
   "act": "Will Young",
-  "checked": "2026-11-13",
+  "checked": "2026-12-14",
   "v": 4
  },
  "william d drake and his so called friends": {
