@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13",
-  "range_start": "2026-12-13",
+  "updated": "2026-12-14",
+  "range_start": "2026-12-14",
   "range_end": "2027-12-31",
   "sources": [
     "VisitBrighton",
@@ -86,6 +86,19 @@
       "official_url": "https://www.shiiineon.com/",
       "id": "festival:shiiine-on-weekender:2027-03-19",
       "location_display": "Minehead"
+    },
+    {
+      "title": "Nantwich Jazz Festival",
+      "date": "2027-03-25",
+      "date_end": "2027-03-29",
+      "location": "Nantwich",
+      "category": "Music",
+      "ticket_url": "https://nantwichjazz.com/buy-tickets/",
+      "source": "https://fezzy.uk/search/",
+      "detail_url": "https://fezzy.uk/festival/nantwich-jazz-festival/",
+      "official_url": "https://nantwichjazz.com/",
+      "id": "festival:nantwich-jazz-festival:2027-03-25",
+      "location_display": "Nantwich"
     },
     {
       "title": "Manchester Punk Festival",
@@ -1086,6 +1099,19 @@
       "location_display": "Abbots Ripton"
     },
     {
+      "title": "Live on the Wye",
+      "date": "2027-06-04",
+      "date_end": "2027-06-05",
+      "location": "Wales",
+      "category": "Music",
+      "ticket_url": "https://liveonthewye.co.uk/",
+      "source": "https://fezzy.uk/search/",
+      "detail_url": "https://fezzy.uk/festival/live-on-the-wye/",
+      "official_url": "https://liveonthewye.co.uk/",
+      "id": "festival:live-on-the-wye:2027-06-05",
+      "location_display": "Wales"
+    },
+    {
       "title": "Midlands Air Festival",
       "date": "2027-06-04",
       "date_end": "2027-06-06",
@@ -1187,19 +1213,6 @@
       "ticket_url": "https://gloriousdayfestival.co.uk/",
       "detail_url": "https://gloriousdayfestival.co.uk/",
       "source": "https://gloriousdayfestival.co.uk/"
-    },
-    {
-      "title": "Live on the Wye",
-      "date": "2027-06-05",
-      "date_end": "2027-06-05",
-      "location": "Wales",
-      "category": "Music",
-      "ticket_url": "https://liveonthewye.co.uk/",
-      "source": "https://fezzy.uk/search/",
-      "detail_url": "https://fezzy.uk/festival/live-on-the-wye/",
-      "official_url": "https://liveonthewye.co.uk/",
-      "id": "festival:live-on-the-wye:2027-06-05",
-      "location_display": "Wales"
     },
     {
       "title": "Mighty Hoopla",
@@ -3570,6 +3583,19 @@
       "location_display": "Compstall"
     },
     {
+      "title": "Gloworm Festival",
+      "date": "2027-08-13",
+      "date_end": "2027-08-15",
+      "location": "Ollerton",
+      "category": "Family",
+      "ticket_url": "https://glowormfestival.co.uk/",
+      "source": "https://fezzy.uk/search/",
+      "detail_url": "https://fezzy.uk/festival/gloworm-festival/",
+      "official_url": "https://glowormfestival.co.uk/",
+      "id": "festival:gloworm-festival:2027-08-13",
+      "location_display": "Ollerton"
+    },
+    {
       "title": "OutOut Festival",
       "date": "2027-08-13",
       "date_end": "2027-08-16",
@@ -3751,6 +3777,19 @@
       "official_url": "https://beautifuldays.org/",
       "id": "festival:beautiful-days:2027-08-20",
       "location_display": "Ottery St Mary"
+    },
+    {
+      "title": "Field Maneuvers",
+      "date": "2027-08-20",
+      "date_end": "2027-08-22",
+      "location": "East of England",
+      "category": "Other",
+      "ticket_url": "https://fieldmaneuvers.com/",
+      "source": "https://fezzy.uk/search/",
+      "detail_url": "https://fezzy.uk/festival/field-maneuvers/",
+      "official_url": "https://fieldmaneuvers.com/",
+      "id": "festival:field-maneuvers:2027-08-20",
+      "location_display": "East of England"
     },
     {
       "title": "Just So Festival",
@@ -4171,6 +4210,19 @@
       "location_display": "South East"
     },
     {
+      "title": "Forwards",
+      "date": "2027-08-28",
+      "date_end": "2027-08-29",
+      "location": "Bristol",
+      "category": "Music",
+      "ticket_url": "https://www.forwardsbristol.co.uk/buytickets",
+      "source": "https://fezzy.uk/search/",
+      "detail_url": "https://fezzy.uk/festival/forwards/",
+      "official_url": "https://www.forwardsbristol.co.uk/",
+      "id": "festival:forwards:2027-08-28",
+      "location_display": "Bristol"
+    },
+    {
       "title": "Notting Hill Carnival",
       "date": "2027-08-28",
       "date_end": "2027-08-30",
@@ -4419,6 +4471,18 @@
       "location_display": "Bromyard"
     },
     {
+      "title": "Mucky Weekender",
+      "date": "2027-09-09",
+      "date_end": "2027-09-11",
+      "location": "Winchester",
+      "category": "Other",
+      "ticket_url": "https://mucky-weekender.co.uk/",
+      "source": "https://fezzy.uk/search/",
+      "detail_url": "https://fezzy.uk/festival/mucky-weekender/",
+      "id": "festival:mucky-weekender:2027-09-10",
+      "location_display": "Winchester"
+    },
+    {
       "title": "Busfest",
       "date": "2027-09-10",
       "date_end": "2027-09-12",
@@ -4445,17 +4509,17 @@
       "location_display": "Reading"
     },
     {
-      "title": "Mucky Weekender",
+      "title": "Medieval Music in the Dales",
       "date": "2027-09-10",
       "date_end": "2027-09-12",
-      "location": "Winchester",
+      "location": "Wensleydale",
       "category": "Music",
-      "ticket_url": "https://mucky-weekender.co.uk/",
+      "ticket_url": "https://medievalmusicinthedales.org/",
       "source": "https://fezzy.uk/search/",
-      "detail_url": "https://fezzy.uk/festival/mucky-weekender/",
-      "official_url": "https://mucky-weekender.co.uk/",
-      "id": "festival:mucky-weekender:2027-09-10",
-      "location_display": "Winchester"
+      "detail_url": "https://fezzy.uk/festival/medieval-music-in-the-dales/",
+      "official_url": "https://medievalmusicinthedales.org/",
+      "id": "festival:medieval-music-in-the-dales:2027-09-10",
+      "location_display": "Wensleydale"
     },
     {
       "title": "Swanage Folk Festival",
@@ -4625,18 +4689,6 @@
       "official_url": "https://efglondonjazzfestival.org.uk/",
       "id": "festival:efg-london-jazz-festival:2027-11-13",
       "location_display": "London · Jazz"
-    },
-    {
-      "title": "Artists Open Houses Winter",
-      "date": "2027-11-28",
-      "date_end": "2027-11-28",
-      "location": "Various venues across the city, Brighton, East Sussex, BN1 1EE info@aoh.org.uk Brighton",
-      "category": "Arts & Culture",
-      "ticket_url": "https://www.visitbrighton.com/whats-on/artists-open-houses-winter-p1348941",
-      "source": "https://www.visitbrighton.com/whats-on/festivals?p=1",
-      "detail_url": "https://www.visitbrighton.com/whats-on/artists-open-houses-winter-p1348941",
-      "id": "festival:artists-open-houses-winter:2027-11-28",
-      "location_display": "Various venues, Brighton"
     }
   ]
 }
