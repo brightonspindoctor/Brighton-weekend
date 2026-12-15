@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-18-brighton-dome-al-murray-all-you-need-is-guv@brightonweekend.
+ co.uk
+DTSTAMP:20270218T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Al Murray: All You Need Is Guv!
+LOCATION:Brighton Dome\, Brighton
+DESCRIPTION:Tickets: https://brightondome.org/whats-on/LSi-al-murray-all-yo
+ u-need-is-guv/\nMore: https://brightonweekend.co.uk/e/2027-02-18-brighton-
+ dome-al-murray-all-you-need-is-guv/
+URL:https://brightonweekend.co.uk/e/2027-02-18-brighton-dome-al-murray-all-
+ you-need-is-guv/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-11-shelter-hall-drag-music-bingo-galentines-edition@brightonwee
+ kend.co.uk
+DTSTAMP:20270211T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Drag Music Bingo: Galentines Edition
+LOCATION:Shelter Hall\, Brighton
+DESCRIPTION:Tickets: https://www.eventbrite.co.uk/e/drag-music-bingo-galent
+ ines-edition-tickets-2006731835941?aff=ebdsshcopyurl&utm-campaign=social&u
+ tm-content=attendeeshare&utm-medium=discovery&utm-term=es1-listing-c\nMore
+ : https://brightonweekend.co.uk/e/2027-02-11-shelter-hall-drag-music-bingo
+ -galentines-edition/
+URL:https://brightonweekend.co.uk/e/2027-02-11-shelter-hall-drag-music-bing
+ o-galentines-edition/
+END:VEVENT
+END:VCALENDAR

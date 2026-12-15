@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-19-quarters-oden-fatzo@brightonweekend.co.uk
+DTSTAMP:20270319T000000Z
+DTSTART:20270319T230000Z
+DTEND:20270320T040000Z
+SUMMARY:Oden & Fatzo
+LOCATION:Quarters\, Brighton
+DESCRIPTION:Tickets: https://quarters.seetickets.com/event/oden-fatzo-live-
+ /quarters/3770376\nMore: https://brightonweekend.co.uk/e/2027-03-19-quarte
+ rs-oden-fatzo/
+URL:https://brightonweekend.co.uk/e/2027-03-19-quarters-oden-fatzo/
+END:VEVENT
+END:VCALENDAR

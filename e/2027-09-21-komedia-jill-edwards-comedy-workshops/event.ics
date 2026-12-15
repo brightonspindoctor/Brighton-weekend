@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-21-komedia-jill-edwards-comedy-workshops@brightonweekend.co.uk
+DTSTAMP:20270921T000000Z
+DTSTART:20270921T180000Z
+DTEND:20270921T210000Z
+SUMMARY:Jill Edwards Comedy Workshops
+LOCATION:Komedia\, Brighton
+DESCRIPTION:Tickets: https://www.komedia.co.uk/shows/jill-edwards-comedy-wo
+ rkshops-at-komedia-brighton/?eid=20786\nMore: https://brightonweekend.co.u
+ k/e/2027-09-21-komedia-jill-edwards-comedy-workshops/
+URL:https://brightonweekend.co.uk/e/2027-09-21-komedia-jill-edwards-comedy-
+ workshops/
+END:VEVENT
+END:VCALENDAR

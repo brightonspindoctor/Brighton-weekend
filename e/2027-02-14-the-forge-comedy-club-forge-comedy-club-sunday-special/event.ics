@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-14-the-forge-comedy-club-forge-comedy-club-sunday-special@brigh
+ tonweekend.co.uk
+DTSTAMP:20270214T000000Z
+DTSTART:20270214T190000Z
+DTEND:20270214T211500Z
+SUMMARY:Forge Comedy Club – Sunday Special
+LOCATION:The Forge Comedy Club\, Brighton
+DESCRIPTION:Tickets: https://www.eventbrite.co.uk/e/forge-comedy-club-sunda
+ y-special-tickets-2006811793095\nMore: https://brightonweekend.co.uk/e/202
+ 7-02-14-the-forge-comedy-club-forge-comedy-club-sunday-special/
+URL:https://brightonweekend.co.uk/e/2027-02-14-the-forge-comedy-club-forge-
+ comedy-club-sunday-special/
+END:VEVENT
+END:VCALENDAR

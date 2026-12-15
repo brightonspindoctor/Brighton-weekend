@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-16-the-hope-ruin-girls-to-the-front@brightonweekend.co.uk
+DTSTAMP:20261216T000000Z
+DTSTART:20261216T200000Z
+DTEND:20261216T235500Z
+SUMMARY:Girls To The Front
+LOCATION:The Hope & Ruin\, Brighton
+DESCRIPTION:Tickets: https://www.hope.pub/event/girls-to-the-front-2/\nMore
+ : https://brightonweekend.co.uk/e/2026-12-16-the-hope-ruin-girls-to-the-fr
+ ont/
+URL:https://brightonweekend.co.uk/e/2026-12-16-the-hope-ruin-girls-to-the-f
+ ront/
+END:VEVENT
+END:VCALENDAR

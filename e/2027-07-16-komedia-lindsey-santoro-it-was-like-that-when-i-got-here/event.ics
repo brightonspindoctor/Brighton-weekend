@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-16-komedia-lindsey-santoro-it-was-like-that-when-i-got-here@bri
+ ghtonweekend.co.uk
+DTSTAMP:20270716T000000Z
+DTSTART:20270716T183000Z
+DTEND:20270716T213000Z
+SUMMARY:Lindsey Santoro: It Was Like That When I Got Here
+LOCATION:Komedia\, Brighton
+DESCRIPTION:Tickets: https://komediabrighton.ticketsolve.com/shows/87367004
+ 4/events/128680025\nMore: https://brightonweekend.co.uk/e/2027-07-16-komed
+ ia-lindsey-santoro-it-was-like-that-when-i-got-here/
+URL:https://brightonweekend.co.uk/e/2027-07-16-komedia-lindsey-santoro-it-w
+ as-like-that-when-i-got-here/
+END:VEVENT
+END:VCALENDAR
