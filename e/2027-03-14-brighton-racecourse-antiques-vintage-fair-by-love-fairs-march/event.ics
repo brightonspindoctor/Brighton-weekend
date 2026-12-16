@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-14-brighton-racecourse-antiques-vintage-fair-by-love-fairs-marc
+ h@brightonweekend.co.uk
+DTSTAMP:20270314T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Antiques & Vintage Fair by Love Fairs - March
+LOCATION:Brighton Racecourse\, Brighton
+DESCRIPTION:Tickets: https://lovefairs.com/brighton-racecourse/\nMore: http
+ s://brightonweekend.co.uk/e/2027-03-14-brighton-racecourse-antiques-vintag
+ e-fair-by-love-fairs-march/
+URL:https://brightonweekend.co.uk/e/2027-03-14-brighton-racecourse-antiques
+ -vintage-fair-by-love-fairs-march/
+END:VEVENT
+END:VCALENDAR

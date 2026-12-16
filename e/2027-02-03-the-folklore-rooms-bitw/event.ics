@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-03-the-folklore-rooms-bitw@brightonweekend.co.uk
+DTSTAMP:20270203T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:BITW
+LOCATION:The Folklore Rooms\, Brighton
+DESCRIPTION:Tickets: https://meltingvinyl.seetickets.com/event/bitw-special
+ -guest/the-folklore-rooms/3767389\nMore: https://brightonweekend.co.uk/e/2
+ 027-02-03-the-folklore-rooms-bitw/
+URL:https://brightonweekend.co.uk/e/2027-02-03-the-folklore-rooms-bitw/
+END:VEVENT
+END:VCALENDAR

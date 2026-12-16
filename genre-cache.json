@@ -440,6 +440,13 @@
   "checked": "2026-12-12",
   "v": 4
  },
+ "ak patterson i have more when i have not": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "AK Patterson I Have More When I Have Not",
+  "checked": "2026-12-16",
+  "v": 4
+ },
  "alborosie": {
   "mbid": "dad904da-8bd7-46b2-b202-f9a9ecd6bbab",
   "name": "Alborosie",
@@ -1768,6 +1775,16 @@
   "act": "BITCHIN BAJAS",
   "checked": "2026-10-07"
  },
+ "bitw": {
+  "mbid": "09c9d31c-0f32-49a3-9fcd-2a75dc5ff33c",
+  "name": "Bitw",
+  "genres": [],
+  "bucket": null,
+  "reason": "no genre tags",
+  "act": "BITW",
+  "checked": "2026-12-16",
+  "v": 4
+ },
  "bjorn again": {
   "mbid": "3908a0ff-cc0c-4765-acf4-e33d52b16a6d",
   "name": "Björn Again",
@@ -2847,6 +2864,13 @@
   "act": "Chop Suey!, SlipNot A7Xperience, Propa Roach",
   "checked": "2026-10-06"
  },
+ "chopchop": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "ChopChop",
+  "checked": "2026-12-16",
+  "v": 4
+ },
  "chris hill s dirty dc": {
   "bucket": null,
   "reason": "not in MusicBrainz",
@@ -3311,6 +3335,13 @@
   "checked": "2026-10-11",
   "v": 2
  },
+ "cosmic sleazecake": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Cosmic Sleazecake",
+  "checked": "2026-12-16",
+  "v": 4
+ },
  "coupdekat": {
   "mbid": "234fedd3-0aa7-4202-801e-5c551a8f71c1",
   "name": "Coupdekat",
@@ -3419,7 +3450,7 @@
   "bucket": null,
   "reason": "genres unclear",
   "act": "Craig David",
-  "checked": "2026-11-13",
+  "checked": "2026-12-16",
   "v": 4
  },
  "craven faults": {
@@ -5157,6 +5188,39 @@
   "checked": "2026-10-11",
   "v": 2
  },
+ "false heads": {
+  "mbid": "cdaa96d0-bb73-42f4-a789-cbb11f2562ef",
+  "name": "False Heads",
+  "genres": [
+   {
+    "name": "alternative rock",
+    "count": 1
+   },
+   {
+    "name": "grunge",
+    "count": 1
+   },
+   {
+    "name": "hard rock",
+    "count": 1
+   },
+   {
+    "name": "punk",
+    "count": 1
+   },
+   {
+    "name": "rock",
+    "count": 1
+   }
+  ],
+  "spotify": "2tZaXwpCHEhoVEBQuRI4vu",
+  "wikidata": "Q48814836",
+  "bucket": "Indie & Rock",
+  "reason": "tagged",
+  "act": "False Heads",
+  "checked": "2026-12-16",
+  "v": 4
+ },
  "family stereo": {
   "mbid": "2e941954-f60a-4726-a4d8-4f5b899adc25",
   "name": "Family Stereo",
@@ -5766,6 +5830,13 @@
   "reason": "not in MusicBrainz",
   "act": "From Shaman to Starman",
   "checked": "2026-11-12",
+  "v": 4
+ },
+ "from the daughter of a dictator": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "From The Daughter of a Dictator",
+  "checked": "2026-12-16",
   "v": 4
  },
  "from the jam": {
@@ -7151,6 +7222,13 @@
   "reason": "3 artists share this name",
   "act": "Holy Motors",
   "checked": "2026-11-28",
+  "v": 4
+ },
+ "homegrown festival": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Homegrown Festival",
+  "checked": "2026-12-16",
   "v": 4
  },
  "honeybadger": {
@@ -11432,6 +11510,13 @@
   "checked": "2026-10-16",
   "v": 3
  },
+ "oh baby fundraiser gig": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Oh Baby! Fundraiser Gig",
+  "checked": "2026-12-16",
+  "v": 4
+ },
  "oh my god it s the church": {
   "mbid": "5b3493ca-19cf-4592-9506-17b5b487fece",
   "name": "Oh My God! It's The Church",
@@ -12241,6 +12326,13 @@
   "act": "Professor Brian Cox",
   "checked": "2026-10-11",
   "v": 2
+ },
+ "professor elemental all in together all ages": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Professor Elemental All in Together All Ages",
+  "checked": "2026-12-16",
+  "v": 4
  },
  "projector": {
   "bucket": null,
@@ -13056,6 +13148,17 @@
   "checked": "2026-11-18",
   "v": 4
  },
+ "salter cane": {
+  "mbid": "3c823644-4db6-49ba-bb47-e122183c5609",
+  "name": "Salter Cane",
+  "genres": [],
+  "spotify": "4wJkgLm0tcGWQpSDXkAGeL",
+  "bucket": null,
+  "reason": "no genre tags",
+  "act": "Salter Cane",
+  "checked": "2026-12-16",
+  "v": 4
+ },
  "salvador sobral": {
   "mbid": "ad226273-7870-47d6-a8d0-903ddba3853d",
   "name": "Salvador Sobral",
@@ -13323,6 +13426,13 @@
   "act": "Secret Discotheque Bingo",
   "checked": "2026-10-06"
  },
+ "sekinue": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Sekinue",
+  "checked": "2026-12-16",
+  "v": 4
+ },
  "sennen timcke": {
   "mbid": "7b5f697a-5c1a-494b-b550-3d1880575fee",
   "name": "Sennen Timcke",
@@ -13545,6 +13655,13 @@
   "spotify": "3iejrAcqxYoVgyxp6zkWgs",
   "v": 4
  },
+ "sheherzaad": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "… Sheherzaad",
+  "checked": "2026-12-16",
+  "v": 4
+ },
  "shen yun": {
   "mbid": "69fc8c8e-552c-4fac-b91b-e220fd0650fe",
   "name": "Shen Yun",
@@ -13555,6 +13672,13 @@
   "reason": "no genre tags",
   "act": "Shen Yun",
   "checked": "2026-12-12",
+  "v": 4
+ },
+ "shogun sessions brighton": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Shogun Sessions Brighton",
+  "checked": "2026-12-16",
   "v": 4
  },
  "shovel dance collective": {
@@ -13958,7 +14082,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Snayx",
-  "checked": "2026-11-15",
+  "checked": "2026-12-16",
   "v": 4
  },
  "so good": {
@@ -18129,6 +18253,13 @@
   "act": "Withpaperwings",
   "checked": "2026-10-11",
   "v": 2
+ },
+ "woking calling": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Woking Calling",
+  "checked": "2026-12-16",
+  "v": 4
  },
  "women against the far right": {
   "bucket": null,

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-28-brighton-dome-accessible-events-comedy-romesh-ranganathan-wi
+ ll-change-your-life-extra-show-added@brightonweekend.co.uk
+DTSTAMP:20270228T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Accessible Events Comedy Romesh Ranganathan Will Change Your Life E
+ xtra Show Added
+LOCATION:Brighton Dome\, Brighton
+DESCRIPTION:Tickets: https://brightondome.org/whats-on/LD9-romesh-ranganath
+ an-will-change-your-life/\nMore: https://brightonweekend.co.uk/e/2027-02-2
+ 8-brighton-dome-accessible-events-comedy-romesh-ranganathan-will-change-yo
+ ur-life-extra-show-added/
+URL:https://brightonweekend.co.uk/e/2027-02-28-brighton-dome-accessible-eve
+ nts-comedy-romesh-ranganathan-will-change-your-life-extra-show-added/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-26-daltons-professor-elemental-all-in-together-all-ages-tour@br
+ ightonweekend.co.uk
+DTSTAMP:20270326T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Professor Elemental All in Together All Ages Tour
+LOCATION:Daltons\, Brighton
+DESCRIPTION:Tickets: https://www.daltonsbrighton.com/event-details/professo
+ r-elemental-all-in-together-all-ages-tour\nMore: https://brightonweekend.c
+ o.uk/e/2027-03-26-daltons-professor-elemental-all-in-together-all-ages-tou
+ r/
+URL:https://brightonweekend.co.uk/e/2027-03-26-daltons-professor-elemental-
+ all-in-together-all-ages-tour/
+END:VEVENT
+END:VCALENDAR

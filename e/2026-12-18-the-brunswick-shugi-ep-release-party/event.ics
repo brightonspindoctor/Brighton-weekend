@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-18-the-brunswick-shugi-ep-release-party@brightonweekend.co.uk
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Shugi EP release Party
+LOCATION:The Brunswick\, Brighton
+DESCRIPTION:Tickets: https://www.brunswickpub.co.uk/event-details/shugi-ep-
+ release-party\nMore: https://brightonweekend.co.uk/e/2026-12-18-the-brunsw
+ ick-shugi-ep-release-party/
+URL:https://brightonweekend.co.uk/e/2026-12-18-the-brunswick-shugi-ep-relea
+ se-party/
+END:VEVENT
+END:VCALENDAR

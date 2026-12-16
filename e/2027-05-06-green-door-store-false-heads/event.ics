@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-06-green-door-store-false-heads@brightonweekend.co.uk
+DTSTAMP:20270506T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:False Heads
+LOCATION:Green Door Store\, Brighton
+DESCRIPTION:Tickets: https://www.seetickets.com/event/false-heads/the-green
+ -door-store/3767547\nMore: https://brightonweekend.co.uk/e/2027-05-06-gree
+ n-door-store-false-heads/
+URL:https://brightonweekend.co.uk/e/2027-05-06-green-door-store-false-heads
+ /
+END:VEVENT
+END:VCALENDAR

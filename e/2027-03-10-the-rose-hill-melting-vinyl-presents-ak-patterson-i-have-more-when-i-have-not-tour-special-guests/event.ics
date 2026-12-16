@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-10-the-rose-hill-melting-vinyl-presents-ak-patterson-i-have-mor
+ e-when-i-have-not-tour-special-guests@brightonweekend.co.uk
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:Melting Vinyl presents: AK Patterson I Have More When I Have Not To
+ ur + special guests
+LOCATION:The Rose Hill\, Brighton
+DESCRIPTION:Tickets: https://therosehill.co.uk/event/melting-vinyl-presents
+ -ak-patterson-i-have-more-when-i-have-not-tour-special-guests/\nMore: http
+ s://brightonweekend.co.uk/e/2027-03-10-the-rose-hill-melting-vinyl-present
+ s-ak-patterson-i-have-more-when-i-have-not-tour-special-guests/
+URL:https://brightonweekend.co.uk/e/2027-03-10-the-rose-hill-melting-vinyl-
+ presents-ak-patterson-i-have-more-when-i-have-not-tour-special-guests/
+END:VEVENT
+END:VCALENDAR

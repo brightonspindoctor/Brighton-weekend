@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-28-the-brunswick-open-mic-night-new-year-special@brightonweeken
+ d.co.uk
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Open Mic Night - New Year Special
+LOCATION:The Brunswick\, Brighton
+DESCRIPTION:Tickets: https://www.brunswickpub.co.uk/event-details/open-mic-
+ night-new-year-special\nMore: https://brightonweekend.co.uk/e/2026-12-28-t
+ he-brunswick-open-mic-night-new-year-special/
+URL:https://brightonweekend.co.uk/e/2026-12-28-the-brunswick-open-mic-night
+ -new-year-special/
+END:VEVENT
+END:VCALENDAR

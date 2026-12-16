@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-17-caroline-of-brunswick-cabaret-lab-xmas-8-free@brightonweeken
+ d.co.uk
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Cabaret Lab: Xmas 8
+LOCATION:Caroline of Brunswick\, Brighton
+DESCRIPTION:Tickets: https://carolineofbrunswick.co.uk/events/cabaret-lab-f
+ ree-250-976-227-595-366-854-785/\nMore: https://brightonweekend.co.uk/e/20
+ 26-12-17-caroline-of-brunswick-cabaret-lab-xmas-8-free/
+URL:https://brightonweekend.co.uk/e/2026-12-17-caroline-of-brunswick-cabare
+ t-lab-xmas-8-free/
+END:VEVENT
+END:VCALENDAR

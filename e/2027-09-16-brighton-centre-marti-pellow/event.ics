@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-16-brighton-centre-marti-pellow@brightonweekend.co.uk
+DTSTAMP:20270916T000000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+SUMMARY:Marti Pellow
+LOCATION:Brighton Centre\, Brighton
+DESCRIPTION:Tickets: https://www.ticketmaster.co.uk/event/3E006557AED45506\
+ nMore: https://brightonweekend.co.uk/e/2027-09-16-brighton-centre-marti-pe
+ llow/
+URL:https://brightonweekend.co.uk/e/2027-09-16-brighton-centre-marti-pellow
+ /
+END:VEVENT
+END:VCALENDAR

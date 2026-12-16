@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-27-the-hope-ruin-salter-cane-patients@brightonweekend.co.uk
+DTSTAMP:20270327T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Salter Cane + Patients
+LOCATION:The Hope & Ruin\, Brighton
+DESCRIPTION:Tickets: https://www.ticketsource.com/salter-cane/t-glzrjop\nMo
+ re: https://brightonweekend.co.uk/e/2027-03-27-the-hope-ruin-salter-cane-p
+ atients/
+URL:https://brightonweekend.co.uk/e/2027-03-27-the-hope-ruin-salter-cane-pa
+ tients/
+END:VEVENT
+END:VCALENDAR

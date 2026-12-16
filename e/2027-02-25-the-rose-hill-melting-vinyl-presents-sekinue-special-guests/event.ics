@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-25-the-rose-hill-melting-vinyl-presents-sekinue-special-guests@
+ brightonweekend.co.uk
+DTSTAMP:20270225T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Melting Vinyl presents: Sekinue & special guests
+LOCATION:The Rose Hill\, Brighton
+DESCRIPTION:Tickets: https://therosehill.co.uk/event/melting-vinyl-presents
+ -sekinue-special-guests/\nMore: https://brightonweekend.co.uk/e/2027-02-25
+ -the-rose-hill-melting-vinyl-presents-sekinue-special-guests/
+URL:https://brightonweekend.co.uk/e/2027-02-25-the-rose-hill-melting-vinyl-
+ presents-sekinue-special-guests/
+END:VEVENT
+END:VCALENDAR

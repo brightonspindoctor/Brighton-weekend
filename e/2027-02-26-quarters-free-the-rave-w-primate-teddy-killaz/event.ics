@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-26-quarters-free-the-rave-w-primate-teddy-killaz@brightonweeken
+ d.co.uk
+DTSTAMP:20270226T000000Z
+DTSTART:20270226T230000Z
+DTEND:20270227T040000Z
+SUMMARY:Free The Rave w/ Primate & Teddy Killaz
+LOCATION:Quarters\, Brighton
+DESCRIPTION:Tickets: https://quarters.seetickets.com/event/free-the-rave-w-
+ primate-teddy-killaz/quarters/3772940\nMore: https://brightonweekend.co.uk
+ /e/2027-02-26-quarters-free-the-rave-w-primate-teddy-killaz/
+URL:https://brightonweekend.co.uk/e/2027-02-26-quarters-free-the-rave-w-pri
+ mate-teddy-killaz/
+END:VEVENT
+END:VCALENDAR

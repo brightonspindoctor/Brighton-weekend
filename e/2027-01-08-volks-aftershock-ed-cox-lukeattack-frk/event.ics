@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-08-volks-aftershock-ed-cox-lukeattack-frk@brightonweekend.co.uk
+DTSTAMP:20270108T000000Z
+DTSTART:20270108T230000Z
+DTEND:20270109T020000Z
+SUMMARY:Aftershock: Ed Cox\, Lukeattack\, FRK
+LOCATION:Volks\, Brighton
+DESCRIPTION:Tickets: https://www.skiddle.com/whats-on/Brighton/The-Volks-Ni
+ ghtclub/Aftershock-Ed-Cox-Lukeattack-FRK/43365079/\nMore: https://brighton
+ weekend.co.uk/e/2027-01-08-volks-aftershock-ed-cox-lukeattack-frk/
+URL:https://brightonweekend.co.uk/e/2027-01-08-volks-aftershock-ed-cox-luke
+ attack-frk/
+END:VEVENT
+END:VCALENDAR
