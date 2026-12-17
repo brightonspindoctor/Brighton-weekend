@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-04-komedia-new-act-night@brightonweekend.co.uk
+DTSTAMP:20270504T000000Z
+DTSTART:20270504T190000Z
+DTEND:20270504T220000Z
+SUMMARY:New Act Night
+LOCATION:Komedia\, Brighton
+DESCRIPTION:Tickets: https://komediabrighton.ticketsolve.com/shows/87358411
+ 9/events/128680243\nMore: https://brightonweekend.co.uk/e/2027-05-04-komed
+ ia-new-act-night/
+URL:https://brightonweekend.co.uk/e/2027-05-04-komedia-new-act-night/
+END:VEVENT
+END:VCALENDAR

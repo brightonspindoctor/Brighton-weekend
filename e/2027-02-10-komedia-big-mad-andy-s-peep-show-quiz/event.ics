@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-10-komedia-big-mad-andy-s-peep-show-quiz@brightonweekend.co.uk
+DTSTAMP:20270210T000000Z
+DTSTART:20270210T200000Z
+DTEND:20270210T230000Z
+SUMMARY:Big Mad Andy’s Peep Show Quiz
+LOCATION:Komedia\, Brighton
+DESCRIPTION:Tickets: https://komediabrighton.ticketsolve.com/shows/87358486
+ 9/events/128680246\nMore: https://brightonweekend.co.uk/e/2027-02-10-komed
+ ia-big-mad-andy-s-peep-show-quiz/
+URL:https://brightonweekend.co.uk/e/2027-02-10-komedia-big-mad-andy-s-peep-
+ show-quiz/
+END:VEVENT
+END:VCALENDAR

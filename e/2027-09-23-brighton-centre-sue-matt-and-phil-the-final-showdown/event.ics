@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-23-brighton-centre-sue-matt-and-phil-the-final-showdown@brighto
+ nweekend.co.uk
+DTSTAMP:20270923T000000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:Sue Matt and Phil The Final Showdown
+LOCATION:Brighton Centre\, Brighton
+DESCRIPTION:Tickets: https://www.ticketmaster.co.uk/event/3E006570A65140E3\
+ nMore: https://brightonweekend.co.uk/e/2027-09-23-brighton-centre-sue-matt
+ -and-phil-the-final-showdown/
+URL:https://brightonweekend.co.uk/e/2027-09-23-brighton-centre-sue-matt-and
+ -phil-the-final-showdown/
+END:VEVENT
+END:VCALENDAR

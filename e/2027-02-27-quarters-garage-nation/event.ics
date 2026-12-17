@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-27-quarters-garage-nation@brightonweekend.co.uk
+DTSTAMP:20270227T000000Z
+DTSTART:20270227T150000Z
+DTEND:20270227T220000Z
+SUMMARY:Garage Nation
+LOCATION:Quarters\, Brighton
+DESCRIPTION:Tickets: https://quarters.seetickets.com/event/garage-nation/qu
+ arters/3761162\nMore: https://brightonweekend.co.uk/e/2027-02-27-quarters-
+ garage-nation/
+URL:https://brightonweekend.co.uk/e/2027-02-27-quarters-garage-nation/
+END:VEVENT
+END:VCALENDAR

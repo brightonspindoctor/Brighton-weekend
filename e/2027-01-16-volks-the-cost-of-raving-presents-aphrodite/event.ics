@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-16-volks-the-cost-of-raving-presents-aphrodite@brightonweekend.
+ co.uk
+DTSTAMP:20270116T000000Z
+DTSTART:20270116T220000Z
+DTEND:20270117T010000Z
+SUMMARY:The Cost of Raving presents: Aphrodite
+LOCATION:Volks\, Brighton
+DESCRIPTION:Tickets: https://www.skiddle.com/whats-on/Brighton/The-Volks-Ni
+ ghtclub/The-Cost-of-Raving-presents-Aphrodite/43367377/\nMore: https://bri
+ ghtonweekend.co.uk/e/2027-01-16-volks-the-cost-of-raving-presents-aphrodit
+ e/
+URL:https://brightonweekend.co.uk/e/2027-01-16-volks-the-cost-of-raving-pre
+ sents-aphrodite/
+END:VEVENT
+END:VCALENDAR

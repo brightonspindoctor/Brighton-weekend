@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-23-komedia-sofie-hagen-i-think-some-of-this-is-my-fault@brighto
+ nweekend.co.uk
+DTSTAMP:20270923T000000Z
+DTSTART:20270923T183000Z
+DTEND:20270923T213000Z
+SUMMARY:Sofie Hagen: I Think Some Of This Is My Fault
+LOCATION:Komedia\, Brighton
+DESCRIPTION:Tickets: https://komediabrighton.ticketsolve.com/shows/87366346
+ 9/events/128648604\nMore: https://brightonweekend.co.uk/e/2027-09-23-komed
+ ia-sofie-hagen-i-think-some-of-this-is-my-fault/
+URL:https://brightonweekend.co.uk/e/2027-09-23-komedia-sofie-hagen-i-think-
+ some-of-this-is-my-fault/
+END:VEVENT
+END:VCALENDAR
