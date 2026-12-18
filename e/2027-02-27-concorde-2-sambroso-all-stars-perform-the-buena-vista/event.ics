@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-27-concorde-2-sambroso-all-stars-perform-the-buena-vista@bright
+ onweekend.co.uk
+DTSTAMP:20270227T000000Z
+DTSTART:20270227T190000Z
+DTEND:20270227T220000Z
+SUMMARY:Sambroso All Stars Perform The Buena Vista
+LOCATION:Concorde 2\, Brighton
+DESCRIPTION:Tickets: https://www.concorde2.co.uk/event/sambroso-all-stars-p
+ erform-the-buena-vista\nMore: https://brightonweekend.co.uk/e/2027-02-27-c
+ oncorde-2-sambroso-all-stars-perform-the-buena-vista/
+URL:https://brightonweekend.co.uk/e/2027-02-27-concorde-2-sambroso-all-star
+ s-perform-the-buena-vista/
+END:VEVENT
+END:VCALENDAR

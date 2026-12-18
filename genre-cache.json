@@ -3466,7 +3466,7 @@
   "bucket": null,
   "reason": "genres unclear",
   "act": "Craven Faults",
-  "checked": "2026-11-17",
+  "checked": "2026-12-18",
   "v": 4
  },
  "creature and machine": {
@@ -7426,7 +7426,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "HUH?! Milkshake Boy’s",
-  "checked": "2026-11-17",
+  "checked": "2026-12-18",
   "v": 4
  },
  "hungry joe": {
@@ -16272,7 +16272,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "The Rumpled",
-  "checked": "2026-11-17",
+  "checked": "2026-12-18",
   "v": 4
  },
  "the running joke": {
@@ -17083,6 +17083,17 @@
   "act": "Tom McRae",
   "checked": "2026-10-11",
   "v": 2
+ },
+ "tom rasmussen": {
+  "mbid": "04b0d708-ef3d-4cd4-9054-e8f7b131b9ef",
+  "name": "Tom Rasmussen",
+  "genres": [],
+  "spotify": "1FWk2wt5rW1viTKVsPd4Gf",
+  "bucket": null,
+  "reason": "no genre tags",
+  "act": "Tom Rasmussen",
+  "checked": "2026-12-18",
+  "v": 4
  },
  "tommy ashby": {
   "mbid": "ba70d642-b541-4dd5-9d89-5b44ca3e2ff4",

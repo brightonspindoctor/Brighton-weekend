@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-02-the-hope-ruin-stay-sick@brightonweekend.co.uk
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T210000Z
+DTEND:20270103T020000Z
+SUMMARY:Stay Sick
+LOCATION:The Hope & Ruin\, Brighton
+DESCRIPTION:Tickets: https://www.hope.pub/event/stay-sick-16/\nMore: https:
+ //brightonweekend.co.uk/e/2027-01-02-the-hope-ruin-stay-sick/
+URL:https://brightonweekend.co.uk/e/2027-01-02-the-hope-ruin-stay-sick/
+END:VEVENT
+END:VCALENDAR

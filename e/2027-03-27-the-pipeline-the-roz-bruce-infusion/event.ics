@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-27-the-pipeline-the-roz-bruce-infusion@brightonweekend.co.uk
+DTSTAMP:20270327T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:The Roz Bruce Infusion
+LOCATION:The Pipeline\, Brighton
+DESCRIPTION:Tickets: https://www.songkick.com/concerts/43581964-roz-bruce-i
+ nfusion-at-pipeline?utm_medium=organic&utm_source=microformat\nMore: https
+ ://brightonweekend.co.uk/e/2027-03-27-the-pipeline-the-roz-bruce-infusion/
+URL:https://brightonweekend.co.uk/e/2027-03-27-the-pipeline-the-roz-bruce-i
+ nfusion/
+END:VEVENT
+END:VCALENDAR

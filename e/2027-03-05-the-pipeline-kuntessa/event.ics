@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-05-the-pipeline-kuntessa@brightonweekend.co.uk
+DTSTAMP:20270305T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Kuntessa
+LOCATION:The Pipeline\, Brighton
+DESCRIPTION:Tickets: https://www.songkick.com/concerts/43582492-kuntessa-at
+ -pipeline?utm_medium=organic&utm_source=microformat\nMore: https://brighto
+ nweekend.co.uk/e/2027-03-05-the-pipeline-kuntessa/
+URL:https://brightonweekend.co.uk/e/2027-03-05-the-pipeline-kuntessa/
+END:VEVENT
+END:VCALENDAR

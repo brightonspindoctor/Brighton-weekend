@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-08-the-pipeline-the-metatrons@brightonweekend.co.uk
+DTSTAMP:20270508T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:The Metatrons
+LOCATION:The Pipeline\, Brighton
+DESCRIPTION:Tickets: https://www.songkick.com/concerts/43581971-metatrons-a
+ t-pipeline?utm_medium=organic&utm_source=microformat\nMore: https://bright
+ onweekend.co.uk/e/2027-05-08-the-pipeline-the-metatrons/
+URL:https://brightonweekend.co.uk/e/2027-05-08-the-pipeline-the-metatrons/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-02-quarters-serum-circadian@brightonweekend.co.uk
+DTSTAMP:20270402T000000Z
+DTSTART:20270402T220000Z
+DTEND:20270403T030000Z
+SUMMARY:Serum + Circadian
+LOCATION:Quarters\, Brighton
+DESCRIPTION:Tickets: https://quarters.seetickets.com/event/serum/quarters/3
+ 775140\nMore: https://brightonweekend.co.uk/e/2027-04-02-quarters-serum-ci
+ rcadian/
+URL:https://brightonweekend.co.uk/e/2027-04-02-quarters-serum-circadian/
+END:VEVENT
+END:VCALENDAR

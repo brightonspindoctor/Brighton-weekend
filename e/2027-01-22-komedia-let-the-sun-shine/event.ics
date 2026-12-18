@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-22-komedia-let-the-sun-shine@brightonweekend.co.uk
+DTSTAMP:20270122T000000Z
+DTSTART:20270122T200000Z
+DTEND:20270122T230000Z
+SUMMARY:Let the Sun Shine
+LOCATION:Komedia\, Brighton
+DESCRIPTION:Tickets: https://komediabrighton.ticketsolve.com/shows/87365243
+ 1/events/128680431\nMore: https://brightonweekend.co.uk/e/2027-01-22-komed
+ ia-let-the-sun-shine/
+URL:https://brightonweekend.co.uk/e/2027-01-22-komedia-let-the-sun-shine/
+END:VEVENT
+END:VCALENDAR

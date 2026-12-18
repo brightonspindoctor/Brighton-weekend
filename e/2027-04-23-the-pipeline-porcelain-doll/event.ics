@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-23-the-pipeline-porcelain-doll@brightonweekend.co.uk
+DTSTAMP:20270423T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:Porcelain Doll
+LOCATION:The Pipeline\, Brighton
+DESCRIPTION:Tickets: https://www.songkick.com/concerts/43581965-porcelain-d
+ oll-at-pipeline?utm_medium=organic&utm_source=microformat\nMore: https://b
+ rightonweekend.co.uk/e/2027-04-23-the-pipeline-porcelain-doll/
+URL:https://brightonweekend.co.uk/e/2027-04-23-the-pipeline-porcelain-doll/
+END:VEVENT
+END:VCALENDAR
