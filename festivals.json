@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17",
-  "range_start": "2026-12-17",
+  "updated": "2026-12-18",
+  "range_start": "2026-12-18",
   "range_end": "2027-12-31",
   "sources": [
     "VisitBrighton",
@@ -327,6 +327,19 @@
       "official_url": "https://www.soundcity.uk.com/",
       "id": "festival:liverpool-sound-city:2027-05-01",
       "location_display": "Liverpool"
+    },
+    {
+      "title": "Mint Festival",
+      "date": "2027-05-01",
+      "date_end": "2027-05-02",
+      "location": "Leeds",
+      "category": "Arts & Culture",
+      "ticket_url": "https://mintfestival.seetickets.com/event/mint-festival-2027/newsam-green-farm/3638324",
+      "source": "https://fezzy.uk/search/",
+      "detail_url": "https://fezzy.uk/festival/mint-festival/",
+      "official_url": "https://mintfestival.co.uk/",
+      "id": "festival:mint-festival:2027-05-01",
+      "location_display": "Leeds"
     },
     {
       "title": "FOCUS Wales",
