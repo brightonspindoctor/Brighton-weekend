@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-19-daltons-dopethrone-year-of-the-cobra-outback@brightonweekend
+ .co.uk
+DTSTAMP:20270519T000000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:Dopethrone + Year of the Cobra + Outback
+LOCATION:Daltons\, Brighton
+DESCRIPTION:Tickets: https://www.daltonsbrighton.com/event-details/dopethro
+ ne-year-of-the-cobra-outback\nMore: https://brightonweekend.co.uk/e/2027-0
+ 5-19-daltons-dopethrone-year-of-the-cobra-outback/
+URL:https://brightonweekend.co.uk/e/2027-05-19-daltons-dopethrone-year-of-t
+ he-cobra-outback/
+END:VEVENT
+END:VCALENDAR

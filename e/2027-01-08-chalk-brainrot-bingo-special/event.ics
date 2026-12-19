@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-08-chalk-brainrot-bingo-special@brightonweekend.co.uk
+DTSTAMP:20270108T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Brainrot Bingo Special
+LOCATION:CHALK\, Brighton
+DESCRIPTION:Tickets: https://chalkvenue.com/event/brainrot-bingo-special-20
+ 27-01-08\nMore: https://brightonweekend.co.uk/e/2027-01-08-chalk-brainrot-
+ bingo-special/
+URL:https://brightonweekend.co.uk/e/2027-01-08-chalk-brainrot-bingo-special
+ /
+END:VEVENT
+END:VCALENDAR

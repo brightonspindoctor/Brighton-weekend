@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-04-the-prince-albert-curbside-lambsear@brightonweekend.co.uk
+DTSTAMP:20270204T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Curbside Lambsear
+LOCATION:The Prince Albert\, Brighton
+DESCRIPTION:Tickets: https://lovethyneighbour.seetickets.com/event/curbside
+ -lambsear/the-prince-albert/3734084\nMore: https://brightonweekend.co.uk/e
+ /2027-02-04-the-prince-albert-curbside-lambsear/
+URL:https://brightonweekend.co.uk/e/2027-02-04-the-prince-albert-curbside-l
+ ambsear/
+END:VEVENT
+END:VCALENDAR

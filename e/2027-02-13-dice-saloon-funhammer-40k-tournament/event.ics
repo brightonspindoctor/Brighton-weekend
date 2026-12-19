@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-13-dice-saloon-funhammer-40k-tournament@brightonweekend.co.uk
+DTSTAMP:20270213T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Funhammer 40k Tournament
+LOCATION:Dice Saloon\, Brighton
+DESCRIPTION:Tickets: https://dicesaloon.co.uk/products/funhammer-40k-tourna
+ ment-13-february-2027\nMore: https://brightonweekend.co.uk/e/2027-02-13-di
+ ce-saloon-funhammer-40k-tournament/
+URL:https://brightonweekend.co.uk/e/2027-02-13-dice-saloon-funhammer-40k-to
+ urnament/
+END:VEVENT
+END:VCALENDAR

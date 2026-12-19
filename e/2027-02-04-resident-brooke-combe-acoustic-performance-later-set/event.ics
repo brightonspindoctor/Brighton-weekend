@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-04-resident-brooke-combe-acoustic-performance-later-set@brighto
+ nweekend.co.uk
+DTSTAMP:20270204T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Brooke Combe: Acoustic Performance (Later Set)
+LOCATION:Resident\, Brighton
+DESCRIPTION:Tickets: https://dice.fm/event/6b21215c22cd5b000197146e\nMore: 
+ https://brightonweekend.co.uk/e/2027-02-04-resident-brooke-combe-acoustic-
+ performance-later-set/
+URL:https://brightonweekend.co.uk/e/2027-02-04-resident-brooke-combe-acoust
+ ic-performance-later-set/
+END:VEVENT
+END:VCALENDAR

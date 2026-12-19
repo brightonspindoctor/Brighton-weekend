@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-05-the-pipeline-glitter-kick@brightonweekend.co.uk
+DTSTAMP:20270605T000000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Glitter Kick
+LOCATION:The Pipeline\, Brighton
+DESCRIPTION:Tickets: https://www.ents24.com/ticket/buy/url/aHR0cHM6Ly93ZWdv
+ dHRpY2tldHMuY29tL2FmLzY3L2YvMzQ0NzY/supplier/WeGotTickets/suppliedid/MTU5N
+ DI3NzQ/ticketid/8227616/checksum/ee245b7d7a1147a224dafd615a0054da/track/tr
+ ue?title=Glitter+Kick&badge=&venueId=57176\nMore: https://brightonweekend.
+ co.uk/e/2027-06-05-the-pipeline-glitter-kick/
+URL:https://brightonweekend.co.uk/e/2027-06-05-the-pipeline-glitter-kick/
+END:VEVENT
+END:VCALENDAR

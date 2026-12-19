@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-31-the-prince-albert-the-cat-club-presents-a-weekend-of-debauch
+ ery-at-the-prince-albert-sunday-matinee@brightonweekend.co.uk
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:THE CAT CLUB PRESENTS A WEEKEND OF DEBAUCHERY AT THE PRINCE ALBERT 
+ Sunday Matinee
+LOCATION:The Prince Albert\, Brighton
+DESCRIPTION:Tickets: https://www.universe.com/events/a-weekend-of-debaucher
+ y-sunday-tickets-WC07X9\nMore: https://brightonweekend.co.uk/e/2027-01-31-
+ the-prince-albert-the-cat-club-presents-a-weekend-of-debauchery-at-the-pri
+ nce-albert-sunday-matinee/
+URL:https://brightonweekend.co.uk/e/2027-01-31-the-prince-albert-the-cat-cl
+ ub-presents-a-weekend-of-debauchery-at-the-prince-albert-sunday-matinee/
+END:VEVENT
+END:VCALENDAR

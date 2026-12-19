@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-25-the-hope-ruin-jeffrey-martin@brightonweekend.co.uk
+DTSTAMP:20270525T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Jeffrey Martin
+LOCATION:The Hope & Ruin\, Brighton
+DESCRIPTION:Tickets: https://www.fatsoma.com/e/amrtzm4s/jeffrey-martin\nMor
+ e: https://brightonweekend.co.uk/e/2027-05-25-the-hope-ruin-jeffrey-martin
+ /
+URL:https://brightonweekend.co.uk/e/2027-05-25-the-hope-ruin-jeffrey-martin
+ /
+END:VEVENT
+END:VCALENDAR

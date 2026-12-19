@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-14-the-rose-hill-robert-stillman-sean-carpio-anders-holst-fka-b
+ og-bodies-marcus-hamblett@brightonweekend.co.uk
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Robert Stillman /Sean Carpio /Anders Holst (Fka Bog Bodies) + Marcu
+ s Hamblett
+LOCATION:The Rose Hill\, Brighton
+DESCRIPTION:Tickets: https://therosehill.co.uk/event/robert-stillman-sean-c
+ arpio-anders-holst-fka-bog-bodies-marcus-hamblett/\nMore: https://brighton
+ weekend.co.uk/e/2027-01-14-the-rose-hill-robert-stillman-sean-carpio-ander
+ s-holst-fka-bog-bodies-marcus-hamblett/
+URL:https://brightonweekend.co.uk/e/2027-01-14-the-rose-hill-robert-stillma
+ n-sean-carpio-anders-holst-fka-bog-bodies-marcus-hamblett/
+END:VEVENT
+END:VCALENDAR

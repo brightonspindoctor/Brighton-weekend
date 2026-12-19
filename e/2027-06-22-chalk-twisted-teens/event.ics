@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-22-chalk-twisted-teens@brightonweekend.co.uk
+DTSTAMP:20270622T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+SUMMARY:Twisted Teens
+LOCATION:CHALK\, Brighton
+DESCRIPTION:Tickets: https://link.dice.fm/gdc40df7e957\nMore: https://brigh
+ tonweekend.co.uk/e/2027-06-22-chalk-twisted-teens/
+URL:https://brightonweekend.co.uk/e/2027-06-22-chalk-twisted-teens/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-29-komedia-pearl-dean-rock-the-boat@brightonweekend.co.uk
+DTSTAMP:20270529T000000Z
+DTSTART:20270529T193000Z
+DTEND:20270529T223000Z
+SUMMARY:Pearl & Dean Rock The Boat
+LOCATION:Komedia\, Brighton
+DESCRIPTION:Tickets: https://komediabrighton.ticketsolve.com/shows/87367030
+ 2/events/128680479\nMore: https://brightonweekend.co.uk/e/2027-05-29-komed
+ ia-pearl-dean-rock-the-boat/
+URL:https://brightonweekend.co.uk/e/2027-05-29-komedia-pearl-dean-rock-the-
+ boat/
+END:VEVENT
+END:VCALENDAR

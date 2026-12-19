@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-10-chalk-basht@brightonweekend.co.uk
+DTSTAMP:20270410T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Basht
+LOCATION:CHALK\, Brighton
+DESCRIPTION:Tickets: https://link.dice.fm/E6ff965af1d1\nMore: https://brigh
+ tonweekend.co.uk/e/2027-04-10-chalk-basht/
+URL:https://brightonweekend.co.uk/e/2027-04-10-chalk-basht/
+END:VEVENT
+END:VCALENDAR

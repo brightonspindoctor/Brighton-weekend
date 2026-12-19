@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-27-the-folklore-rooms-the-fynches@brightonweekend.co.uk
+DTSTAMP:20270527T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:The Fynches
+LOCATION:The Folklore Rooms\, Brighton
+DESCRIPTION:Tickets: https://www.seetickets.com/event/the-fynches/the-folkl
+ ore-rooms/3776127\nMore: https://brightonweekend.co.uk/e/2027-05-27-the-fo
+ lklore-rooms-the-fynches/
+URL:https://brightonweekend.co.uk/e/2027-05-27-the-folklore-rooms-the-fynch
+ es/
+END:VEVENT
+END:VCALENDAR

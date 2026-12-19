@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-24-chalk-just-radiohead@brightonweekend.co.uk
+DTSTAMP:20270924T000000Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+SUMMARY:Just Radiohead
+LOCATION:CHALK\, Brighton
+DESCRIPTION:Tickets: https://link.dice.fm/N3bfe845ab92\nMore: https://brigh
+ tonweekend.co.uk/e/2027-09-24-chalk-just-radiohead/
+URL:https://brightonweekend.co.uk/e/2027-09-24-chalk-just-radiohead/
+END:VEVENT
+END:VCALENDAR

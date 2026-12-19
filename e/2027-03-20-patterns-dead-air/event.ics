@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-20-patterns-dead-air@brightonweekend.co.uk
+DTSTAMP:20270320T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Dead Air
+LOCATION:Patterns\, Brighton
+DESCRIPTION:Tickets: https://dice.fm/event/6b1c147b66c35a00014cafde\nMore: 
+ https://brightonweekend.co.uk/e/2027-03-20-patterns-dead-air/
+URL:https://brightonweekend.co.uk/e/2027-03-20-patterns-dead-air/
+END:VEVENT
+END:VCALENDAR

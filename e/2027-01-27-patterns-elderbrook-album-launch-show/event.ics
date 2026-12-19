@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-27-patterns-elderbrook-album-launch-show@brightonweekend.co.uk
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Elderbrook: Album Launch Show
+LOCATION:Patterns\, Brighton
+DESCRIPTION:Tickets: https://dice.fm/event/6b2111def6736c000182d6b7\nMore: 
+ https://brightonweekend.co.uk/e/2027-01-27-patterns-elderbrook-album-launc
+ h-show/
+URL:https://brightonweekend.co.uk/e/2027-01-27-patterns-elderbrook-album-la
+ unch-show/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-30-the-pipeline-the-dollheads@brightonweekend.co.uk
+DTSTAMP:20270730T000000Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:The Dollheads
+LOCATION:The Pipeline\, Brighton
+DESCRIPTION:Tickets: https://www.ents24.com/ticket/buy/url/aHR0cHM6Ly93ZWdv
+ dHRpY2tldHMuY29tL2FmLzY3L2YvMzQ0Nzc/supplier/WeGotTickets/suppliedid/MTU5N
+ DI3NzU/ticketid/8227617/checksum/0db39c25feece2ec03983162ef109d35/track/tr
+ ue?title=The+Dollheads&badge=&venueId=57176\nMore: https://brightonweekend
+ .co.uk/e/2027-07-30-the-pipeline-the-dollheads/
+URL:https://brightonweekend.co.uk/e/2027-07-30-the-pipeline-the-dollheads/
+END:VEVENT
+END:VCALENDAR

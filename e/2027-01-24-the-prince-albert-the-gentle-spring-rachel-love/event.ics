@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-24-the-prince-albert-the-gentle-spring-rachel-love@brightonweek
+ end.co.uk
+DTSTAMP:20270124T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:The Gentle Spring + Rachel Love
+LOCATION:The Prince Albert\, Brighton
+DESCRIPTION:Tickets: https://wegottickets.com/f/30672?fbclid=IwY2xjawWPeKhl
+ eHRuA2FlbQIxMABwZG9mAWJyaWQRMDNkSnFWNmVFanVTQkhZQlBzcnRjBmFwcF9pZBAyMjIwMz
+ kxNzg4MjAwODkyAAEfikT-k74xVoU44tVhY5IbaDmmStTpoUXcLjm7y6IKLqA0OlAN5maH9X0m
+ b7U_aem_nmJieHaNuCuL3y6AjqD0Mg\nMore: https://brightonweekend.co.uk/e/2027
+ -01-24-the-prince-albert-the-gentle-spring-rachel-love/
+URL:https://brightonweekend.co.uk/e/2027-01-24-the-prince-albert-the-gentle
+ -spring-rachel-love/
+END:VEVENT
+END:VCALENDAR

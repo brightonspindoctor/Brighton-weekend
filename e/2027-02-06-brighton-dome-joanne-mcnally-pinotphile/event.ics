@@ -7,8 +7,8 @@ BEGIN:VEVENT
 UID:2027-02-06-brighton-dome-joanne-mcnally-pinotphile@brightonweekend.co.u
  k
 DTSTAMP:20270206T000000Z
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
+DTSTART:20270206T160000Z
+DTEND:20270206T190000Z
 SUMMARY:Joanne McNally: Pinotphile
 LOCATION:Brighton Dome\, Brighton
 DESCRIPTION:Tickets: https://brightondome.org/whats-on/bcw-joanne-mcnally-p

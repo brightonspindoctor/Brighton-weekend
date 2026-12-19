@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-28-brighton-dome-super-furry-animals@brightonweekend.co.uk
+DTSTAMP:20270528T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:Super Furry Animals
+LOCATION:Brighton Dome\, Brighton
+DESCRIPTION:Tickets: https://brightondome.org/whats-on/#genre=85&calendar=f
+ alse\,false&top_filter=all&page=4&view=list\nMore: https://brightonweekend
+ .co.uk/e/2027-05-28-brighton-dome-super-furry-animals/
+URL:https://brightonweekend.co.uk/e/2027-05-28-brighton-dome-super-furry-an
+ imals/
+END:VEVENT
+END:VCALENDAR

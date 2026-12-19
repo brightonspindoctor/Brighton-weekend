@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-25-daltons-polar-specials-guests-cut-short@brightonweekend.co.u
+ k
+DTSTAMP:20270425T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Polar + Specials Guests Cut Short
+LOCATION:Daltons\, Brighton
+DESCRIPTION:Tickets: https://www.daltonsbrighton.com/event-details/polar-sp
+ ecials-guests-cut-short\nMore: https://brightonweekend.co.uk/e/2027-04-25-
+ daltons-polar-specials-guests-cut-short/
+URL:https://brightonweekend.co.uk/e/2027-04-25-daltons-polar-specials-guest
+ s-cut-short/
+END:VEVENT
+END:VCALENDAR

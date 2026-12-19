@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-14-komedia-refugee-valentine@brightonweekend.co.uk
+DTSTAMP:20270214T000000Z
+DTSTART:20270214T183000Z
+DTEND:20270214T213000Z
+SUMMARY:Refugee Valentine
+LOCATION:Komedia\, Brighton
+DESCRIPTION:Tickets: https://komediabrighton.ticketsolve.com/shows/87367030
+ 9/events/128680489\nMore: https://brightonweekend.co.uk/e/2027-02-14-komed
+ ia-refugee-valentine/
+URL:https://brightonweekend.co.uk/e/2027-02-14-komedia-refugee-valentine/
+END:VEVENT
+END:VCALENDAR

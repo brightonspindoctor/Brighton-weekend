@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-05-chalk-bayside@brightonweekend.co.uk
+DTSTAMP:20270705T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:Bayside
+LOCATION:CHALK\, Brighton
+DESCRIPTION:Tickets: https://link.dice.fm/Ncc98d30ab6a\nMore: https://brigh
+ tonweekend.co.uk/e/2027-07-05-chalk-bayside/
+URL:https://brightonweekend.co.uk/e/2027-07-05-chalk-bayside/
+END:VEVENT
+END:VCALENDAR

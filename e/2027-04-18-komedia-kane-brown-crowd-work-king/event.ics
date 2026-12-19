@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-18-komedia-kane-brown-crowd-work-king@brightonweekend.co.uk
+DTSTAMP:20270418T000000Z
+DTSTART:20270418T190000Z
+DTEND:20270418T220000Z
+SUMMARY:Kane Brown: Crowd Work King
+LOCATION:Komedia\, Brighton
+DESCRIPTION:Tickets: https://komediabrighton.ticketsolve.com/shows/87366224
+ 3/events/128680508\nMore: https://brightonweekend.co.uk/e/2027-04-18-komed
+ ia-kane-brown-crowd-work-king/
+URL:https://brightonweekend.co.uk/e/2027-04-18-komedia-kane-brown-crowd-wor
+ k-king/
+END:VEVENT
+END:VCALENDAR

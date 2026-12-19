@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-15-chalk-brainrot-blue-friday@brightonweekend.co.uk
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Brainrot Blue Friday
+LOCATION:CHALK\, Brighton
+DESCRIPTION:Tickets: https://chalkvenue.com/event/brainrot-blue-friday-2027
+ -01-15\nMore: https://brightonweekend.co.uk/e/2027-01-15-chalk-brainrot-bl
+ ue-friday/
+URL:https://brightonweekend.co.uk/e/2027-01-15-chalk-brainrot-blue-friday/
+END:VEVENT
+END:VCALENDAR

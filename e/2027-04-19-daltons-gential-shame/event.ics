@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-19-daltons-gential-shame@brightonweekend.co.uk
+DTSTAMP:20270419T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:Gential Shame
+LOCATION:Daltons\, Brighton
+DESCRIPTION:Tickets: https://www.daltonsbrighton.com/event-details/gential-
+ shame\nMore: https://brightonweekend.co.uk/e/2027-04-19-daltons-gential-sh
+ ame/
+URL:https://brightonweekend.co.uk/e/2027-04-19-daltons-gential-shame/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-19-the-hope-ruin-b-scene-issue-8-release-show@brightonweekend.c
+ o.uk
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:B-Scene Issue 8 Release Show
+LOCATION:The Hope & Ruin\, Brighton
+DESCRIPTION:Tickets: https://www.fatsoma.com/e/ilnyiukm/b-scene-issue-8-rel
+ ease-show\nMore: https://brightonweekend.co.uk/e/2027-01-19-the-hope-ruin-
+ b-scene-issue-8-release-show/
+URL:https://brightonweekend.co.uk/e/2027-01-19-the-hope-ruin-b-scene-issue-
+ 8-release-show/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-16-the-prince-albert-grote-geelstart@brightonweekend.co.uk
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Grote Geelstart
+LOCATION:The Prince Albert\, Brighton
+DESCRIPTION:Tickets: https://www.axs.com/uk/events/1749682/grote-geelstaart
+ -tickets\nMore: https://brightonweekend.co.uk/e/2027-02-16-the-prince-albe
+ rt-grote-geelstart/
+URL:https://brightonweekend.co.uk/e/2027-02-16-the-prince-albert-grote-geel
+ start/
+END:VEVENT
+END:VCALENDAR

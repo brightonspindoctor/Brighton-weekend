@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-25-daltons-onsite-live-music-video-shoot@brightonweekend.co.uk
+DTSTAMP:20270125T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Onsite - Live Music Video Shoot
+LOCATION:Daltons\, Brighton
+DESCRIPTION:Tickets: https://www.daltonsbrighton.com/event-details/onsite-l
+ ive-music-video-shoot\nMore: https://brightonweekend.co.uk/e/2027-01-25-da
+ ltons-onsite-live-music-video-shoot/
+URL:https://brightonweekend.co.uk/e/2027-01-25-daltons-onsite-live-music-vi
+ deo-shoot/
+END:VEVENT
+END:VCALENDAR

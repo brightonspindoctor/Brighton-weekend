@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-09-chalk-left-to-die@brightonweekend.co.uk
+DTSTAMP:20270509T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Left to Die
+LOCATION:CHALK\, Brighton
+DESCRIPTION:Tickets: https://link.dice.fm/Ae20115c2570\nMore: https://brigh
+ tonweekend.co.uk/e/2027-05-09-chalk-left-to-die/
+URL:https://brightonweekend.co.uk/e/2027-05-09-chalk-left-to-die/
+END:VEVENT
+END:VCALENDAR
