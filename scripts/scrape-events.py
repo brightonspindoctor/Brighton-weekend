@@ -390,13 +390,26 @@ def collect_labels(venue,page,page_url):
     if 'atgtickets.com' in page_url:add_labels(venue,atg_labels(page,page_url))
     elif 'eventlist-column-info' in page:add_labels(venue,eventlist_labels(page,page_url))
 
-async def get_html(browser,url):
+async def get_html(browser,url,click=None):
     page=await browser.new_page();page.set_default_timeout(25000)
     try:
         await page.goto(url,wait_until='domcontentloaded',timeout=30000)
         try:await page.wait_for_load_state('networkidle',timeout=10000)
         except PlaywrightTimeoutError:pass
         await page.wait_for_timeout(1200)
+        if click:
+            # "click": a filter on the page to choose first (Alexandra Palace's
+            # Music filter). If it can't be found, or choosing it changes
+            # nothing, the source fails rather than reading the unfiltered page.
+            before=await page.content()
+            if not await page.evaluate("s=>{const el=document.querySelector(s);if(!el)return false;el.click();return true}",click):
+                return '',page.url,f'filter not found: {click}'
+            try:await page.wait_for_load_state('networkidle',timeout=10000)
+            except PlaywrightTimeoutError:pass
+            await page.wait_for_timeout(2000)
+            html=await page.content()
+            if html==before:return '',page.url,f'filter changed nothing: {click}'
+            return html,page.url,None
         return await page.content(),page.url,None
     except Exception as exc:return '',url,str(exc)
     finally:await page.close()
@@ -525,7 +538,7 @@ async def glyndebourne_events(browser,pages):
     return events
 
 async def scrape_source(browser,source):
-    html,final,err=await get_html(browser,source['url'])
+    html,final,err=await get_html(browser,source['url'],source.get('click'))
     venue=source['venue'];is_dome_search='brightondome.org' in source['url']
     events=[] if err else jsonld_events(html,venue,final,source.get('match_location'),source.get('performer_category'))
     if source.get('jsonld_only') and not events:

@@ -227,7 +227,9 @@
   {
     "venue": "Alexandra Palace",
     "url": "https://www.alexandrapalace.com/whats-on/",
-    "note": "Ally Pally, north London (N22), outside Brighton & Hove; added 19 December 2026 on request. Its own What's on page, read card by card (no schema.org data). Its sport (darts, snooker, ice hockey, basketball) is hidden through excluded-events.json."
+    "note": "Ally Pally, north London (N22), outside Brighton & Hove; added 19 December 2026 on request, music only. Its own What's on page, read card by card (no schema.org data) after choosing the page's Music filter (click); if the filter can't be chosen the source fails rather than reading everything. Sport titles are also hidden through excluded-events.json as a backstop.",
+    "click": "a[href='#music']",
+    "category": "Music"
   },
   {
     "venue": "Brighton Beach",
