@@ -1,0 +1,49 @@
+name: Weekly data-centre ranges
+
+# Refreshes bw_datacenter_ranges, the cloud, hosting and scanner address
+# ranges whose visits aren't counted as guests (supabase/v88-datacenter-filter.sql,
+# scripts/update-datacenter-ranges.py). Uses the SUPABASE_DB_URL secret, the
+# same one as the nightly backup. The table is replaced in one transaction,
+# so a failed run leaves last week's list in place.
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 4 * * 1'
+      timezone: 'Europe/London'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: datacenter-ranges
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build the list
+        run: python scripts/update-datacenter-ranges.py "$RUNNER_TEMP/ranges.tsv"
+      - name: Load it into the database
+        env:
+          DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+        run: |
+          if [ -z "$DB_URL" ]; then
+            echo "::error::SUPABASE_DB_URL secret is not set (see the nightly backup workflow)."
+            exit 1
+          fi
+          sudo apt-get -qq update >/dev/null && sudo apt-get -qq install -y postgresql-client >/dev/null
+          psql "$DB_URL" -v ON_ERROR_STOP=1 --single-transaction <<SQL
+          create temp table incoming (net cidr, source text) on commit drop;
+          \copy incoming from '$RUNNER_TEMP/ranges.tsv'
+          delete from public.bw_datacenter_ranges;
+          insert into public.bw_datacenter_ranges (net, source)
+            select distinct on (net) net, source from incoming order by net, source;
+          select count(*) as ranges_loaded from public.bw_datacenter_ranges;
+          SQL

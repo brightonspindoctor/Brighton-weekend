@@ -204,6 +204,11 @@ festivals into `events.json`.
   user agent). A new guest's first visit records the linking site's host name
   and any `utm_source` / `utm_medium` / `utm_campaign` tags on
   `bw_guest_visits` (via `bw_track_guest_v2`); the admin page lists new guests by source for 30 days.
+- `v88` (data-centre filter, 20 December 2026): guest visits from cloud,
+  hosting and scanner networks aren't counted, whatever their user agent says.
+  `bw_is_bot_request` checks the caller's IP against `bw_datacenter_ranges`,
+  which `.github/workflows/datacenter-ranges.yml` refreshes every Monday from
+  RIPEstat and Palo Alto's published scanner ranges. IPs are compared, not stored.
 - Backups: an encrypted copy every night once two secrets are set; see
   `BACKUPS.md`.
 - When you change the database, add a new numbered file, run it in the
