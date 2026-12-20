@@ -2762,6 +2762,13 @@
   "checked": "2026-10-11",
   "v": 2
  },
+ "chameleons": {
+  "bucket": null,
+  "reason": "4 artists share this name",
+  "act": "Chameleons",
+  "checked": "2026-12-20",
+  "v": 4
+ },
  "champion trees": {
   "mbid": "5419d215-f096-41a5-9716-6fccc2c8ac34",
   "name": "Champion Trees",
@@ -3964,6 +3971,13 @@
   "act": "Deacon Blue",
   "checked": "2026-10-07"
  },
+ "dead air": {
+  "bucket": null,
+  "reason": "3 artists share this name",
+  "act": "Dead Air",
+  "checked": "2026-12-20",
+  "v": 4
+ },
  "dead flesh": {
   "bucket": null,
   "reason": "2 artists share this name",
@@ -4603,7 +4617,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Dominik Diamond Sings The Video Games",
-  "checked": "2026-11-19",
+  "checked": "2026-12-20",
   "v": 4
  },
  "donkee and friends": {
@@ -6569,6 +6583,22 @@
   "reason": "no genre tags",
   "act": "Go Your Own Way",
   "checked": "2026-12-12",
+  "v": 4
+ },
+ "goblin band": {
+  "mbid": "fd117a48-6939-46da-8923-a9339b9f3ea7",
+  "name": "Goblin Band",
+  "genres": [
+   {
+    "name": "folk",
+    "count": 2
+   }
+  ],
+  "spotify": "3Q4Ywsd7NUHGcDS2xwL8yF",
+  "bucket": "Folk & Country",
+  "reason": "tagged",
+  "act": "Goblin Band",
+  "checked": "2026-12-20",
   "v": 4
  },
  "goetia": {
@@ -9311,7 +9341,7 @@
   "bucket": null,
   "reason": "13 artists share this name",
   "act": "Knives",
-  "checked": "2026-11-19",
+  "checked": "2026-12-20",
   "v": 4
  },
  "kojaque": {
@@ -12854,6 +12884,13 @@
   "checked": "2026-10-11",
   "v": 2
  },
+ "refugee valentine": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Refugee Valentine",
+  "checked": "2026-12-20",
+  "v": 4
+ },
  "rein in the reindeers dustbin kids": {
   "bucket": null,
   "reason": "not in MusicBrainz",
@@ -13505,6 +13542,13 @@
   "checked": "2026-10-13",
   "v": 4,
   "spotify": "0GfYO21pue5u0sVEYk9HZO"
+ },
+ "sambroso all stars perform the buena vista": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Sambroso All Stars Perform The Buena Vista",
+  "checked": "2026-12-20",
+  "v": 4
  },
  "sametime": {
   "mbid": "250216f9-42e9-407f-acff-eff4f48d88d6",
@@ -16091,7 +16135,7 @@
   "bucket": null,
   "reason": "genres unclear",
   "act": "The House & Garage Orchestra",
-  "checked": "2026-11-11",
+  "checked": "2026-12-20",
   "v": 4
  },
  "the house of love": {
@@ -17056,6 +17100,22 @@
   "reason": "2 artists share this name",
   "act": "The Velveteers",
   "checked": "2026-12-12",
+  "v": 4
+ },
+ "the vernon spring": {
+  "mbid": "6bbe85ef-a40d-4c2e-a54a-0b1579e5bebf",
+  "name": "The Vernon Spring",
+  "genres": [
+   {
+    "name": "jazz",
+    "count": 1
+   }
+  ],
+  "spotify": "2gzcB4vMIStEDZiQlvywGm",
+  "bucket": null,
+  "reason": "genres unclear",
+  "act": "The Vernon Spring",
+  "checked": "2026-12-20",
   "v": 4
  },
  "the virgin vinyls": {

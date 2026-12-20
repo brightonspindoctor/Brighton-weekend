@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-31-brighton-dome-performers-of-the-future@brightonweekend.co.uk
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Performers of The Future
+LOCATION:Brighton Dome\, Brighton
+DESCRIPTION:Tickets: https://brightondome.org/whats-on/bVj-performers-of-th
+ e-future/\nMore: https://brightonweekend.co.uk/e/2027-01-31-brighton-dome-
+ performers-of-the-future/
+URL:https://brightonweekend.co.uk/e/2027-01-31-brighton-dome-performers-of-
+ the-future/
+END:VEVENT
+END:VCALENDAR

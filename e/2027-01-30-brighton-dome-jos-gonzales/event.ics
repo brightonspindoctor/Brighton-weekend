@@ -6,8 +6,8 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-01-30-brighton-dome-jos-gonzales@brightonweekend.co.uk
 DTSTAMP:20270130T000000Z
-DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270131
+DTSTART:20270130T190000Z
+DTEND:20270130T230000Z
 SUMMARY:José González
 LOCATION:Brighton Dome\, Brighton
 DESCRIPTION:Tickets: https://brightondome.org/whats-on/Lgb-jos-gonzlez/\nMo
