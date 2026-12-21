@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-28-brighton-dome-accessible-events-circus-duck-pond-circa-wed-2
+ 3-mon-28-dec-concert-hall-from-12-50-find-out-more@brightonweekend.co.uk
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Circus Duck Pond Circa Wed 23
+LOCATION:Brighton Dome\, Brighton
+DESCRIPTION:Tickets: https://brightondome.org/whats-on/LXO-duck-pond/\nMore
+ : https://brightonweekend.co.uk/e/2026-12-28-brighton-dome-accessible-even
+ ts-circus-duck-pond-circa-wed-23-mon-28-dec-concert-hall-from-12-50-find-o
+ ut-more/
+URL:https://brightonweekend.co.uk/e/2026-12-28-brighton-dome-accessible-eve
+ nts-circus-duck-pond-circa-wed-23-mon-28-dec-concert-hall-from-12-50-find-
+ out-more/
+END:VEVENT
+END:VCALENDAR
