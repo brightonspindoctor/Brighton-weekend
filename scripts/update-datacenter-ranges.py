@@ -41,6 +41,12 @@ HOSTING_ASNS = {
     20473: 'Vultr', 12876: 'Scaleway', 51167: 'Contabo', 45102: 'Alibaba Cloud',
     132203: 'Tencent Cloud',
 }
+# Scanner ranges found in our own logs that the sources above miss: address
+# space loaned to a scanner but announced by an ordinary ISP's network, so the
+# ISP's ASN can't be listed. CIDR: who and how it was found.
+EXTRA_RANGES = {
+    '205.169.39.0/24': 'Palo Alto Networks (loaned CenturyLink space; scanner visits 20 Dec 2026)',
+}
 XPANSE_URL = 'https://cortex-docs.paloaltonetworks.com/cortex-xpanse/reference/scanning-activity.md'
 RIPESTAT = 'https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS{asn}&sourceapp=brighton-weekend'
 MIN_RANGES = 5000          # the ASNs above announce tens of thousands
@@ -95,6 +101,9 @@ def main() -> None:
     print(f'Palo Alto Xpanse: {len(xp)} ranges')
     for p in xp:
         add(p, 'Palo Alto Networks Xpanse')
+
+    for cidr, why in EXTRA_RANGES.items():
+        add(cidr, why)
 
     if len(ranges) < MIN_RANGES:
         raise SystemExit(f'Only {len(ranges)} ranges found (expected at least {MIN_RANGES}): not updating.')
