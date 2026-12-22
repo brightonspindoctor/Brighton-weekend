@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21",
-  "range_start": "2026-12-21",
+  "updated": "2026-12-22",
+  "range_start": "2026-12-22",
   "range_end": "2027-12-31",
   "sources": [
     "VisitBrighton",
@@ -223,7 +223,7 @@
       "date_end": "2027-05-02",
       "location": "Kirriemuir",
       "category": "Music",
-      "ticket_url": "https://www.skiddle.com/whats-on/Dundee/Bonfest-Festival-Site-Kirriemuir-DD8-5PU/Bonfest-2027/42517617/",
+      "ticket_url": "https://www.skiddle.com/whats-on/Dundee/Bonfest-Festival-Site-Kirriemuir-DD8-5PU/Bonfest-2027/42517617/?sktag=15441&skcampaign=fezzy",
       "source": "https://fezzy.uk/search/",
       "detail_url": "https://fezzy.uk/festival/bonfest/",
       "official_url": "https://bonfest.com/",
@@ -243,19 +243,6 @@
       "dates_from": "official site",
       "id": "festival:crossover-festival:2027-04-30",
       "location_display": "Calverton, Nottinghamshire"
-    },
-    {
-      "title": "Donington Historic Festival",
-      "date": "2027-04-30",
-      "date_end": "2027-05-02",
-      "location": "UK",
-      "category": "Other",
-      "ticket_url": "https://motorracinglegends.com/2026-events/donington-historic-festival/",
-      "source": "https://fezzy.uk/search/",
-      "detail_url": "https://fezzy.uk/festival/donington-historic-festival/",
-      "official_url": "https://motorracinglegends.com/2026-events/donington-historic-festival/",
-      "id": "festival:donington-historic-festival:2027-04-30",
-      "location_display": "UK"
     },
     {
       "title": "Teddy Rocks Festival",
@@ -449,6 +436,7 @@
         "Messa",
         "Annotations of an Autopsy",
         "Profanatica",
+        "Severe Torture",
         "BAEST",
         "Underdark",
         "Tithe",
@@ -785,19 +773,6 @@
       "location_display": "South West"
     },
     {
-      "title": "Chippenham Folk Festival",
-      "date": "2027-05-28",
-      "date_end": "2027-05-31",
-      "location": "Chippenham",
-      "category": "Music",
-      "ticket_url": "https://chippfolk.co.uk/",
-      "source": "https://fezzy.uk/search/",
-      "detail_url": "https://fezzy.uk/festival/chippenham-folk-festival/",
-      "official_url": "https://chippfolk.co.uk/",
-      "id": "festival:chippenham-folk-festival:2027-05-28",
-      "location_display": "Chippenham"
-    },
-    {
       "title": "ClubFest",
       "date": "2027-05-28",
       "date_end": "2027-06-01",
@@ -956,6 +931,19 @@
       "location_display": "Lawrenny"
     },
     {
+      "title": "Chester Country Fest",
+      "date": "2027-05-29",
+      "date_end": "2027-05-29",
+      "location": "Chester",
+      "category": "Food & Drink",
+      "ticket_url": "https://www.chestercountryfest.co.uk/",
+      "source": "https://fezzy.uk/search/",
+      "detail_url": "https://fezzy.uk/festival/chester-country-fest/",
+      "official_url": "https://www.chestercountryfest.co.uk/",
+      "id": "festival:chester-country-fest:2027-05-29",
+      "location_display": "Chester"
+    },
+    {
       "title": "Dot To Dot Festival",
       "date": "2027-05-29",
       "date_end": "2027-05-29",
@@ -1103,7 +1091,7 @@
       "date_end": "2027-06-06",
       "location": "Abbots Ripton",
       "category": "Music",
-      "ticket_url": "https://www.skiddle.com/e/43147330",
+      "ticket_url": "https://www.skiddle.com/e/43147330?sktag=15441&skcampaign=fezzy",
       "source": "https://fezzy.uk/search/",
       "detail_url": "https://fezzy.uk/festival/an-experience-festival/",
       "official_url": "https://anexperience.co.uk/",
@@ -1696,6 +1684,20 @@
       "location_display": "Lowestoft"
     },
     {
+      "title": "Rum & Reggae Newcastle",
+      "date": "2027-06-19",
+      "date_end": "2027-06-19",
+      "location": "Newcastle",
+      "category": "Food & Drink",
+      "ticket_url": "https://www.rumandreggaenewcastle.co.uk/",
+      "source": "https://fezzy.uk/search/",
+      "detail_url": "https://fezzy.uk/festival/rum-reggae-newcastle/",
+      "official_url": "https://www.rumandreggaenewcastle.co.uk/",
+      "dates_from": "official site",
+      "id": "festival:rum-reggae-newcastle:2027-06-19",
+      "location_display": "Newcastle"
+    },
+    {
       "title": "Wartime in the Vale",
       "date": "2027-06-19",
       "date_end": "2027-06-20",
@@ -1884,7 +1886,7 @@
       "date_end": "2027-06-26",
       "location": "North West",
       "category": "Music",
-      "ticket_url": "https://www.skiddle.com/festivals/restricted-forest/",
+      "ticket_url": "https://www.skiddle.com/festivals/restricted-forest/?sktag=15441&skcampaign=fezzy",
       "source": "https://fezzy.uk/search/",
       "detail_url": "https://fezzy.uk/festival/restricted-forest/",
       "official_url": "https://restrictedforest.co.uk/",
@@ -2073,6 +2075,20 @@
       "official_url": "https://www.happyplaceofficial.co.uk/pages/festival-landing",
       "id": "festival:happy-place-festival:2027-07-03",
       "location_display": "Richmond / Knutsford"
+    },
+    {
+      "title": "Rum & Reggae Chester",
+      "date": "2027-07-03",
+      "date_end": "2027-07-03",
+      "location": "Chester",
+      "category": "Food & Drink",
+      "ticket_url": "https://www.rumandreggaechester.co.uk/",
+      "source": "https://fezzy.uk/search/",
+      "detail_url": "https://fezzy.uk/festival/rum-reggae-chester/",
+      "official_url": "https://www.rumandreggaechester.co.uk/",
+      "dates_from": "official site",
+      "id": "festival:rum-reggae-chester:2027-07-03",
+      "location_display": "Chester"
     },
     {
       "title": "Nudefest",
@@ -2313,7 +2329,7 @@
       "date_end": "2027-07-10",
       "location": "Walton-on-Thames",
       "category": "Other",
-      "ticket_url": "https://www.skiddle.com/festivals/boogietown/",
+      "ticket_url": "https://www.skiddle.com/festivals/boogietown/?sktag=15441&skcampaign=fezzy",
       "source": "https://fezzy.uk/search/",
       "detail_url": "https://fezzy.uk/festival/boogietown/",
       "official_url": "https://boogietown.co.uk/",
@@ -2345,6 +2361,20 @@
       "official_url": "https://parklife.uk.com/",
       "id": "festival:parklife:2027-07-10",
       "location_display": "Manchester"
+    },
+    {
+      "title": "Rum & Reggae Shrewsbury",
+      "date": "2027-07-10",
+      "date_end": "2027-07-10",
+      "location": "Shrewsbury",
+      "category": "Food & Drink",
+      "ticket_url": "https://www.rumandreggaeshrewsbury.co.uk/",
+      "source": "https://fezzy.uk/search/",
+      "detail_url": "https://fezzy.uk/festival/rum-reggae-shrewsbury/",
+      "official_url": "https://www.rumandreggaeshrewsbury.co.uk/",
+      "dates_from": "official site",
+      "id": "festival:rum-reggae-shrewsbury:2027-07-10",
+      "location_display": "Shrewsbury"
     },
     {
       "title": "Samadhi Fest",
@@ -2534,7 +2564,7 @@
       "date_end": "2027-07-18",
       "location": "Maidstone",
       "category": "Other",
-      "ticket_url": "https://www.skiddle.com/festivals/maid-of-stone-festival/",
+      "ticket_url": "https://www.skiddle.com/festivals/maid-of-stone-festival/?sktag=15441&skcampaign=fezzy",
       "source": "https://fezzy.uk/search/",
       "detail_url": "https://fezzy.uk/festival/maid-of-stone-festival/",
       "official_url": "https://maidofstonefestival.com/",
@@ -2895,7 +2925,8 @@
         "Natalie MacMaster and Donnell Leahy",
         "Duncan Chisholm",
         "Hamish Napier",
-        "Tour Bus Fortune"
+        "Tour Bus Fortune",
+        "Valtos"
       ],
       "lineup_from": "https://speyfest.com/",
       "id": "festival:speyfest:2027-07-23",
@@ -2978,6 +3009,20 @@
       "official_url": "https://www.scoutsni.org/nijam-2027/",
       "id": "festival:nijam:2027-07-24",
       "location_display": "Northern Ireland"
+    },
+    {
+      "title": "Rum & Reggae Manchester",
+      "date": "2027-07-24",
+      "date_end": "2027-07-24",
+      "location": "Manchester",
+      "category": "Food & Drink",
+      "ticket_url": "https://www.rumandreggaemanchester.co.uk/",
+      "source": "https://fezzy.uk/search/",
+      "detail_url": "https://fezzy.uk/festival/rum-reggae-manchester/",
+      "official_url": "https://www.rumandreggaemanchester.co.uk/",
+      "dates_from": "official site",
+      "id": "festival:rum-reggae-manchester:2027-07-24",
+      "location_display": "Manchester"
     },
     {
       "title": "BushMoot",
@@ -3407,7 +3452,7 @@
       "date_end": "2027-08-01",
       "location": "South East",
       "category": "Music",
-      "ticket_url": "https://www.skiddle.com/festivals/Reggae-Land/",
+      "ticket_url": "https://www.skiddle.com/festivals/Reggae-Land/?sktag=15441&skcampaign=fezzy",
       "source": "https://fezzy.uk/search/",
       "detail_url": "https://fezzy.uk/festival/reggae-land/",
       "official_url": "https://reggaeland.co.uk/",
@@ -3695,7 +3740,7 @@
       "date_end": "2027-08-15",
       "location": "Huddersfield",
       "category": "Other",
-      "ticket_url": "https://www.skiddle.com/e/43238953",
+      "ticket_url": "https://www.skiddle.com/e/43238953?sktag=15441&skcampaign=fezzy",
       "source": "https://fezzy.uk/search/",
       "detail_url": "https://fezzy.uk/festival/northern-green-gathering/",
       "official_url": "https://nggonline.org.uk/",
@@ -3786,7 +3831,7 @@
       "date_end": "2027-08-15",
       "location": "Huntingdon",
       "category": "Music",
-      "ticket_url": "https://www.skiddle.com/whats-on/Peterborough/Abbots-Ripton-Cambridgeshire/Timescape-Festival-2027/42729479/",
+      "ticket_url": "https://www.skiddle.com/whats-on/Peterborough/Abbots-Ripton-Cambridgeshire/Timescape-Festival-2027/42729479/?sktag=15441&skcampaign=fezzy",
       "source": "https://fezzy.uk/search/",
       "detail_url": "https://fezzy.uk/festival/timescape-festival/",
       "official_url": "https://www.timescapefestival.com/",
@@ -4369,6 +4414,19 @@
       "location_display": "Bristol"
     },
     {
+      "title": "Minehead Bay Festival",
+      "date": "2027-08-28",
+      "date_end": "2027-08-28",
+      "location": "Minehead",
+      "category": "Other",
+      "ticket_url": "https://mineheadbayfestival.co.uk/",
+      "source": "https://fezzy.uk/search/",
+      "detail_url": "https://fezzy.uk/festival/minehead-bay-festival/",
+      "official_url": "https://mineheadbayfestival.co.uk/",
+      "id": "festival:minehead-bay-festival:2027-08-28",
+      "location_display": "Minehead"
+    },
+    {
       "title": "Notting Hill Carnival",
       "date": "2027-08-28",
       "date_end": "2027-08-30",
@@ -4797,19 +4855,6 @@
       "official_url": "https://www.woofstockuk.co.uk/",
       "id": "festival:woofstock-uk:2027-09-24",
       "location_display": "South West"
-    },
-    {
-      "title": "Damnation Festival",
-      "date": "2027-11-06",
-      "date_end": "2027-11-07",
-      "location": "Manchester",
-      "category": "Music",
-      "ticket_url": "https://www.skiddle.com/whats-on/Manchester/BEC-Arena/Damnation-2027/42831932/",
-      "source": "https://fezzy.uk/search/",
-      "detail_url": "https://fezzy.uk/festival/damnation-festival/",
-      "official_url": "https://damnationfestival.co.uk/",
-      "id": "festival:damnation-festival:2027-11-06",
-      "location_display": "Manchester"
     },
     {
       "title": "Bangface Weekender",
