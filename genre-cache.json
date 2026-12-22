@@ -380,7 +380,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Aerial Salad",
-  "checked": "2026-11-21",
+  "checked": "2026-12-22",
   "v": 4
  },
  "aeternum": {
@@ -1859,6 +1859,13 @@
   "act": "Black Sabbath's Paranoid The Album Era",
   "checked": "2026-10-06"
  },
+ "blancmange and xpropaganda": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Blancmange & xPropaganda",
+  "checked": "2026-12-22",
+  "v": 4
+ },
  "bleech 9 3": {
   "mbid": "77127115-2daf-4ca8-81c2-c3acb4ce0c31",
   "name": "Bleech 9:3",
@@ -2039,7 +2046,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Boogie Wonderland",
-  "checked": "2026-11-18",
+  "checked": "2026-12-22",
   "v": 4
  },
  "bootgaze": {
@@ -2351,7 +2358,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Brooke Combe",
-  "checked": "2026-11-21",
+  "checked": "2026-12-22",
   "v": 4
  },
  "brooke law": {
@@ -5884,7 +5891,7 @@
   "bucket": null,
   "reason": "2 artists share this name",
   "act": "Foot Foot",
-  "checked": "2026-11-21",
+  "checked": "2026-12-22",
   "v": 4
  },
  "forest garden collective": {
@@ -9669,7 +9676,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Leadbettr",
-  "checked": "2026-11-21",
+  "checked": "2026-12-22",
   "v": 4
  },
  "lebanon hanover": {
@@ -9740,9 +9747,9 @@
  },
  "legends": {
   "bucket": null,
-  "reason": "8 artists share this name",
+  "reason": "9 artists share this name",
   "act": "Legends",
-  "checked": "2026-11-21",
+  "checked": "2026-12-22",
   "v": 4
  },
  "lemoncello": {
@@ -10753,7 +10760,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Mind Over Slammer",
-  "checked": "2026-11-21",
+  "checked": "2026-12-22",
   "v": 4
  },
  "mindfall": {
@@ -11440,7 +11447,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Niamh Bury",
-  "checked": "2026-11-21",
+  "checked": "2026-12-22",
   "v": 4
  },
  "nic cage against the machine": {
@@ -12602,7 +12609,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Post Common",
-  "checked": "2026-11-21",
+  "checked": "2026-12-22",
   "v": 4
  },
  "post locale records launch": {
@@ -16477,7 +16484,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "The Miki Berenyi Trio",
-  "checked": "2026-11-21",
+  "checked": "2026-12-22",
   "v": 4
  },
  "the miramars and the space agency": {
@@ -17213,7 +17220,7 @@
   "bucket": null,
   "reason": "genres unclear",
   "act": "The Wurzels",
-  "checked": "2026-11-21",
+  "checked": "2026-12-22",
   "v": 4
  },
  "the xcerts": {
@@ -17581,6 +17588,13 @@
   "reason": "no genre tags",
   "act": "Tom Rasmussen",
   "checked": "2026-12-18",
+  "v": 4
+ },
+ "tomhighbrightonheadlineshow160127": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "TomHighBrightonHeadlineShow160127",
+  "checked": "2026-12-22",
   "v": 4
  },
  "tommy ashby": {

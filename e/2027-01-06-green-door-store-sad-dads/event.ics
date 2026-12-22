@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-06-green-door-store-sad-dads@brightonweekend.co.uk
+DTSTAMP:20270106T000000Z
+DTSTART:20270106T190000Z
+DTEND:20270106T220000Z
+SUMMARY:Sad Dads
+LOCATION:Green Door Store\, Brighton
+DESCRIPTION:Tickets: https://thegreendoorstore.co.uk/events/sad-dads/\nMore
+ : https://brightonweekend.co.uk/e/2027-01-06-green-door-store-sad-dads/
+URL:https://brightonweekend.co.uk/e/2027-01-06-green-door-store-sad-dads/
+END:VEVENT
+END:VCALENDAR

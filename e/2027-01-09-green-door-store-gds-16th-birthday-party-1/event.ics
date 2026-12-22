@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-09-green-door-store-gds-16th-birthday-party-1@brightonweekend.c
+ o.uk
+DTSTAMP:20270109T000000Z
+DTSTART:20270109T190000Z
+DTEND:20270109T220000Z
+SUMMARY:GDS 16th BIRTHDAY PARTY #1
+LOCATION:Green Door Store\, Brighton
+DESCRIPTION:Tickets: https://thegreendoorstore.co.uk/events/gds-16th-birthd
+ ay-party-1/\nMore: https://brightonweekend.co.uk/e/2027-01-09-green-door-s
+ tore-gds-16th-birthday-party-1/
+URL:https://brightonweekend.co.uk/e/2027-01-09-green-door-store-gds-16th-bi
+ rthday-party-1/
+END:VEVENT
+END:VCALENDAR

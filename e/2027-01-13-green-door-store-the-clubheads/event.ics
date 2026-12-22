@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-13-green-door-store-the-clubheads@brightonweekend.co.uk
+DTSTAMP:20270113T000000Z
+DTSTART:20270113T190000Z
+DTEND:20270113T220000Z
+SUMMARY:The Clubheads
+LOCATION:Green Door Store\, Brighton
+DESCRIPTION:Tickets: https://thegreendoorstore.co.uk/events/the-clubheads/\
+ nMore: https://brightonweekend.co.uk/e/2027-01-13-green-door-store-the-clu
+ bheads/
+URL:https://brightonweekend.co.uk/e/2027-01-13-green-door-store-the-clubhea
+ ds/
+END:VEVENT
+END:VCALENDAR

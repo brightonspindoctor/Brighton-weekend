@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-07-green-door-store-far-darrig@brightonweekend.co.uk
+DTSTAMP:20270107T000000Z
+DTSTART:20270107T190000Z
+DTEND:20270107T220000Z
+SUMMARY:Far Darrig
+LOCATION:Green Door Store\, Brighton
+DESCRIPTION:Tickets: https://thegreendoorstore.co.uk/events/far-darrig/\nMo
+ re: https://brightonweekend.co.uk/e/2027-01-07-green-door-store-far-darrig
+ /
+URL:https://brightonweekend.co.uk/e/2027-01-07-green-door-store-far-darrig/
+END:VEVENT
+END:VCALENDAR
