@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-19-daltons-nerd-ball-youtube@brightonweekend.co.uk
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Nerd Ball: Youtube
+LOCATION:Daltons\, Brighton
+DESCRIPTION:Tickets: https://www.outsavvy.com/event/42093/nerd-ball-youtube
+ \nMore: https://brightonweekend.co.uk/e/2027-01-19-daltons-nerd-ball-youtu
+ be/
+URL:https://brightonweekend.co.uk/e/2027-01-19-daltons-nerd-ball-youtube/
+END:VEVENT
+END:VCALENDAR

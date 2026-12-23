@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-15-the-prince-albert-oz-holy-popes@brightonweekend.co.uk
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Oz + Holy Popes
+LOCATION:The Prince Albert\, Brighton
+DESCRIPTION:Tickets: https://www.universe.com/events/oz-holy-popes-tickets-
+ KZQJ3W\nMore: https://brightonweekend.co.uk/e/2027-01-15-the-prince-albert
+ -oz-holy-popes/
+URL:https://brightonweekend.co.uk/e/2027-01-15-the-prince-albert-oz-holy-po
+ pes/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-25-green-door-store-marla@brightonweekend.co.uk
+DTSTAMP:20270125T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Marla
+LOCATION:Green Door Store\, Brighton
+DESCRIPTION:Tickets: https://thegreendoorstore.co.uk/events/marla/\nMore: h
+ ttps://brightonweekend.co.uk/e/2027-01-25-green-door-store-marla/
+URL:https://brightonweekend.co.uk/e/2027-01-25-green-door-store-marla/
+END:VEVENT
+END:VCALENDAR

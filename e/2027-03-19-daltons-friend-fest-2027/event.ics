@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-19-daltons-friend-fest-2027@brightonweekend.co.uk
+DTSTAMP:20270319T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Friend Fest 2027
+LOCATION:Daltons\, Brighton
+DESCRIPTION:Tickets: https://www.daltonsbrighton.com/event-details/friend-f
+ est-2027-2027-03-19-19-00\nMore: https://brightonweekend.co.uk/e/2027-03-1
+ 9-daltons-friend-fest-2027/
+URL:https://brightonweekend.co.uk/e/2027-03-19-daltons-friend-fest-2027/
+END:VEVENT
+END:VCALENDAR

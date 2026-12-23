@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-11-a-l-p-h-a-b-e-t-metronomic-underground-vol-3@brightonweekend
+ .co.uk
+DTSTAMP:20270211T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Metronomic Underground Vol 3
+LOCATION:A L P H A B E T\, Brighton
+DESCRIPTION:Tickets: https://meltingvinyl.seetickets.com/event/patchworks-r
+ ecords-night-metronomic-underground/alphabet/3776130\nMore: https://bright
+ onweekend.co.uk/e/2027-02-11-a-l-p-h-a-b-e-t-metronomic-underground-vol-3/
+URL:https://brightonweekend.co.uk/e/2027-02-11-a-l-p-h-a-b-e-t-metronomic-u
+ nderground-vol-3/
+END:VEVENT
+END:VCALENDAR

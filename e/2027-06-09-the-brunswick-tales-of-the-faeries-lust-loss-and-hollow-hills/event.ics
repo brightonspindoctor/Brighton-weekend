@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-09-the-brunswick-tales-of-the-faeries-lust-loss-and-hollow-hill
+ s@brightonweekend.co.uk
+DTSTAMP:20270609T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:Tales of the Faeries: Lust\, Loss and Hollow Hills
+LOCATION:The Brunswick\, Brighton
+DESCRIPTION:Tickets: https://www.brunswickpub.co.uk/event-details/tales-of-
+ the-faeries-lust-loss-and-hollow-hills\nMore: https://brightonweekend.co.u
+ k/e/2027-06-09-the-brunswick-tales-of-the-faeries-lust-loss-and-hollow-hil
+ ls/
+URL:https://brightonweekend.co.uk/e/2027-06-09-the-brunswick-tales-of-the-f
+ aeries-lust-loss-and-hollow-hills/
+END:VEVENT
+END:VCALENDAR

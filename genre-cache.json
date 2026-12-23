@@ -87,7 +87,7 @@
   "bucket": null,
   "reason": "genres unclear",
   "act": "4am Kru",
-  "checked": "2026-11-22",
+  "checked": "2026-12-23",
   "v": 4
  },
  "60 juno": {
@@ -387,7 +387,7 @@
   "bucket": null,
   "reason": "7 artists share this name",
   "act": "Aeternum",
-  "checked": "2026-11-18",
+  "checked": "2026-12-23",
   "v": 4
  },
  "afu ra": {
@@ -503,7 +503,7 @@
   "bucket": null,
   "reason": "2 artists share this name",
   "act": "Alice Faye",
-  "checked": "2026-11-22",
+  "checked": "2026-12-23",
   "v": 4
  },
  "alice sk": {
@@ -661,7 +661,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "An Afternoon Of Annie Lennox",
-  "checked": "2026-11-22",
+  "checked": "2026-12-23",
   "v": 4
  },
  "an afternoon of indie": {
@@ -834,7 +834,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Another Country $$$$",
-  "checked": "2026-11-22",
+  "checked": "2026-12-23",
   "v": 4
  },
  "antarctica": {
@@ -2001,7 +2001,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Blue Lion Band",
-  "checked": "2026-11-11",
+  "checked": "2026-12-23",
   "v": 4
  },
  "blues corporation new years charity gig": {
@@ -2277,7 +2277,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Brighton Dome Backstage Tours",
-  "checked": "2026-11-22",
+  "checked": "2026-12-23",
   "v": 4
  },
  "brighton early music festival": {
@@ -3088,7 +3088,7 @@
   "bucket": null,
   "reason": "2 artists share this name",
   "act": "cleopatrick",
-  "checked": "2026-11-22",
+  "checked": "2026-12-23",
   "v": 4
  },
  "clericbeast": {
@@ -3252,7 +3252,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Connolly Hayes",
-  "checked": "2026-11-21",
+  "checked": "2026-12-23",
   "v": 4
  },
  "connor kelly and the time warp": {
@@ -3832,7 +3832,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Dave Formula & Noko",
-  "checked": "2026-11-21",
+  "checked": "2026-12-23",
   "v": 4
  },
  "david bowie": {
@@ -5435,6 +5435,16 @@
   "checked": "2026-12-10",
   "v": 4
  },
+ "far darrig": {
+  "mbid": "7630e30b-5452-4364-95f9-dfdd2d480247",
+  "name": "Far Darrig",
+  "genres": [],
+  "bucket": null,
+  "reason": "no genre tags",
+  "act": "Far Darrig",
+  "checked": "2026-12-23",
+  "v": 4
+ },
  "farma g": {
   "mbid": "b51a512e-087d-476f-b39a-fc1e8cba7bb7",
   "name": "Farma G",
@@ -5982,6 +5992,13 @@
   "reason": "not in MusicBrainz",
   "act": "Fredtownboogaloo",
   "checked": "2026-11-25",
+  "v": 4
+ },
+ "friend fest": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Friend Fest",
+  "checked": "2026-12-23",
   "v": 4
  },
  "friendly fires": {
@@ -9511,6 +9528,22 @@
   "v": 4,
   "spotify": "6bGcpvHbRHg8s0wiNyIZK1"
  },
+ "kuntessa": {
+  "mbid": "1ee0a644-64db-4cc2-9693-9f3e73b7d4f6",
+  "name": "Kuntessa",
+  "genres": [
+   {
+    "name": "electropop",
+    "count": 1
+   }
+  ],
+  "spotify": "3vJiNTj6tI54H1wa61rDlU",
+  "bucket": null,
+  "reason": "genres unclear",
+  "act": "Kuntessa",
+  "checked": "2026-12-23",
+  "v": 4
+ },
  "kurupt fm": {
   "mbid": "1705842f-8c02-4335-a6be-a9353c64e6ce",
   "name": "Kurupt FM",
@@ -10201,7 +10234,7 @@
   "bucket": null,
   "reason": "2 artists share this name",
   "act": "Machine Learning",
-  "checked": "2026-11-22",
+  "checked": "2026-12-23",
   "v": 4
  },
  "machukha": {
@@ -10346,6 +10379,13 @@
   "reason": "no genre tags",
   "act": "Marky Ramone's Blitzkrieg",
   "checked": "2026-12-12",
+  "v": 4
+ },
+ "marla": {
+  "bucket": null,
+  "reason": "4 artists share this name",
+  "act": "Marla",
+  "checked": "2026-12-23",
   "v": 4
  },
  "mart": {
@@ -10532,7 +10572,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Melissa James",
-  "checked": "2026-11-21",
+  "checked": "2026-12-23",
   "v": 4
  },
  "memorial": {
@@ -10645,6 +10685,13 @@
   "reason": "no genre tags",
   "act": "Metallica Reloaded",
   "checked": "2026-11-11",
+  "v": 4
+ },
+ "metronomic underground vol 3": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Metronomic Underground Vol 3",
+  "checked": "2026-12-23",
   "v": 4
  },
  "michael kiwanuka": {
@@ -11321,7 +11368,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Nerd Ball",
-  "checked": "2026-11-11",
+  "checked": "2026-12-23",
   "v": 4
  },
  "neverunder": {
@@ -11545,7 +11592,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Night Teacher",
-  "checked": "2026-11-22",
+  "checked": "2026-12-23",
   "v": 4
  },
  "nightmare before christmas screening": {
@@ -12050,6 +12097,13 @@
   "checked": "2026-11-28",
   "v": 4
  },
+ "oz": {
+  "bucket": null,
+  "reason": "11 artists share this name",
+  "act": "Oz",
+  "checked": "2026-12-23",
+  "v": 4
+ },
  "p rallel": {
   "mbid": "3209eb28-ef65-4920-9f23-4000451994a4",
   "name": "p-rallel",
@@ -12272,7 +12326,7 @@
   "bucket": null,
   "reason": "5 artists share this name",
   "act": "Pete Williams",
-  "checked": "2026-11-22",
+  "checked": "2026-12-23",
   "v": 4
  },
  "peter and the test tube babies": {
@@ -12666,7 +12720,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Pryma",
-  "checked": "2026-11-22",
+  "checked": "2026-12-23",
   "v": 4
  },
  "psychedelic autumn sundae": {
@@ -13233,6 +13287,13 @@
   "checked": "2026-12-19",
   "v": 4
  },
+ "robin": {
+  "bucket": null,
+  "reason": "2 artists share this name",
+  "act": "Robin.",
+  "checked": "2026-12-23",
+  "v": 4
+ },
  "rock day party": {
   "bucket": null,
   "reason": "not in MusicBrainz",
@@ -13461,6 +13522,17 @@
   "act": "RYOTEI",
   "checked": "2026-10-11",
   "v": 2
+ },
+ "sad dads": {
+  "mbid": "d73c4f1c-b3f4-4364-b0ac-60d6a39921d3",
+  "name": "SAD DADS",
+  "genres": [],
+  "spotify": "3e6Lij7ML1wehqwYTD0xsi",
+  "bucket": null,
+  "reason": "no genre tags",
+  "act": "Sad Dads",
+  "checked": "2026-12-23",
+  "v": 4
  },
  "sadness": {
   "bucket": null,
@@ -15425,6 +15497,13 @@
   "checked": "2026-11-28",
   "v": 4
  },
+ "tales of the faeries": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Tales of the Faeries",
+  "checked": "2026-12-23",
+  "v": 4
+ },
  "talk": {
   "mbid": "b8b3d675-a685-4709-8219-4052435f770b",
   "name": "TALK",
@@ -15912,7 +15991,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "The Dualers",
-  "checked": "2026-11-22",
+  "checked": "2026-12-23",
   "v": 4
  },
  "the dunwells": {
@@ -15928,7 +16007,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "The Eastfield Quintet",
-  "checked": "2026-11-12",
+  "checked": "2026-12-23",
   "v": 4
  },
  "the emo festival comes to brighton": {
@@ -16609,6 +16688,21 @@
   "checked": "2026-10-13",
   "v": 4
  },
+ "the priscillas": {
+  "mbid": "54bbb50f-2b29-45b4-a890-dfd9ff2e9689",
+  "name": "The Priscillas",
+  "genres": [],
+  "spotify": "79eTfKzVoxsEmTdLGThQKV",
+  "wikidata": "Q7758374",
+  "wd_genres": [
+   "power pop"
+  ],
+  "bucket": "Pop",
+  "reason": "tagged",
+  "act": "The Priscillas",
+  "checked": "2026-12-23",
+  "v": 4
+ },
  "the proclaimers": {
   "bucket": null,
   "reason": "3 artists share this name",
@@ -17242,14 +17336,14 @@
   "bucket": null,
   "reason": "2 artists share this name",
   "act": "The Young Idea",
-  "checked": "2026-11-22",
+  "checked": "2026-12-23",
   "v": 4
  },
  "the young idea the new mod scene": {
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "The Young Idea, The New Mod Scene",
-  "checked": "2026-11-22",
+  "checked": "2026-12-23",
   "v": 4
  },
  "the yummy fur": {
@@ -18599,6 +18693,13 @@
   "act": "WE ARE YOUR FRIENDS",
   "checked": "2026-10-11",
   "v": 2
+ },
+ "we are your friends 02": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "We Are Your Friends #02",
+  "checked": "2026-12-23",
+  "v": 4
  },
  "we will choir you": {
   "bucket": null,

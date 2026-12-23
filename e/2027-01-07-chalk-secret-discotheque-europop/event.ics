@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-07-chalk-secret-discotheque-europop@brightonweekend.co.uk
+DTSTAMP:20270107T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Secret Discotheque Europop
+LOCATION:CHALK\, Brighton
+DESCRIPTION:Tickets: https://chalkvenue.com/event/secret-discotheque-europo
+ p-2027-01-07\nMore: https://brightonweekend.co.uk/e/2027-01-07-chalk-secre
+ t-discotheque-europop/
+URL:https://brightonweekend.co.uk/e/2027-01-07-chalk-secret-discotheque-eur
+ opop/
+END:VEVENT
+END:VCALENDAR

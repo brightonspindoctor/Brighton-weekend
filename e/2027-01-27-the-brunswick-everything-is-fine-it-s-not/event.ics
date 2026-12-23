@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-27-the-brunswick-everything-is-fine-it-s-not@brightonweekend.co
+ .uk
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:“Everything Is Fine! (it’s not)”
+LOCATION:The Brunswick\, Brighton
+DESCRIPTION:Tickets: https://www.brunswickpub.co.uk/event-details/everythin
+ g-is-fine-its-not\nMore: https://brightonweekend.co.uk/e/2027-01-27-the-br
+ unswick-everything-is-fine-it-s-not/
+URL:https://brightonweekend.co.uk/e/2027-01-27-the-brunswick-everything-is-
+ fine-it-s-not/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-04-dice-saloon-tow-the-old-world-casual-play-night@brightonweek
+ end.co.uk
+DTSTAMP:20270104T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:TOW - The Old World Casual Play Night
+LOCATION:Dice Saloon\, Brighton
+DESCRIPTION:Tickets: https://dicesaloon.co.uk/products/tow-the-old-world-ca
+ sual-play-night-january-04-2027\nMore: https://brightonweekend.co.uk/e/202
+ 7-01-04-dice-saloon-tow-the-old-world-casual-play-night/
+URL:https://brightonweekend.co.uk/e/2027-01-04-dice-saloon-tow-the-old-worl
+ d-casual-play-night/
+END:VEVENT
+END:VCALENDAR

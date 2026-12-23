@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-03-the-brunswick-alice-s-adventures-in-wonderland@brightonweeke
+ nd.co.uk
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Alice's Adventures in Wonderland
+LOCATION:The Brunswick\, Brighton
+DESCRIPTION:Tickets: https://www.brunswickpub.co.uk/event-details/alices-ad
+ ventures-in-wonderland\nMore: https://brightonweekend.co.uk/e/2027-03-03-t
+ he-brunswick-alice-s-adventures-in-wonderland/
+URL:https://brightonweekend.co.uk/e/2027-03-03-the-brunswick-alice-s-advent
+ ures-in-wonderland/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-20-a-l-p-h-a-b-e-t-we-are-your-friends-02@brightonweekend.co.uk
+DTSTAMP:20270220T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:We Are Your Friends #02
+LOCATION:A L P H A B E T\, Brighton
+DESCRIPTION:Tickets: https://www.seetickets.com/event/we-are-your-friends-0
+ 2/alphabet/3797293\nMore: https://brightonweekend.co.uk/e/2027-02-20-a-l-p
+ -h-a-b-e-t-we-are-your-friends-02/
+URL:https://brightonweekend.co.uk/e/2027-02-20-a-l-p-h-a-b-e-t-we-are-your-
+ friends-02/
+END:VEVENT
+END:VCALENDAR

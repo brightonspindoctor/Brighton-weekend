@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-31-daltons-antifascist-night-out-btnvgmjam-3rd-birthday-bash@br
+ ightonweekend.co.uk
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Antifascist Night Out: BTNVGMJAM 3rd Birthday Bash
+LOCATION:Daltons\, Brighton
+DESCRIPTION:Tickets: https://www.outsavvy.com/event/42250/antifascist-night
+ -out-btnvgmjam-3rd-birthday-bash\nMore: https://brightonweekend.co.uk/e/20
+ 27-01-31-daltons-antifascist-night-out-btnvgmjam-3rd-birthday-bash/
+URL:https://brightonweekend.co.uk/e/2027-01-31-daltons-antifascist-night-ou
+ t-btnvgmjam-3rd-birthday-bash/
+END:VEVENT
+END:VCALENDAR

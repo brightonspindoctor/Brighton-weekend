@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-10-the-brunswick-blue-lion-band@brightonweekend.co.uk
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:Blue Lion Band
+LOCATION:The Brunswick\, Brighton
+DESCRIPTION:Tickets: https://www.brunswickpub.co.uk/event-details/blue-lion
+ -band-23\nMore: https://brightonweekend.co.uk/e/2027-03-10-the-brunswick-b
+ lue-lion-band/
+URL:https://brightonweekend.co.uk/e/2027-03-10-the-brunswick-blue-lion-band
+ /
+END:VEVENT
+END:VCALENDAR

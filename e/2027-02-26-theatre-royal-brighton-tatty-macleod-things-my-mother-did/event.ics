@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-26-theatre-royal-brighton-tatty-macleod-things-my-mother-did@br
+ ightonweekend.co.uk
+DTSTAMP:20270226T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Tatty Macleod: Things My Mother Did
+LOCATION:Theatre Royal Brighton\, Brighton
+DESCRIPTION:Tickets: https://www.atgtickets.com/shows/tatty-macleod-things-
+ my-mother-did/theatre-royal-brighton/calendar/\nMore: https://brightonweek
+ end.co.uk/e/2027-02-26-theatre-royal-brighton-tatty-macleod-things-my-moth
+ er-did/
+URL:https://brightonweekend.co.uk/e/2027-02-26-theatre-royal-brighton-tatty
+ -macleod-things-my-mother-did/
+END:VEVENT
+END:VCALENDAR

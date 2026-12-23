@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-04-the-hope-ruin-cade-cutflowers@brightonweekend.co.uk
+DTSTAMP:20270204T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Cade + Cutflowers
+LOCATION:The Hope & Ruin\, Brighton
+DESCRIPTION:Tickets: https://www.fatsoma.com/e/nofg8b9k/cade-cutflowers\nMo
+ re: https://brightonweekend.co.uk/e/2027-02-04-the-hope-ruin-cade-cutflowe
+ rs/
+URL:https://brightonweekend.co.uk/e/2027-02-04-the-hope-ruin-cade-cutflower
+ s/
+END:VEVENT
+END:VCALENDAR

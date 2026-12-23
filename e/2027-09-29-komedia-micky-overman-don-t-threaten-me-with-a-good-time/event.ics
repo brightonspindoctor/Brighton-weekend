@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-29-komedia-micky-overman-don-t-threaten-me-with-a-good-time@bri
+ ghtonweekend.co.uk
+DTSTAMP:20270929T000000Z
+DTSTART:20270929T190000Z
+DTEND:20270929T220000Z
+SUMMARY:Micky Overman: Don’t Threaten Me With A Good Time
+LOCATION:Komedia\, Brighton
+DESCRIPTION:Tickets: https://komediabrighton.ticketsolve.com/shows/87366743
+ 0/events/128664603\nMore: https://brightonweekend.co.uk/e/2027-09-29-komed
+ ia-micky-overman-don-t-threaten-me-with-a-good-time/
+URL:https://brightonweekend.co.uk/e/2027-09-29-komedia-micky-overman-don-t-
+ threaten-me-with-a-good-time/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-19-green-door-store-aeternum@brightonweekend.co.uk
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Aeternum
+LOCATION:Green Door Store\, Brighton
+DESCRIPTION:Tickets: https://thegreendoorstore.co.uk/events/aeternum/\nMore
+ : https://brightonweekend.co.uk/e/2027-01-19-green-door-store-aeternum/
+URL:https://brightonweekend.co.uk/e/2027-01-19-green-door-store-aeternum/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-06-the-brunswick-celebrating-sandy-denny@brightonweekend.co.uk
+DTSTAMP:20270106T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Celebrating Sandy Denny
+LOCATION:The Brunswick\, Brighton
+DESCRIPTION:Tickets: https://www.brunswickpub.co.uk/event-details/celebrati
+ ng-sandy-denny\nMore: https://brightonweekend.co.uk/e/2027-01-06-the-bruns
+ wick-celebrating-sandy-denny/
+URL:https://brightonweekend.co.uk/e/2027-01-06-the-brunswick-celebrating-sa
+ ndy-denny/
+END:VEVENT
+END:VCALENDAR

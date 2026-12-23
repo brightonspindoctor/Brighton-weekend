@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-13-quarters-free-the-drums-w-sasasas@brightonweekend.co.uk
+DTSTAMP:20270213T000000Z
+DTSTART:20270213T230000Z
+DTEND:20270214T040000Z
+SUMMARY:Free The Drums W Sasasas
+LOCATION:Quarters\, Brighton
+DESCRIPTION:Tickets: https://www.quartersbrighton.co.uk/whatson/free-the-dr
+ ums-w-sasasas\nMore: https://brightonweekend.co.uk/e/2027-02-13-quarters-f
+ ree-the-drums-w-sasasas/
+URL:https://brightonweekend.co.uk/e/2027-02-13-quarters-free-the-drums-w-sa
+ sasas/
+END:VEVENT
+END:VCALENDAR

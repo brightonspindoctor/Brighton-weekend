@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-07-the-folklore-rooms-robin@brightonweekend.co.uk
+DTSTAMP:20270107T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Robin.
+LOCATION:The Folklore Rooms\, Brighton
+DESCRIPTION:Tickets: https://www.seetickets.com/event/robin-wish-upon-a-sta
+ r-release-party/the-folklore-rooms/3797485\nMore: https://brightonweekend.
+ co.uk/e/2027-01-07-the-folklore-rooms-robin/
+URL:https://brightonweekend.co.uk/e/2027-01-07-the-folklore-rooms-robin/
+END:VEVENT
+END:VCALENDAR

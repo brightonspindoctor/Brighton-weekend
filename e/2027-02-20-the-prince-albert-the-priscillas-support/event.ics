@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-20-the-prince-albert-the-priscillas-support@brightonweekend.co.
+ uk
+DTSTAMP:20270220T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:The Priscillas + support
+LOCATION:The Prince Albert\, Brighton
+DESCRIPTION:Tickets: https://www.universe.com/events/the-priscillas-support
+ -tickets-25TL8H\nMore: https://brightonweekend.co.uk/e/2027-02-20-the-prin
+ ce-albert-the-priscillas-support/
+URL:https://brightonweekend.co.uk/e/2027-02-20-the-prince-albert-the-prisci
+ llas-support/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-14-the-brunswick-heavy-metal-night-featuring-devil-husk-ruckus-
+ livid-and-lay-face-down@brightonweekend.co.uk
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Heavy Metal Night featuring: Devil Husk\, Ruckus\, Livid and Lay Fa
+ ce Down
+LOCATION:The Brunswick\, Brighton
+DESCRIPTION:Tickets: https://www.brunswickpub.co.uk/event-details/heavy-met
+ al-night-featuring-devil-husk-ruckus-livid-and-lay-face-down\nMore: https:
+ //brightonweekend.co.uk/e/2027-01-14-the-brunswick-heavy-metal-night-featu
+ ring-devil-husk-ruckus-livid-and-lay-face-down/
+URL:https://brightonweekend.co.uk/e/2027-01-14-the-brunswick-heavy-metal-ni
+ ght-featuring-devil-husk-ruckus-livid-and-lay-face-down/
+END:VEVENT
+END:VCALENDAR
