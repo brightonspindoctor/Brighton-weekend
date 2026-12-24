@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-29-the-forge-comedy-club-joey-page-all-i-wanna-do-is-just-have-
+ a-good-time@brightonweekend.co.uk
+DTSTAMP:20270929T000000Z
+DTSTART:20270929T183000Z
+DTEND:20270929T201500Z
+SUMMARY:Joey Page: All I Wanna Do Is Just Have A Good Time
+LOCATION:The Forge Comedy Club\, Brighton
+DESCRIPTION:Tickets: https://www.eventbrite.co.uk/e/joey-page-all-i-wanna-d
+ o-is-just-have-a-good-time-tickets-2003461835281\nMore: https://brightonwe
+ ekend.co.uk/e/2027-09-29-the-forge-comedy-club-joey-page-all-i-wanna-do-is
+ -just-have-a-good-time/
+URL:https://brightonweekend.co.uk/e/2027-09-29-the-forge-comedy-club-joey-p
+ age-all-i-wanna-do-is-just-have-a-good-time/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-05-dice-saloon-kill-team-casual-beginner-friendly-meetup@bright
+ onweekend.co.uk
+DTSTAMP:20270105T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Kill Team - Casual & Beginner Friendly Meetup
+LOCATION:Dice Saloon\, Brighton
+DESCRIPTION:Tickets: https://dicesaloon.co.uk/products/kill-team-casual-beg
+ inner-friendly-meetup-january-05-2027\nMore: https://brightonweekend.co.uk
+ /e/2027-01-05-dice-saloon-kill-team-casual-beginner-friendly-meetup/
+URL:https://brightonweekend.co.uk/e/2027-01-05-dice-saloon-kill-team-casual
+ -beginner-friendly-meetup/
+END:VEVENT
+END:VCALENDAR

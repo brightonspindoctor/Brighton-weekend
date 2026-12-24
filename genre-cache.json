@@ -844,6 +844,13 @@
   "checked": "2026-11-11",
   "v": 4
  },
+ "antifascist night out": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Antifascist Night Out",
+  "checked": "2026-12-24",
+  "v": 4
+ },
  "antiques and vintage fair by love fairs": {
   "bucket": null,
   "reason": "not in MusicBrainz",
@@ -923,7 +930,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Arctic Numpties",
-  "checked": "2026-11-23",
+  "checked": "2026-12-24",
   "v": 4
  },
  "arkayla raynor": {
@@ -2424,8 +2431,8 @@
  "bureau de change": {
   "bucket": null,
   "reason": "2 artists share this name",
-  "act": "Bureau De Change",
-  "checked": "2026-11-23",
+  "act": "Bureau de Change",
+  "checked": "2026-12-24",
   "v": 4
  },
  "burglar": {
@@ -4518,6 +4525,13 @@
   "reason": "not in MusicBrainz",
   "act": "Disney Princess",
   "checked": "2026-12-12",
+  "v": 4
+ },
+ "disney princess the concert": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Disney Princess The Concert",
+  "checked": "2026-12-24",
   "v": 4
  },
  "dissent": {
@@ -7136,7 +7150,7 @@
   "bucket": null,
   "reason": "genres unclear",
   "act": "Hang Massive",
-  "checked": "2026-11-22",
+  "checked": "2026-12-24",
   "v": 4
  },
  "hanne de backers gabbro in gabbro": {
@@ -10073,8 +10087,8 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Love is Everywhere",
-  "checked": "2026-10-28",
-  "v": 3
+  "checked": "2026-12-24",
+  "v": 4
  },
  "lovedogz": {
   "bucket": null,
@@ -10439,7 +10453,7 @@
   "bucket": null,
   "reason": "2 artists share this name",
   "act": "Martin Harley",
-  "checked": "2026-11-21",
+  "checked": "2026-12-24",
   "v": 4
  },
  "martin kemp": {
@@ -15275,7 +15289,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Sugar-Free Birthday",
-  "checked": "2026-11-22",
+  "checked": "2026-12-24",
   "v": 4
  },
  "sunami european takeover": {

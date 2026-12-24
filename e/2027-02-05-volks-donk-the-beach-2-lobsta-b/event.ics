@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-05-volks-donk-the-beach-2-lobsta-b@brightonweekend.co.uk
+DTSTAMP:20270205T000000Z
+DTSTART:20270205T230000Z
+DTEND:20270206T020000Z
+SUMMARY:Donk The Beach 2: Lobsta B
+LOCATION:Volks\, Brighton
+DESCRIPTION:Tickets: https://www.skiddle.com/whats-on/Brighton/The-Volks-Ni
+ ghtclub/Donk-The-Beach-2-Lobsta-B/43389769/\nMore: https://brightonweekend
+ .co.uk/e/2027-02-05-volks-donk-the-beach-2-lobsta-b/
+URL:https://brightonweekend.co.uk/e/2027-02-05-volks-donk-the-beach-2-lobst
+ a-b/
+END:VEVENT
+END:VCALENDAR

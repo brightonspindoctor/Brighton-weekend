@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-12-volks-sub-liminal-recordings-dj-hazard-riko-dan-tyke-killa-p
+ @brightonweekend.co.uk
+DTSTAMP:20270212T000000Z
+DTSTART:20270212T230000Z
+DTEND:20270213T020000Z
+SUMMARY:Sub-Liminal Recordings: DJ Hazard & Riko Dan\, Tyke & Killa P
+LOCATION:Volks\, Brighton
+DESCRIPTION:Tickets: https://www.skiddle.com/whats-on/Brighton/The-Volks-Ni
+ ghtclub/Sub-Liminal-Recordings-DJ-Hazard--Riko-Dan-Tyke--Killa-P/43394561/
+ \nMore: https://brightonweekend.co.uk/e/2027-02-12-volks-sub-liminal-recor
+ dings-dj-hazard-riko-dan-tyke-killa-p/
+URL:https://brightonweekend.co.uk/e/2027-02-12-volks-sub-liminal-recordings
+ -dj-hazard-riko-dan-tyke-killa-p/
+END:VEVENT
+END:VCALENDAR

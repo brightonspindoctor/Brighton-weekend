@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-07-brighton-dome-seedy-sunday-2@brightonweekend.co.uk
+DTSTAMP:20270207T000000Z
+DTSTART:20270207T100000Z
+DTEND:20270207T150000Z
+SUMMARY:Seedy Sunday
+LOCATION:Brighton Dome\, Brighton
+DESCRIPTION:Tickets: https://brightondome.org/whats-on/LOi-seedy-sunday/\nM
+ ore: https://brightonweekend.co.uk/e/2027-02-07-brighton-dome-seedy-sunday
+ -2/
+URL:https://brightonweekend.co.uk/e/2027-02-07-brighton-dome-seedy-sunday-2
+ /
+END:VEVENT
+END:VCALENDAR
