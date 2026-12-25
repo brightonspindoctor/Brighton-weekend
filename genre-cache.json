@@ -289,7 +289,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "About Pete Tong",
-  "checked": "2026-11-24",
+  "checked": "2026-12-25",
   "v": 4
  },
  "about sonny fodera": {
@@ -515,6 +515,13 @@
   "reason": "no genre tags",
   "act": "Alice SK",
   "checked": "2026-11-14",
+  "v": 4
+ },
+ "alices adventures in wonderland": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Alice's Adventures in Wonderland",
+  "checked": "2026-12-25",
   "v": 4
  },
  "alien boy": {
@@ -1754,7 +1761,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Billy Bibby",
-  "checked": "2026-11-21",
+  "checked": "2026-12-25",
   "v": 4
  },
  "bis": {
@@ -2838,7 +2845,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Charm of Finches",
-  "checked": "2026-11-21",
+  "checked": "2026-12-25",
   "v": 4
  },
  "chasing abbey": {
@@ -3197,7 +3204,7 @@
   "bucket": null,
   "reason": "genres unclear",
   "act": "Coilguns",
-  "checked": "2026-11-24",
+  "checked": "2026-12-25",
   "v": 4
  },
  "colin miller": {
@@ -5363,7 +5370,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Exploring Birdsong",
-  "checked": "2026-11-24",
+  "checked": "2026-12-25",
   "v": 4
  },
  "eyes": {
@@ -5432,7 +5439,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Family Stereo",
-  "checked": "2026-11-24",
+  "checked": "2026-12-25",
   "v": 4
  },
  "family ties": {
@@ -6950,6 +6957,17 @@
   "reason": "not in MusicBrainz",
   "act": "Groove Cartel Presents Archie Hamilton & Boss Priester",
   "checked": "2026-10-06"
+ },
+ "grote geelstaart": {
+  "mbid": "7b8ce4eb-9be4-4f73-b677-53b6f66c2214",
+  "name": "Grote Geelstaart",
+  "genres": [],
+  "spotify": "4KebXdedNLEtwiS4T1SAR1",
+  "bucket": null,
+  "reason": "no genre tags",
+  "act": "Grote Geelstaart",
+  "checked": "2026-12-25",
+  "v": 4
  },
  "grote geelstart": {
   "bucket": null,
@@ -9042,7 +9060,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Karate Boogaloo",
-  "checked": "2026-11-24",
+  "checked": "2026-12-25",
   "v": 4
  },
  "kashaka": {
@@ -14658,7 +14676,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Sonny Fodera, On The Beach Brighton",
-  "checked": "2026-11-24",
+  "checked": "2026-12-25",
   "v": 4
  },
  "sonny tennet": {
@@ -16117,9 +16135,9 @@
  },
  "the godfathers": {
   "bucket": null,
-  "reason": "3 artists share this name",
+  "reason": "4 artists share this name",
   "act": "The Godfathers",
-  "checked": "2026-11-24",
+  "checked": "2026-12-25",
   "v": 4
  },
  "the gulls": {
@@ -16644,7 +16662,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "The opening party",
-  "checked": "2026-11-24",
+  "checked": "2026-12-25",
   "v": 4
  },
  "the ordinary boys": {
@@ -17652,7 +17670,7 @@
   "bucket": null,
   "reason": "9 artists share this name",
   "act": "Tom Jones",
-  "checked": "2026-11-24",
+  "checked": "2026-12-25",
   "v": 4
  },
  "tom mcrae": {
@@ -18656,7 +18674,7 @@
   "bucket": null,
   "reason": "13 artists share this name",
   "act": "Viscera",
-  "checked": "2026-11-21",
+  "checked": "2026-12-25",
   "v": 4
  },
  "vive le xmess": {
