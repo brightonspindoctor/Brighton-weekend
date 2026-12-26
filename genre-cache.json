@@ -296,7 +296,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "About Sonny Fodera",
-  "checked": "2026-11-24",
+  "checked": "2026-12-26",
   "v": 4
  },
  "absolute bowie": {
@@ -927,7 +927,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Aquatic Ape Theory",
-  "checked": "2026-11-25",
+  "checked": "2026-12-26",
   "v": 4
  },
  "arctic numpties": {
@@ -2022,7 +2022,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Blues Corporation New Years Charity Gig",
-  "checked": "2026-11-25",
+  "checked": "2026-12-26",
   "v": 4
  },
  "blush": {
@@ -2563,6 +2563,13 @@
   "checked": "2026-12-13",
   "v": 4
  },
+ "cade": {
+  "bucket": null,
+  "reason": "8 artists share this name",
+  "act": "Cade",
+  "checked": "2026-12-26",
+  "v": 4
+ },
  "cafe del mar": {
   "mbid": "67c5183c-c8ad-4d0c-8203-3d5a565c12aa",
   "name": "Café del Mar",
@@ -2913,7 +2920,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Cherryholt",
-  "checked": "2026-11-25",
+  "checked": "2026-12-26",
   "v": 4
  },
  "chinchilla": {
@@ -3359,7 +3366,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Corselette",
-  "checked": "2026-11-24",
+  "checked": "2026-12-26",
   "v": 4
  },
  "cosmic joke": {
@@ -4580,6 +4587,13 @@
   "reason": "not in MusicBrainz",
   "act": "DJ Freaking Out the Neighbourhood",
   "checked": "2026-12-13",
+  "v": 4
+ },
+ "dj gremlins rockin stompers": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "DJ Gremlin’s Rockin’ Stompers",
+  "checked": "2026-12-26",
   "v": 4
  },
  "dj nature": {
@@ -6139,7 +6153,7 @@
   "bucket": null,
   "reason": "5 artists share this name",
   "act": "Full Moon",
-  "checked": "2026-11-25",
+  "checked": "2026-12-26",
   "v": 4
  },
  "fully femme fronted": {
@@ -12351,7 +12365,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Pete Tong Ibiza Classics",
-  "checked": "2026-11-24",
+  "checked": "2026-12-26",
   "v": 4
  },
  "pete williams": {
@@ -12453,7 +12467,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Phinius Gage",
-  "checked": "2026-11-25",
+  "checked": "2026-12-26",
   "v": 4
  },
  "phoebe bridgers": {
@@ -13119,7 +13133,7 @@
   "bucket": null,
   "reason": "4 artists share this name",
   "act": "Rhododendron",
-  "checked": "2026-11-25",
+  "checked": "2026-12-26",
   "v": 4
  },
  "rhythm of the 90s": {
@@ -13364,7 +13378,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Rolling Bones",
-  "checked": "2026-11-25",
+  "checked": "2026-12-26",
   "v": 4
  },
  "romes": {
@@ -14402,7 +14416,7 @@
   "bucket": null,
   "reason": "6 artists share this name",
   "act": "Slate",
-  "checked": "2026-11-25",
+  "checked": "2026-12-26",
   "v": 4
  },
  "slayyyter": {
@@ -18787,7 +18801,7 @@
   "bucket": null,
   "reason": "genres unclear",
   "act": "Werkha",
-  "checked": "2026-11-25",
+  "checked": "2026-12-26",
   "v": 4
  },
  "westlife": {
