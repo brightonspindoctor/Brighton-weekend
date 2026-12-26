@@ -256,5 +256,14 @@
     "music_only": true,
     "category": "Music",
     "note": "North London (N22), the app's first London venue; added 26 December 2026 at Jonny's request, gigs only. Listings via Songkick's venue page (concerts at the Great Hall and West Hall); anything whose wording files it as Comedy, Theatre, Sport, Family, Talk or Dance is dropped (music_only), the rest filed as Music."
+  },
+  {
+    "venue": "Alexandra Palace",
+    "url": "https://www.songkick.com/venues/1787-alexandra-palace/calendar",
+    "jsonld_only": true,
+    "match_location": "alexandra palace",
+    "music_only": true,
+    "category": "Music",
+    "note": "Songkick's full calendar for Alexandra Palace; the venue page above shows only the next few gigs. Duplicates are merged."
   }
 ]
