@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-07-03-alexandra-palace-hayley-williams@brightonweekend.co.uk
+DTSTAMP:20270703T000000Z
+DTSTART:20270703T173000Z
+DTEND:20270703T230000Z
+SUMMARY:Hayley Williams
+LOCATION:Alexandra Palace\, London
+DESCRIPTION:Tickets: https://www.songkick.com/concerts/43397846-hayley-will
+ iams-at-alexandra-palace?utm_medium=organic&utm_source=microformat\nMore: 
+ https://brightonweekend.co.uk/e/2027-07-03-alexandra-palace-hayley-william
+ s/
+URL:https://brightonweekend.co.uk/e/2027-07-03-alexandra-palace-hayley-will
+ iams/
+END:VEVENT
+END:VCALENDAR

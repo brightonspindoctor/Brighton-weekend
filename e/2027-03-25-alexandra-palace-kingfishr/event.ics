@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-25-alexandra-palace-kingfishr@brightonweekend.co.uk
+DTSTAMP:20270325T000000Z
+DTSTART:20270325T183000Z
+DTEND:20270326T000000Z
+SUMMARY:Kingfishr
+LOCATION:Alexandra Palace\, London
+DESCRIPTION:Tickets: https://www.songkick.com/concerts/43501637-kingfishr-a
+ t-alexandra-palace?utm_medium=organic&utm_source=microformat\nMore: https:
+ //brightonweekend.co.uk/e/2027-03-25-alexandra-palace-kingfishr/
+URL:https://brightonweekend.co.uk/e/2027-03-25-alexandra-palace-kingfishr/
+END:VEVENT
+END:VCALENDAR

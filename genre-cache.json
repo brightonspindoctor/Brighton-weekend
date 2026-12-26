@@ -7336,6 +7336,87 @@
   "checked": "2026-10-11",
   "v": 2
  },
+ "hayley williams": {
+  "mbid": "b4b5b5a7-feff-47d0-9458-83d0d135a692",
+  "name": "Hayley Williams",
+  "genres": [
+   {
+    "name": "alternative pop",
+    "count": 1
+   },
+   {
+    "name": "alternative rock",
+    "count": 3
+   },
+   {
+    "name": "ambient pop",
+    "count": 1
+   },
+   {
+    "name": "art pop",
+    "count": 2
+   },
+   {
+    "name": "emo",
+    "count": 1
+   },
+   {
+    "name": "emo pop",
+    "count": 1
+   },
+   {
+    "name": "folk",
+    "count": 1
+   },
+   {
+    "name": "indie folk",
+    "count": 1
+   },
+   {
+    "name": "indie pop",
+    "count": 2
+   },
+   {
+    "name": "new wave",
+    "count": 1
+   },
+   {
+    "name": "pop",
+    "count": 1
+   },
+   {
+    "name": "pop punk",
+    "count": 2
+   },
+   {
+    "name": "pop rock",
+    "count": 1
+   },
+   {
+    "name": "power pop",
+    "count": 1
+   },
+   {
+    "name": "rock",
+    "count": 1
+   }
+  ],
+  "spotify": "6Rx1JKzBrSzoKQtmbVmBnM",
+  "wikidata": "Q201562",
+  "wd_genres": [
+   "alternative rock",
+   "emo",
+   "emo pop",
+   "pop rock",
+   "pop-punk",
+   "power pop"
+  ],
+  "bucket": null,
+  "reason": "genres unclear",
+  "act": "Hayley Williams",
+  "checked": "2026-12-26",
+  "v": 4
+ },
  "haywire": {
   "bucket": null,
   "reason": "13 artists share this name",
@@ -9429,6 +9510,24 @@
   "reason": "no genre tags",
   "act": "King No One",
   "checked": "2026-12-08",
+  "v": 4
+ },
+ "kingfishr": {
+  "mbid": "0e8afdae-d488-44d6-85b5-a5007096c049",
+  "name": "Kingfishr",
+  "genres": [
+   {
+    "name": "folk",
+    "count": 1
+   }
+  ],
+  "spotify": "6c2qQFq3xfxFJndX6wSe4f",
+  "wikidata": "Q134479385",
+  "wd_genres": [],
+  "bucket": null,
+  "reason": "genres unclear",
+  "act": "Kingfishr",
+  "checked": "2026-12-26",
   "v": 4
  },
  "kings of the rollers": {
@@ -12258,6 +12357,13 @@
   "reason": "tagged",
   "act": "P-rallel",
   "checked": "2026-10-06"
+ },
+ "palace": {
+  "bucket": null,
+  "reason": "11 artists share this name",
+  "act": "Palace",
+  "checked": "2026-12-26",
+  "v": 4
  },
  "palaye royale": {
   "mbid": "669b08a0-2144-4800-a446-1522cfef228c",

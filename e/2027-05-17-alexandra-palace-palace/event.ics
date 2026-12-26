@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-17-alexandra-palace-palace@brightonweekend.co.uk
+DTSTAMP:20270517T000000Z
+DTSTART:20270517T173000Z
+DTEND:20270517T230000Z
+SUMMARY:Palace
+LOCATION:Alexandra Palace\, London
+DESCRIPTION:Tickets: https://www.songkick.com/concerts/43446376-palace-at-a
+ lexandra-palace?utm_medium=organic&utm_source=microformat\nMore: https://b
+ rightonweekend.co.uk/e/2027-05-17-alexandra-palace-palace/
+URL:https://brightonweekend.co.uk/e/2027-05-17-alexandra-palace-palace/
+END:VEVENT
+END:VCALENDAR

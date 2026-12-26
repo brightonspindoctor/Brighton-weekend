@@ -175,9 +175,28 @@
     {
       "venue": "Volks",
       "url": "https://www.skiddle.com/whats-on/Brighton/The-Volks-Nightclub/",
-      "events": 0,
+      "events": 18,
       "error": "",
-      "sample": []
+      "sample": [
+        {
+          "title": "SunDayzed 2027 Brighton",
+          "date": "2027-06-12",
+          "time": "14:00",
+          "link": "https://www.skiddle.com/whats-on/Brighton/The-Volks-Nightclub/SunDayzed-2027-Brighton/43180638/"
+        },
+        {
+          "title": "Hard Hush",
+          "date": "2027-04-17",
+          "time": "14:00",
+          "link": "https://www.skiddle.com/whats-on/Brighton/The-Volks-Nightclub/Hard-Hush/43371111/"
+        },
+        {
+          "title": "Overview Brighton w/ Latte, Klinical, Koherent, Wingz :",
+          "date": "2027-02-20",
+          "time": "22:30",
+          "link": "https://www.skiddle.com/whats-on/Brighton/The-Volks-Nightclub/Overview-Brighton-w-Latte-Klinical-Koherent-Wingz--200227/43232455/"
+        }
+      ]
     },
     {
       "venue": "Quarters",
@@ -215,16 +234,42 @@
     {
       "venue": "Patterns",
       "url": "https://www.skiddle.com/whats-on/Brighton/Patterns-Brighton/",
-      "events": 0,
+      "events": 12,
       "error": "",
-      "sample": []
+      "sample": [
+        {
+          "title": "Brighton Sundae w/ Miche b2b Gary Johnson",
+          "date": "2027-09-05",
+          "time": "14:00",
+          "link": "https://www.skiddle.com/whats-on/Brighton/Patterns-Brighton/Brighton-Sundae-w-Miche-b2b-Gary-Johnson/43238117/"
+        },
+        {
+          "title": "Brighton Sundae 3rd Birthday Party w/ D-Novo, Mr Dan & Jazsta",
+          "date": "2027-07-04",
+          "time": "14:00",
+          "link": "https://www.skiddle.com/whats-on/Brighton/Patterns-Brighton/Brighton-Sundae-3rd-Birthday-Party-w-D-Novo-Mr-Dan--Jazsta/43238111/"
+        },
+        {
+          "title": "Brighton Sundae w/ Tina Edwards",
+          "date": "2027-06-06",
+          "time": "14:00",
+          "link": "https://www.skiddle.com/whats-on/Brighton/Patterns-Brighton/Brighton-Sundae-w-Tina-Edwards/43238107/"
+        }
+      ]
     },
     {
       "venue": "DUST",
       "url": "https://www.skiddle.com/whats-on/Brighton/Dust/",
-      "events": 0,
+      "events": 1,
       "error": "",
-      "sample": []
+      "sample": [
+        {
+          "title": "Martin Stephenson & The Daintees",
+          "date": "2027-04-17",
+          "time": "19:00",
+          "link": "https://www.skiddle.com/whats-on/Brighton/Dust/Martin-Stephenson--The-Daintees/42491694/"
+        }
+      ]
     },
     {
       "venue": "Komedia",
@@ -255,16 +300,54 @@
     {
       "venue": "The Forge Comedy Club",
       "url": "https://forgecomedyclub.com/",
-      "events": 0,
+      "events": 207,
       "error": "",
-      "sample": []
+      "sample": [
+        {
+          "title": "Forge Comedy Club New Years Eve Special",
+          "date": "2026-12-31",
+          "time": "20:00",
+          "link": "https://www.eventbrite.co.uk/e/forge-comedy-club-new-years-eve-special-tickets-1998456550339"
+        },
+        {
+          "title": "Forge Comedy Club New Years Eve Special",
+          "date": "2026-12-31",
+          "time": "20:00",
+          "link": "https://www.eventbrite.co.uk/e/forge-comedy-club-new-years-eve-special-tickets-1998456550339"
+        },
+        {
+          "title": "Forge Comedy Club New Years Eve Special",
+          "date": "2026-12-31",
+          "time": "",
+          "link": "https://www.eventbrite.co.uk/e/forge-comedy-club-new-years-eve-special-tickets-1998456550339"
+        }
+      ]
     },
     {
       "venue": "The Forge Comedy Club",
       "url": "https://forgecomedyclub.co.uk/",
-      "events": 0,
+      "events": 207,
       "error": "",
-      "sample": []
+      "sample": [
+        {
+          "title": "Forge Comedy Club New Years Eve Special",
+          "date": "2026-12-31",
+          "time": "20:00",
+          "link": "https://www.eventbrite.co.uk/e/forge-comedy-club-new-years-eve-special-tickets-1998456550339"
+        },
+        {
+          "title": "Forge Comedy Club New Years Eve Special",
+          "date": "2026-12-31",
+          "time": "20:00",
+          "link": "https://www.eventbrite.co.uk/e/forge-comedy-club-new-years-eve-special-tickets-1998456550339"
+        },
+        {
+          "title": "Forge Comedy Club New Years Eve Special",
+          "date": "2026-12-31",
+          "time": "",
+          "link": "https://www.eventbrite.co.uk/e/forge-comedy-club-new-years-eve-special-tickets-1998456550339"
+        }
+      ]
     },
     {
       "venue": "Theatre Royal Brighton",
@@ -321,9 +404,28 @@
     {
       "venue": "The Prince Albert",
       "url": "https://princealbertbrighton.co.uk/",
-      "events": 0,
+      "events": 10,
       "error": "",
-      "sample": []
+      "sample": [
+        {
+          "title": "TomHighBrightonHeadlineShow160127",
+          "date": "2027-01-16",
+          "time": "19:30",
+          "link": "https://tickets.openstage.live/boxOffice/TomHighTour/TomHighBrightonHeadlineShow160127"
+        },
+        {
+          "title": "TomHighBrightonHeadlineShow160127",
+          "date": "2027-01-16",
+          "time": "19:30",
+          "link": "https://tickets.openstage.live/boxOffice/TomHighTour/TomHighBrightonHeadlineShow160127"
+        },
+        {
+          "title": "TomHighBrightonHeadlineShow160127",
+          "date": "2027-01-16",
+          "time": "19:30",
+          "link": "https://tickets.openstage.live/boxOffice/TomHighTour/TomHighBrightonHeadlineShow160127"
+        }
+      ]
     },
     {
       "venue": "The Pipeline",
@@ -531,9 +633,16 @@
     {
       "venue": "The British Engineerium",
       "url": "https://www.skiddle.com/whats-on/Brighton/The-British-Engineerium/",
-      "events": 0,
+      "events": 1,
       "error": "",
-      "sample": []
+      "sample": [
+        {
+          "title": "Erol Alkan and Decius at Our friends electric",
+          "date": "2027-01-30",
+          "time": "16:30",
+          "link": "https://www.skiddle.com/whats-on/Brighton/The-British-Engineerium/Erol-Alkan-and-Decius-at-Our-friends-electric/43191692/"
+        }
+      ]
     },
     {
       "venue": "Brighton Beach",
@@ -664,6 +773,32 @@
           "link": "https://www.songkick.com/concerts/43403046-cage-the-elephant-at-alexandra-palace?utm_medium=organic&utm_source=microformat"
         }
       ]
+    },
+    {
+      "venue": "Alexandra Palace",
+      "url": "https://www.songkick.com/venues/1787-alexandra-palace/calendar",
+      "events": 15,
+      "error": "",
+      "sample": [
+        {
+          "title": "Bonobo",
+          "date": "2027-02-26",
+          "time": "18:30",
+          "link": "https://www.songkick.com/concerts/43398073-bonobo-at-alexandra-palace?utm_medium=organic&utm_source=microformat"
+        },
+        {
+          "title": "Bonobo",
+          "date": "2027-02-27",
+          "time": "18:30",
+          "link": "https://www.songkick.com/concerts/43414176-bonobo-at-alexandra-palace?utm_medium=organic&utm_source=microformat"
+        },
+        {
+          "title": "Cage the Elephant",
+          "date": "2027-03-01",
+          "time": "18:30",
+          "link": "https://www.songkick.com/concerts/43403046-cage-the-elephant-at-alexandra-palace?utm_medium=organic&utm_source=microformat"
+        }
+      ]
     }
   ],
   "events": [
@@ -677,7 +812,7 @@
       "finish_time": "",
       "category": "Club",
       "ticket_url": "https://www.skiddle.com/whats-on/Brighton/The-Volks-Nightclub/30-Years-of-Volks-The-Album-Launch-Party---Unglued-LevelaTrex/43256614/",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "2026-12-26-the-brunswick-closed-for-boxing-day",
@@ -926,7 +1061,7 @@
       "finish_time": "23:00",
       "category": "Comedy",
       "ticket_url": "https://www.eventbrite.co.uk/e/forge-comedy-club-new-years-eve-special-tickets-1998456550339",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2026-12-31-the-forge-comedy-club-forge-comedy-club-new-years-eve-special-2",
         "2026-12-31-the-forge-comedy-club-the-forge-comedy-club"
@@ -1017,7 +1152,7 @@
       "finish_time": "",
       "category": "Club",
       "ticket_url": "https://www.skiddle.com/whats-on/Brighton/The-Volks-Nightclub/Volks-NYE-2026-12-Hour-Rave-with-Fabio--Grooverider/43124924/",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "2026-12-31-a-l-p-h-a-b-e-t-nye-special-take-out-the-trash",
@@ -1219,7 +1354,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2027-01-02-the-forge-comedy-club-forge-comedy-club",
         "2027-01-02-the-forge-comedy-club-forge-comedy-club-2"
@@ -1745,7 +1880,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2027-01-08-the-forge-comedy-club-forge-comedy-club",
         "2027-01-08-the-forge-comedy-club-forge-comedy-club-2"
@@ -1797,7 +1932,7 @@
       "finish_time": "",
       "category": "Other",
       "ticket_url": "https://www.skiddle.com/whats-on/Brighton/The-Volks-Nightclub/Aftershock-Ed-Cox-Lukeattack-FRK/43365079/",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "2027-01-08-a-l-p-h-a-b-e-t-dilated-inc",
@@ -1931,7 +2066,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2027-01-09-the-forge-comedy-club-forge-comedy-club",
         "2027-01-09-the-forge-comedy-club-forge-comedy-club-2"
@@ -1983,7 +2118,7 @@
       "finish_time": "",
       "category": "Club",
       "ticket_url": "https://www.skiddle.com/whats-on/Brighton/The-Volks-Nightclub/ALPHA-CIRCUIT-PRESENTS-FULL-CIRCUIT---AC13-Atmos-Trimer-TJB/43352637/",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "2027-01-09-caroline-of-brunswick-battle-hymns-free",
@@ -2447,7 +2582,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2027-01-15-the-forge-comedy-club-forge-comedy-club",
         "2027-01-15-the-forge-comedy-club-forge-comedy-club-2"
@@ -2527,7 +2662,7 @@
       "finish_time": "",
       "category": "Club",
       "ticket_url": "https://www.skiddle.com/whats-on/Brighton/The-Volks-Nightclub/Novo-Speed---8hrs-of-Techno-Acid--Trance/43393503/",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "genre": "Techno & Trance",
       "genre_source": "title"
     },
@@ -2629,7 +2764,7 @@
       "finish_time": "22:00",
       "category": "Other",
       "ticket_url": "https://www.skiddle.com/whats-on/Brighton/The-Volks-Nightclub/Volks-presents-Krafty-Kuts/43376345/",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "2027-01-16-green-door-store-gds-16th-birthday-party-2",
@@ -2653,7 +2788,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2027-01-16-the-forge-comedy-club-forge-comedy-club",
         "2027-01-16-the-forge-comedy-club-forge-comedy-club-2"
@@ -2725,7 +2860,7 @@
       "finish_time": "",
       "category": "Other",
       "ticket_url": "https://www.skiddle.com/whats-on/Brighton/The-Volks-Nightclub/The-Cost-of-Raving-presents-Aphrodite/43367377/",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "2027-01-16-green-door-store-it-is-still-1985",
@@ -3219,7 +3354,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2027-01-22-the-forge-comedy-club-forge-comedy-club",
         "2027-01-22-the-forge-comedy-club-forge-comedy-club-2"
@@ -3283,7 +3418,7 @@
       "finish_time": "23:00",
       "category": "Club",
       "ticket_url": "https://www.loutpromotions.co.uk/events/c5b1c084-7d6a-4af6-ab95-c2f128eb200b?fbclid=IwY2xjawWI0mRleHRuA2FlbQIxMABwZG9mAWJyaWQRMDNkSnFWNmVFanVTQkhZQlBzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfOoFeC1q5ezk0KiIRHNQ_ELvg9uLWPe5zinwzVy8lVeCafBmAjsvlV_7tx-k_aem_hJS1hSwb5EhVlcPfIxSJuA",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "SOLD OUT"
     },
     {
@@ -3296,7 +3431,7 @@
       "finish_time": "",
       "category": "Music",
       "ticket_url": "https://www.skiddle.com/whats-on/Brighton/The-Volks-Nightclub/City-Wall-x-Saytek-Live/43184413/",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "2027-01-22-chalk-too-many-zooz",
@@ -3433,7 +3568,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2027-01-23-the-forge-comedy-club-forge-comedy-club",
         "2027-01-23-the-forge-comedy-club-forge-comedy-club-2"
@@ -3477,7 +3612,7 @@
       "finish_time": "",
       "category": "Other",
       "ticket_url": "https://www.skiddle.com/whats-on/Brighton/The-Volks-Nightclub/TMM-x-EASTSIDE-EUPHONICS-NEURO-GATHERING-PART-2-MW/43220001/",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "2027-01-23-a-l-p-h-a-b-e-t-oral-habit",
@@ -4231,7 +4366,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2027-01-29-the-forge-comedy-club-forge-comedy-club",
         "2027-01-29-the-forge-comedy-club-forge-comedy-club-2"
@@ -4398,7 +4533,7 @@
       "finish_time": "22:00",
       "category": "Club",
       "ticket_url": "https://www.skiddle.com/whats-on/Brighton/The-Volks-Nightclub/Metalheadz---Blue-Note-Session/43184892/",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "2027-01-30-the-british-engineerium-erol-alkan-and-decius-at-our-friends-electric",
@@ -4410,7 +4545,7 @@
       "finish_time": "23:30",
       "category": "Club",
       "ticket_url": "https://www.skiddle.com/whats-on/Brighton/The-British-Engineerium/Erol-Alkan-and-Decius-at-Our-friends-electric/43191692/",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "2027-01-30-brighton-dome-jos-gonzales",
@@ -4455,7 +4590,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2027-01-30-the-forge-comedy-club-forge-comedy-club",
         "2027-01-30-the-forge-comedy-club-forge-comedy-club-2"
@@ -4676,7 +4811,7 @@
       "finish_time": "20:00",
       "category": "Comedy",
       "ticket_url": "https://www.eventbrite.co.uk/e/the-noise-next-door-furnace-tickets-2005318561800",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2027-01-31-the-forge-comedy-club-the-forge-comedy-club",
         "2027-01-31-the-forge-comedy-club-the-noise-next-door-furnace-2"
@@ -5172,7 +5307,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2027-02-05-the-forge-comedy-club-forge-comedy-club",
         "2027-02-05-the-forge-comedy-club-forge-comedy-club-2"
@@ -5226,7 +5361,7 @@
       "finish_time": "04:00",
       "category": "Club",
       "ticket_url": "https://www.skiddle.com/whats-on/Brighton/Patterns-Brighton/CLUB-2010---xmas-2016-101226/43355129/",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "2027-02-05-quarters-20-years-of-symmetry-w-break",
@@ -5262,7 +5397,7 @@
       "finish_time": "",
       "category": "Other",
       "ticket_url": "https://www.skiddle.com/whats-on/Brighton/The-Volks-Nightclub/Donk-The-Beach-2-Lobsta-B/43389769/",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "2027-02-05-brighton-centre-harlem-eubank-vs-greg-outlaw",
@@ -5390,7 +5525,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2027-02-06-the-forge-comedy-club-forge-comedy-club",
         "2027-02-06-the-forge-comedy-club-forge-comedy-club-2"
@@ -5877,7 +6012,7 @@
       "finish_time": "22:30",
       "category": "Music",
       "ticket_url": "https://www.skiddle.com/whats-on/Brighton/Patterns-Brighton/Bexblu--Paul-Stephan-World-Tour---Brighton/43123648/",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "2027-02-11-the-forge-comedy-club-ray-o-leary-i-can-see-o-leary-now-the-ray-has-gone",
@@ -5889,7 +6024,7 @@
       "finish_time": "21:30",
       "category": "Comedy",
       "ticket_url": "https://www.eventbrite.co.uk/e/ray-oleary-i-can-see-oleary-now-the-ray-has-gone-tickets-2002383895133",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2027-02-11-the-forge-comedy-club-ray-o-leary-i-can-see-o-leary-now-the-ray-has-gone-2",
         "2027-02-11-the-forge-comedy-club-the-forge-comedy-club"
@@ -6145,7 +6280,7 @@
       "finish_time": "",
       "category": "Club",
       "ticket_url": "https://www.skiddle.com/whats-on/Brighton/The-Volks-Nightclub/Sub-Liminal-Recordings-DJ-Hazard--Riko-Dan-Tyke--Killa-P/43394561/",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "2027-02-12-a-l-p-h-a-b-e-t-dargz-w-mc-nory-nyc",
@@ -6274,7 +6409,7 @@
       "finish_time": "22:00",
       "category": "Club",
       "ticket_url": "https://www.skiddle.com/whats-on/Brighton/The-Volks-Nightclub/EOC--TVT-present-Decibels-by-Sea-FREESTYLERS--More/43163495/",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "2027-02-13-quarters-noah-gundersen",
@@ -6340,7 +6475,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2027-02-13-the-forge-comedy-club-forge-comedy-club",
         "2027-02-13-the-forge-comedy-club-forge-comedy-club-2"
@@ -6408,7 +6543,7 @@
       "finish_time": "",
       "category": "Music",
       "ticket_url": "https://www.skiddle.com/whats-on/Brighton/The-Volks-Nightclub/Gray-presents-Antisocial/43270412/",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "2027-02-13-a-l-p-h-a-b-e-t-the-virgin-vinyls",
@@ -6566,7 +6701,7 @@
       "finish_time": "21:15",
       "category": "Comedy",
       "ticket_url": "https://www.eventbrite.co.uk/e/forge-comedy-club-sunday-special-tickets-2006811793095",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2027-02-14-the-forge-comedy-club-forge-comedy-club-sunday-special-2",
         "2027-02-14-the-forge-comedy-club-the-forge-comedy-club"
@@ -6964,7 +7099,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2027-02-19-the-forge-comedy-club-forge-comedy-club",
         "2027-02-19-the-forge-comedy-club-forge-comedy-club-2"
@@ -7016,7 +7151,7 @@
       "finish_time": "",
       "category": "Music",
       "ticket_url": "https://www.skiddle.com/whats-on/Brighton/The-Volks-Nightclub/Sir-Spyro-Jaz-Imsky--Tux-present-The-Synergy-Tour/43276724/",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "2027-02-19-a-l-p-h-a-b-e-t-exploring-birdsong",
@@ -7106,7 +7241,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2027-02-20-the-forge-comedy-club-forge-comedy-club",
         "2027-02-20-the-forge-comedy-club-forge-comedy-club-2"
@@ -7146,7 +7281,7 @@
       "finish_time": "",
       "category": "Other",
       "ticket_url": "https://www.skiddle.com/whats-on/Brighton/The-Volks-Nightclub/Overview-Brighton-w-Latte-Klinical-Koherent-Wingz--200227/43232455/",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "2027-02-20-a-l-p-h-a-b-e-t-we-are-your-friends-02",
@@ -7624,7 +7759,7 @@
       "finish_time": "21:45",
       "category": "Comedy",
       "ticket_url": "https://www.eventbrite.co.uk/e/abi-clarke-just-tell-me-when-its-over-tickets-2002911500214",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2027-02-25-the-forge-comedy-club-abi-clarke-just-tell-me-when-it-s-over-2",
         "2027-02-25-the-forge-comedy-club-the-forge-comedy-club"
@@ -7706,7 +7841,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2027-02-26-the-forge-comedy-club-forge-comedy-club",
         "2027-02-26-the-forge-comedy-club-forge-comedy-club-2"
@@ -7905,7 +8040,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2027-02-27-the-forge-comedy-club-forge-comedy-club",
         "2027-02-27-the-forge-comedy-club-forge-comedy-club-2"
@@ -8120,7 +8255,7 @@
       "finish_time": "20:00",
       "category": "Comedy",
       "ticket_url": "https://www.eventbrite.co.uk/e/jeff-innocent-leaning-in-tickets-2001873996011",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2027-02-28-the-forge-comedy-club-jeff-innocent-leaning-in-2",
         "2027-02-28-the-forge-comedy-club-the-forge-comedy-club"
@@ -8375,7 +8510,7 @@
       "finish_time": "21:30",
       "category": "Comedy",
       "ticket_url": "https://www.eventbrite.co.uk/e/connor-burns-flow-tickets-2003210257806",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2027-03-04-the-forge-comedy-club-connor-burns-flow-2",
         "2027-03-04-the-forge-comedy-club-the-forge-comedy-club"
@@ -8466,7 +8601,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2027-03-05-the-forge-comedy-club-forge-comedy-club",
         "2027-03-05-the-forge-comedy-club-forge-comedy-club-2"
@@ -8580,7 +8715,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2027-03-06-the-forge-comedy-club-forge-comedy-club",
         "2027-03-06-the-forge-comedy-club-forge-comedy-club-2"
@@ -8949,7 +9084,7 @@
       "finish_time": "21:30",
       "category": "Comedy",
       "ticket_url": "https://www.eventbrite.co.uk/e/sean-mcloughlin-halfway-tickets-2001070260015",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2027-03-11-the-forge-comedy-club-sean-mcloughlin-halfway-2",
         "2027-03-11-the-forge-comedy-club-the-forge-comedy-club"
@@ -9053,7 +9188,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2027-03-12-the-forge-comedy-club-forge-comedy-club",
         "2027-03-12-the-forge-comedy-club-forge-comedy-club-2"
@@ -9218,7 +9353,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2027-03-13-the-forge-comedy-club-forge-comedy-club",
         "2027-03-13-the-forge-comedy-club-forge-comedy-club-2"
@@ -9417,7 +9552,7 @@
       "finish_time": "21:00",
       "category": "Comedy",
       "ticket_url": "https://www.eventbrite.co.uk/e/marcel-luconts-whine-list-tickets-2004381607344",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2027-03-14-the-forge-comedy-club-marcel-lucont-s-whine-list-2",
         "2027-03-14-the-forge-comedy-club-the-forge-comedy-club"
@@ -9655,7 +9790,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2027-03-19-the-forge-comedy-club-forge-comedy-club",
         "2027-03-19-the-forge-comedy-club-forge-comedy-club-2"
@@ -9812,7 +9947,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2027-03-20-the-forge-comedy-club-forge-comedy-club",
         "2027-03-20-the-forge-comedy-club-forge-comedy-club-2"
@@ -9966,7 +10101,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://www.eventbrite.co.uk/e/josh-jones-confessions-of-a-leggy-blonde-tickets-2003749345231",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2027-03-23-the-forge-comedy-club-josh-jones-confessions-of-a-leggy-blonde-2"
       ]
@@ -10039,6 +10174,18 @@
       "promoter": "JOY. Concerts"
     },
     {
+      "id": "2027-03-25-alexandra-palace-kingfishr",
+      "title": "Kingfishr",
+      "date": "2027-03-25",
+      "venue": "Alexandra Palace",
+      "source": "venue",
+      "time": "18:30",
+      "finish_time": "00:00",
+      "category": "Music",
+      "ticket_url": "https://www.songkick.com/concerts/43501637-kingfishr-at-alexandra-palace?utm_medium=organic&utm_source=microformat",
+      "last_seen": "2026-12-26"
+    },
+    {
       "id": "2027-03-25-komedia-comic-boom-comedy-club",
       "title": "Comic Boom Comedy Club",
       "date": "2027-03-25",
@@ -10060,7 +10207,7 @@
       "finish_time": "21:15",
       "category": "Comedy",
       "ticket_url": "https://www.eventbrite.co.uk/e/andrew-bird-on-edge-tickets-1984672561056",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2027-03-25-the-forge-comedy-club-andrew-bird-on-edge-2",
         "2027-03-25-the-forge-comedy-club-the-forge-comedy-club"
@@ -10133,6 +10280,19 @@
       "category": "Other",
       "ticket_url": "https://www.brunswickpub.co.uk/event-details/easter-bunny-girl-bring-baby-drag-bingo",
       "last_seen": "2026-12-26"
+    },
+    {
+      "id": "2027-03-26-alexandra-palace-kingfishr",
+      "title": "Kingfishr",
+      "date": "2027-03-26",
+      "venue": "Alexandra Palace",
+      "source": "venue",
+      "time": "18:30",
+      "finish_time": "00:00",
+      "category": "Music",
+      "ticket_url": "https://www.songkick.com/concerts/43516295-kingfishr-at-alexandra-palace?utm_medium=organic&utm_source=microformat",
+      "last_seen": "2026-12-26",
+      "spotify": "6c2qQFq3xfxFJndX6wSe4f"
     },
     {
       "id": "2027-03-26-komedia-back-in-time-tribute-to-the-80-s-with-murdoch-s-crazy-eyes",
@@ -10297,7 +10457,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2027-03-27-the-forge-comedy-club-forge-comedy-club",
         "2027-03-27-the-forge-comedy-club-forge-comedy-club-2"
@@ -10576,7 +10736,7 @@
       "finish_time": "21:15",
       "category": "Comedy",
       "ticket_url": "https://www.eventbrite.co.uk/e/barry-castagnola-the-last-of-the-barrys-tickets-2006113744212",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2027-04-01-the-forge-comedy-club-barry-castagnola-the-last-of-the-barrys-2",
         "2027-04-01-the-forge-comedy-club-the-forge-comedy-club"
@@ -10642,7 +10802,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2027-04-02-the-forge-comedy-club-forge-comedy-club",
         "2027-04-02-the-forge-comedy-club-forge-comedy-club-2"
@@ -10697,6 +10857,18 @@
       "last_seen": "2026-12-26"
     },
     {
+      "id": "2027-04-03-alexandra-palace-trivium",
+      "title": "Trivium",
+      "date": "2027-04-03",
+      "venue": "Alexandra Palace",
+      "source": "venue",
+      "time": "17:00",
+      "finish_time": "00:00",
+      "category": "Music",
+      "ticket_url": "https://www.songkick.com/concerts/43381501-trivium-at-alexandra-palace?utm_medium=organic&utm_source=microformat",
+      "last_seen": "2026-12-26"
+    },
+    {
       "id": "2027-04-03-concorde-2-stop-making-sense-live",
       "title": "Stop Making Sense Live",
       "date": "2027-04-03",
@@ -10718,7 +10890,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2027-04-03-the-forge-comedy-club-forge-comedy-club",
         "2027-04-03-the-forge-comedy-club-forge-comedy-club-2"
@@ -10861,7 +11033,7 @@
       "finish_time": "20:00",
       "category": "Comedy",
       "ticket_url": "https://www.eventbrite.co.uk/e/andrew-ryan-honest-capacity-tickets-1982966467083",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2027-04-04-the-forge-comedy-club-andrew-ryan-honest-capacity-2",
         "2027-04-04-the-forge-comedy-club-the-forge-comedy-club"
@@ -11163,7 +11335,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2027-04-09-the-forge-comedy-club-forge-comedy-club",
         "2027-04-09-the-forge-comedy-club-forge-comedy-club-2"
@@ -11265,7 +11437,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2027-04-10-the-forge-comedy-club-forge-comedy-club",
         "2027-04-10-the-forge-comedy-club-forge-comedy-club-2"
@@ -11443,7 +11615,7 @@
       "finish_time": "21:30",
       "category": "Comedy",
       "ticket_url": "https://www.eventbrite.co.uk/e/carl-hutchinson-fine-whine-tickets-1975741835014",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2027-04-15-the-forge-comedy-club-carl-hutchinson-fine-whine-2",
         "2027-04-15-the-forge-comedy-club-the-forge-comedy-club"
@@ -11509,7 +11681,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2027-04-16-the-forge-comedy-club-forge-comedy-club",
         "2027-04-16-the-forge-comedy-club-forge-comedy-club-2"
@@ -11591,7 +11763,7 @@
       "finish_time": "22:00",
       "category": "Club",
       "ticket_url": "https://www.skiddle.com/whats-on/Brighton/The-Volks-Nightclub/Hard-Hush/43371111/",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "2027-04-17-komedia-lovers-ii-friends-90s-00s-day-party",
@@ -11666,7 +11838,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2027-04-17-the-forge-comedy-club-forge-comedy-club",
         "2027-04-17-the-forge-comedy-club-forge-comedy-club-2"
@@ -11769,7 +11941,7 @@
       "finish_time": "21:30",
       "category": "Comedy",
       "ticket_url": "https://www.eventbrite.co.uk/e/matt-bragg-stand-up-comic-tickets-1986058834437",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2027-04-18-the-forge-comedy-club-matt-bragg-stand-up-comic",
         "2027-04-18-the-forge-comedy-club-the-forge-comedy-club"
@@ -11906,7 +12078,7 @@
       "finish_time": "21:15",
       "category": "Comedy",
       "ticket_url": "https://www.eventbrite.co.uk/e/tom-stade-rules-tickets-1991700020376",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2027-04-21-the-forge-comedy-club-the-forge-comedy-club",
         "2027-04-21-the-forge-comedy-club-tom-stade-rules-2"
@@ -12014,7 +12186,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2027-04-23-the-forge-comedy-club-forge-comedy-club",
         "2027-04-23-the-forge-comedy-club-forge-comedy-club-2"
@@ -12081,6 +12253,19 @@
       "last_seen": "2026-12-26"
     },
     {
+      "id": "2027-04-24-alexandra-palace-jordan-rakei",
+      "title": "Jordan Rakei",
+      "date": "2027-04-24",
+      "venue": "Alexandra Palace",
+      "source": "venue",
+      "time": "18:30",
+      "finish_time": "00:00",
+      "category": "Music",
+      "ticket_url": "https://www.songkick.com/concerts/43323704-jordan-rakei-at-alexandra-palace?utm_medium=organic&utm_source=microformat",
+      "last_seen": "2026-12-26",
+      "spotify": "24icoQNJSEWNu3XvqKBR68"
+    },
+    {
       "id": "2027-04-24-the-forge-comedy-club-the-forge-comedy-club",
       "title": "The Forge Comedy Club",
       "date": "2027-04-24",
@@ -12090,7 +12275,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2027-04-24-the-forge-comedy-club-forge-comedy-club",
         "2027-04-24-the-forge-comedy-club-forge-comedy-club-2"
@@ -12181,7 +12366,7 @@
       "finish_time": "20:00",
       "category": "Comedy",
       "ticket_url": "https://www.eventbrite.co.uk/e/the-noise-next-door-furnace-tickets-2005319389275",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2027-04-25-the-forge-comedy-club-the-forge-comedy-club",
         "2027-04-25-the-forge-comedy-club-the-noise-next-door-furnace-2"
@@ -12440,7 +12625,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2027-04-30-the-forge-comedy-club-forge-comedy-club",
         "2027-04-30-the-forge-comedy-club-forge-comedy-club-2"
@@ -12972,6 +13157,18 @@
       "venue_label": "Spoken Word"
     },
     {
+      "id": "2027-05-17-alexandra-palace-palace",
+      "title": "Palace",
+      "date": "2027-05-17",
+      "venue": "Alexandra Palace",
+      "source": "venue",
+      "time": "18:30",
+      "finish_time": "00:00",
+      "category": "Music",
+      "ticket_url": "https://www.songkick.com/concerts/43446376-palace-at-alexandra-palace?utm_medium=organic&utm_source=microformat",
+      "last_seen": "2026-12-26"
+    },
+    {
       "id": "2027-05-18-komedia-abigail-lappell",
       "title": "Abigail Lappell",
       "date": "2027-05-18",
@@ -13017,7 +13214,7 @@
       "finish_time": "21:30",
       "category": "Comedy",
       "ticket_url": "https://www.eventbrite.co.uk/e/tom-ward-post-millennium-tension-extra-show-tickets-2005535858741",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2027-05-19-the-forge-comedy-club-the-forge-comedy-club",
         "2027-05-19-the-forge-comedy-club-tom-ward-post-millennium-tension-extra-show-2"
@@ -13078,6 +13275,18 @@
       "last_seen": "2026-12-26"
     },
     {
+      "id": "2027-05-21-alexandra-palace-ralph-pelleymounter",
+      "title": "Ralph Pelleymounter",
+      "date": "2027-05-21",
+      "venue": "Alexandra Palace",
+      "source": "venue",
+      "time": "18:30",
+      "finish_time": "00:00",
+      "category": "Music",
+      "ticket_url": "https://www.songkick.com/concerts/43432400-ralph-pelleymounter-at-alexandra-palace?utm_medium=organic&utm_source=microformat",
+      "last_seen": "2026-12-26"
+    },
+    {
       "id": "2027-05-21-the-old-market-luke-kidgell",
       "title": "Luke Kidgell",
       "date": "2027-05-21",
@@ -13124,6 +13333,18 @@
       "finish_time": "",
       "category": "Comedy",
       "ticket_url": "https://komediabrighton.ticketsolve.com/shows/873662095/events/128680480",
+      "last_seen": "2026-12-26"
+    },
+    {
+      "id": "2027-05-22-alexandra-palace-weezer",
+      "title": "Weezer",
+      "date": "2027-05-22",
+      "venue": "Alexandra Palace",
+      "source": "venue",
+      "time": "18:30",
+      "finish_time": "00:00",
+      "category": "Music",
+      "ticket_url": "https://www.songkick.com/concerts/43352986-weezer-at-alexandra-palace?utm_medium=organic&utm_source=microformat",
       "last_seen": "2026-12-26"
     },
     {
@@ -13629,7 +13850,7 @@
       "finish_time": "",
       "category": "Club",
       "ticket_url": "https://www.skiddle.com/whats-on/Brighton/The-Volks-Nightclub/SunDayzed-2027-Brighton/43180638/",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "2027-06-12-komedia-king-awesome",
@@ -13829,6 +14050,19 @@
       "last_seen": "2026-12-26"
     },
     {
+      "id": "2027-07-02-alexandra-palace-hayley-williams",
+      "title": "Hayley Williams",
+      "date": "2027-07-02",
+      "venue": "Alexandra Palace",
+      "source": "venue",
+      "time": "18:30",
+      "finish_time": "00:00",
+      "category": "Music",
+      "ticket_url": "https://www.songkick.com/concerts/43393680-hayley-williams-at-alexandra-palace?utm_medium=organic&utm_source=microformat",
+      "last_seen": "2026-12-26",
+      "spotify": "6Rx1JKzBrSzoKQtmbVmBnM"
+    },
+    {
       "id": "2027-02-07-komedia-komedia-comedy-club",
       "title": "Komedia Comedy Club",
       "date": "2027-07-02",
@@ -13839,6 +14073,19 @@
       "category": "Comedy",
       "ticket_url": "https://komediabrighton.ticketsolve.com/shows/873622740/events/128665285",
       "last_seen": "2026-12-26"
+    },
+    {
+      "id": "2027-07-03-alexandra-palace-hayley-williams",
+      "title": "Hayley Williams",
+      "date": "2027-07-03",
+      "venue": "Alexandra Palace",
+      "source": "venue",
+      "time": "18:30",
+      "finish_time": "00:00",
+      "category": "Music",
+      "ticket_url": "https://www.songkick.com/concerts/43397846-hayley-williams-at-alexandra-palace?utm_medium=organic&utm_source=microformat",
+      "last_seen": "2026-12-26",
+      "spotify": "6Rx1JKzBrSzoKQtmbVmBnM"
     },
     {
       "id": "2027-03-07-komedia-komedia-comedy-club",
@@ -13961,6 +14208,18 @@
       "finish_time": "",
       "category": "Comedy",
       "ticket_url": "https://jill-edwards.co.uk/courses-workshops/intensive-comedy-courses/",
+      "last_seen": "2026-12-26"
+    },
+    {
+      "id": "2027-07-16-alexandra-palace-crowded-house",
+      "title": "Crowded House",
+      "date": "2027-07-16",
+      "venue": "Alexandra Palace",
+      "source": "venue",
+      "time": "17:00",
+      "finish_time": "00:00",
+      "category": "Music",
+      "ticket_url": "https://www.songkick.com/concerts/43559582-crowded-house-at-alexandra-palace?utm_medium=organic&utm_source=microformat",
       "last_seen": "2026-12-26"
     },
     {
@@ -14655,7 +14914,7 @@
       "finish_time": "21:15",
       "category": "Comedy",
       "ticket_url": "https://www.eventbrite.co.uk/e/joey-page-all-i-wanna-do-is-just-have-a-good-time-tickets-2003461835281",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_ids": [
         "2027-09-29-the-forge-comedy-club-joey-page-all-i-wanna-do-is-just-have-a-good-time-2",
         "2027-09-29-the-forge-comedy-club-the-forge-comedy-club"
@@ -14677,7 +14936,7 @@
   "discovery_report": {
     "calendars_loaded": 10,
     "calendars": 10,
-    "events_found": 691,
+    "events_found": 684,
     "rivalcults_unknown_venues": []
   }
 }

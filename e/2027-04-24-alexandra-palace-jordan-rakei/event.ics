@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-24-alexandra-palace-jordan-rakei@brightonweekend.co.uk
+DTSTAMP:20270424T000000Z
+DTSTART:20270424T173000Z
+DTEND:20270424T230000Z
+SUMMARY:Jordan Rakei
+LOCATION:Alexandra Palace\, London
+DESCRIPTION:Tickets: https://www.songkick.com/concerts/43323704-jordan-rake
+ i-at-alexandra-palace?utm_medium=organic&utm_source=microformat\nMore: htt
+ ps://brightonweekend.co.uk/e/2027-04-24-alexandra-palace-jordan-rakei/
+URL:https://brightonweekend.co.uk/e/2027-04-24-alexandra-palace-jordan-rake
+ i/
+END:VEVENT
+END:VCALENDAR

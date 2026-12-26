@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-05-21-alexandra-palace-ralph-pelleymounter@brightonweekend.co.uk
+DTSTAMP:20270521T000000Z
+DTSTART:20270521T173000Z
+DTEND:20270521T230000Z
+SUMMARY:Ralph Pelleymounter
+LOCATION:Alexandra Palace\, London
+DESCRIPTION:Tickets: https://www.songkick.com/concerts/43432400-ralph-pelle
+ ymounter-at-alexandra-palace?utm_medium=organic&utm_source=microformat\nMo
+ re: https://brightonweekend.co.uk/e/2027-05-21-alexandra-palace-ralph-pell
+ eymounter/
+URL:https://brightonweekend.co.uk/e/2027-05-21-alexandra-palace-ralph-pelle
+ ymounter/
+END:VEVENT
+END:VCALENDAR
