@@ -2586,6 +2586,71 @@
   "checked": "2026-12-12",
   "v": 4
  },
+ "cage the elephant": {
+  "mbid": "b41b38d4-ef3e-4f37-8c75-cfe9af999696",
+  "name": "Cage the Elephant",
+  "genres": [
+   {
+    "name": "acoustic rock",
+    "count": 1
+   },
+   {
+    "name": "alternative rock",
+    "count": 12
+   },
+   {
+    "name": "garage rock",
+    "count": 7
+   },
+   {
+    "name": "garage rock revival",
+    "count": 2
+   },
+   {
+    "name": "indie rock",
+    "count": 9
+   },
+   {
+    "name": "neo-psychedelia",
+    "count": 1
+   },
+   {
+    "name": "pop",
+    "count": 1
+   },
+   {
+    "name": "post-punk revival",
+    "count": 1
+   },
+   {
+    "name": "psychedelic rock",
+    "count": 1
+   },
+   {
+    "name": "punk",
+    "count": 1
+   },
+   {
+    "name": "punk blues",
+    "count": 2
+   },
+   {
+    "name": "punk rock",
+    "count": 3
+   },
+   {
+    "name": "rock",
+    "count": 2
+   }
+  ],
+  "spotify": "26T3LtbuGT1Fu9m0eRq5X3",
+  "wikidata": "Q68061",
+  "bucket": "Indie & Rock",
+  "reason": "tagged",
+  "act": "Cage the Elephant",
+  "checked": "2026-12-26",
+  "v": 4
+ },
  "caleb caudle": {
   "mbid": "b550c259-b545-43f1-b1a0-f2f8d121332a",
   "name": "Caleb Caudle",

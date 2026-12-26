@@ -255,54 +255,16 @@
     {
       "venue": "The Forge Comedy Club",
       "url": "https://forgecomedyclub.com/",
-      "events": 207,
+      "events": 0,
       "error": "",
-      "sample": [
-        {
-          "title": "Forge Comedy Club New Years Eve Special",
-          "date": "2026-12-31",
-          "time": "20:00",
-          "link": "https://www.eventbrite.co.uk/e/forge-comedy-club-new-years-eve-special-tickets-1998456550339"
-        },
-        {
-          "title": "Forge Comedy Club New Years Eve Special",
-          "date": "2026-12-31",
-          "time": "20:00",
-          "link": "https://www.eventbrite.co.uk/e/forge-comedy-club-new-years-eve-special-tickets-1998456550339"
-        },
-        {
-          "title": "Forge Comedy Club New Years Eve Special",
-          "date": "2026-12-31",
-          "time": "",
-          "link": "https://www.eventbrite.co.uk/e/forge-comedy-club-new-years-eve-special-tickets-1998456550339"
-        }
-      ]
+      "sample": []
     },
     {
       "venue": "The Forge Comedy Club",
       "url": "https://forgecomedyclub.co.uk/",
-      "events": 207,
+      "events": 0,
       "error": "",
-      "sample": [
-        {
-          "title": "Forge Comedy Club New Years Eve Special",
-          "date": "2026-12-31",
-          "time": "20:00",
-          "link": "https://www.eventbrite.co.uk/e/forge-comedy-club-new-years-eve-special-tickets-1998456550339"
-        },
-        {
-          "title": "Forge Comedy Club New Years Eve Special",
-          "date": "2026-12-31",
-          "time": "20:00",
-          "link": "https://www.eventbrite.co.uk/e/forge-comedy-club-new-years-eve-special-tickets-1998456550339"
-        },
-        {
-          "title": "Forge Comedy Club New Years Eve Special",
-          "date": "2026-12-31",
-          "time": "",
-          "link": "https://www.eventbrite.co.uk/e/forge-comedy-club-new-years-eve-special-tickets-1998456550339"
-        }
-      ]
+      "sample": []
     },
     {
       "venue": "Theatre Royal Brighton",
@@ -359,28 +321,9 @@
     {
       "venue": "The Prince Albert",
       "url": "https://princealbertbrighton.co.uk/",
-      "events": 10,
+      "events": 0,
       "error": "",
-      "sample": [
-        {
-          "title": "TomHighBrightonHeadlineShow160127",
-          "date": "2027-01-16",
-          "time": "19:30",
-          "link": "https://tickets.openstage.live/boxOffice/TomHighTour/TomHighBrightonHeadlineShow160127"
-        },
-        {
-          "title": "TomHighBrightonHeadlineShow160127",
-          "date": "2027-01-16",
-          "time": "19:30",
-          "link": "https://tickets.openstage.live/boxOffice/TomHighTour/TomHighBrightonHeadlineShow160127"
-        },
-        {
-          "title": "TomHighBrightonHeadlineShow160127",
-          "date": "2027-01-16",
-          "time": "19:30",
-          "link": "https://tickets.openstage.live/boxOffice/TomHighTour/TomHighBrightonHeadlineShow160127"
-        }
-      ]
+      "sample": []
     },
     {
       "venue": "The Pipeline",
@@ -983,7 +926,7 @@
       "finish_time": "23:00",
       "category": "Comedy",
       "ticket_url": "https://www.eventbrite.co.uk/e/forge-comedy-club-new-years-eve-special-tickets-1998456550339",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2026-12-31-the-forge-comedy-club-forge-comedy-club-new-years-eve-special-2",
         "2026-12-31-the-forge-comedy-club-the-forge-comedy-club"
@@ -1276,7 +1219,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2027-01-02-the-forge-comedy-club-forge-comedy-club",
         "2027-01-02-the-forge-comedy-club-forge-comedy-club-2"
@@ -1802,7 +1745,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2027-01-08-the-forge-comedy-club-forge-comedy-club",
         "2027-01-08-the-forge-comedy-club-forge-comedy-club-2"
@@ -1988,7 +1931,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2027-01-09-the-forge-comedy-club-forge-comedy-club",
         "2027-01-09-the-forge-comedy-club-forge-comedy-club-2"
@@ -2504,7 +2447,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2027-01-15-the-forge-comedy-club-forge-comedy-club",
         "2027-01-15-the-forge-comedy-club-forge-comedy-club-2"
@@ -2710,7 +2653,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2027-01-16-the-forge-comedy-club-forge-comedy-club",
         "2027-01-16-the-forge-comedy-club-forge-comedy-club-2"
@@ -3276,7 +3219,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2027-01-22-the-forge-comedy-club-forge-comedy-club",
         "2027-01-22-the-forge-comedy-club-forge-comedy-club-2"
@@ -3340,7 +3283,7 @@
       "finish_time": "23:00",
       "category": "Club",
       "ticket_url": "https://www.loutpromotions.co.uk/events/c5b1c084-7d6a-4af6-ab95-c2f128eb200b?fbclid=IwY2xjawWI0mRleHRuA2FlbQIxMABwZG9mAWJyaWQRMDNkSnFWNmVFanVTQkhZQlBzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfOoFeC1q5ezk0KiIRHNQ_ELvg9uLWPe5zinwzVy8lVeCafBmAjsvlV_7tx-k_aem_hJS1hSwb5EhVlcPfIxSJuA",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "status": "SOLD OUT"
     },
     {
@@ -3490,7 +3433,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2027-01-23-the-forge-comedy-club-forge-comedy-club",
         "2027-01-23-the-forge-comedy-club-forge-comedy-club-2"
@@ -4288,7 +4231,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2027-01-29-the-forge-comedy-club-forge-comedy-club",
         "2027-01-29-the-forge-comedy-club-forge-comedy-club-2"
@@ -4512,7 +4455,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2027-01-30-the-forge-comedy-club-forge-comedy-club",
         "2027-01-30-the-forge-comedy-club-forge-comedy-club-2"
@@ -4733,7 +4676,7 @@
       "finish_time": "20:00",
       "category": "Comedy",
       "ticket_url": "https://www.eventbrite.co.uk/e/the-noise-next-door-furnace-tickets-2005318561800",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2027-01-31-the-forge-comedy-club-the-forge-comedy-club",
         "2027-01-31-the-forge-comedy-club-the-noise-next-door-furnace-2"
@@ -5229,7 +5172,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2027-02-05-the-forge-comedy-club-forge-comedy-club",
         "2027-02-05-the-forge-comedy-club-forge-comedy-club-2"
@@ -5447,7 +5390,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2027-02-06-the-forge-comedy-club-forge-comedy-club",
         "2027-02-06-the-forge-comedy-club-forge-comedy-club-2"
@@ -5946,7 +5889,7 @@
       "finish_time": "21:30",
       "category": "Comedy",
       "ticket_url": "https://www.eventbrite.co.uk/e/ray-oleary-i-can-see-oleary-now-the-ray-has-gone-tickets-2002383895133",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2027-02-11-the-forge-comedy-club-ray-o-leary-i-can-see-o-leary-now-the-ray-has-gone-2",
         "2027-02-11-the-forge-comedy-club-the-forge-comedy-club"
@@ -6397,7 +6340,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2027-02-13-the-forge-comedy-club-forge-comedy-club",
         "2027-02-13-the-forge-comedy-club-forge-comedy-club-2"
@@ -6623,7 +6566,7 @@
       "finish_time": "21:15",
       "category": "Comedy",
       "ticket_url": "https://www.eventbrite.co.uk/e/forge-comedy-club-sunday-special-tickets-2006811793095",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2027-02-14-the-forge-comedy-club-forge-comedy-club-sunday-special-2",
         "2027-02-14-the-forge-comedy-club-the-forge-comedy-club"
@@ -7021,7 +6964,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2027-02-19-the-forge-comedy-club-forge-comedy-club",
         "2027-02-19-the-forge-comedy-club-forge-comedy-club-2"
@@ -7163,7 +7106,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2027-02-20-the-forge-comedy-club-forge-comedy-club",
         "2027-02-20-the-forge-comedy-club-forge-comedy-club-2"
@@ -7681,7 +7624,7 @@
       "finish_time": "21:45",
       "category": "Comedy",
       "ticket_url": "https://www.eventbrite.co.uk/e/abi-clarke-just-tell-me-when-its-over-tickets-2002911500214",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2027-02-25-the-forge-comedy-club-abi-clarke-just-tell-me-when-it-s-over-2",
         "2027-02-25-the-forge-comedy-club-the-forge-comedy-club"
@@ -7763,7 +7706,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2027-02-26-the-forge-comedy-club-forge-comedy-club",
         "2027-02-26-the-forge-comedy-club-forge-comedy-club-2"
@@ -7962,7 +7905,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2027-02-27-the-forge-comedy-club-forge-comedy-club",
         "2027-02-27-the-forge-comedy-club-forge-comedy-club-2"
@@ -8177,7 +8120,7 @@
       "finish_time": "20:00",
       "category": "Comedy",
       "ticket_url": "https://www.eventbrite.co.uk/e/jeff-innocent-leaning-in-tickets-2001873996011",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2027-02-28-the-forge-comedy-club-jeff-innocent-leaning-in-2",
         "2027-02-28-the-forge-comedy-club-the-forge-comedy-club"
@@ -8293,7 +8236,10 @@
       "finish_time": "00:00",
       "category": "Music",
       "ticket_url": "https://www.songkick.com/concerts/43403046-cage-the-elephant-at-alexandra-palace?utm_medium=organic&utm_source=microformat",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-26",
+      "spotify": "26T3LtbuGT1Fu9m0eRq5X3",
+      "genre": "Indie & Rock",
+      "genre_source": "musicbrainz:b41b38d4-ef3e-4f37-8c75-cfe9af999696"
     },
     {
       "id": "2027-03-02-komedia-bring-your-own-baby-comedy-brighton",
@@ -8429,7 +8375,7 @@
       "finish_time": "21:30",
       "category": "Comedy",
       "ticket_url": "https://www.eventbrite.co.uk/e/connor-burns-flow-tickets-2003210257806",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2027-03-04-the-forge-comedy-club-connor-burns-flow-2",
         "2027-03-04-the-forge-comedy-club-the-forge-comedy-club"
@@ -8520,7 +8466,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2027-03-05-the-forge-comedy-club-forge-comedy-club",
         "2027-03-05-the-forge-comedy-club-forge-comedy-club-2"
@@ -8634,7 +8580,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2027-03-06-the-forge-comedy-club-forge-comedy-club",
         "2027-03-06-the-forge-comedy-club-forge-comedy-club-2"
@@ -9003,7 +8949,7 @@
       "finish_time": "21:30",
       "category": "Comedy",
       "ticket_url": "https://www.eventbrite.co.uk/e/sean-mcloughlin-halfway-tickets-2001070260015",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2027-03-11-the-forge-comedy-club-sean-mcloughlin-halfway-2",
         "2027-03-11-the-forge-comedy-club-the-forge-comedy-club"
@@ -9107,7 +9053,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2027-03-12-the-forge-comedy-club-forge-comedy-club",
         "2027-03-12-the-forge-comedy-club-forge-comedy-club-2"
@@ -9272,7 +9218,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2027-03-13-the-forge-comedy-club-forge-comedy-club",
         "2027-03-13-the-forge-comedy-club-forge-comedy-club-2"
@@ -9471,7 +9417,7 @@
       "finish_time": "21:00",
       "category": "Comedy",
       "ticket_url": "https://www.eventbrite.co.uk/e/marcel-luconts-whine-list-tickets-2004381607344",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2027-03-14-the-forge-comedy-club-marcel-lucont-s-whine-list-2",
         "2027-03-14-the-forge-comedy-club-the-forge-comedy-club"
@@ -9709,7 +9655,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2027-03-19-the-forge-comedy-club-forge-comedy-club",
         "2027-03-19-the-forge-comedy-club-forge-comedy-club-2"
@@ -9866,7 +9812,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2027-03-20-the-forge-comedy-club-forge-comedy-club",
         "2027-03-20-the-forge-comedy-club-forge-comedy-club-2"
@@ -10020,7 +9966,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://www.eventbrite.co.uk/e/josh-jones-confessions-of-a-leggy-blonde-tickets-2003749345231",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2027-03-23-the-forge-comedy-club-josh-jones-confessions-of-a-leggy-blonde-2"
       ]
@@ -10114,7 +10060,7 @@
       "finish_time": "21:15",
       "category": "Comedy",
       "ticket_url": "https://www.eventbrite.co.uk/e/andrew-bird-on-edge-tickets-1984672561056",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2027-03-25-the-forge-comedy-club-andrew-bird-on-edge-2",
         "2027-03-25-the-forge-comedy-club-the-forge-comedy-club"
@@ -10351,7 +10297,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2027-03-27-the-forge-comedy-club-forge-comedy-club",
         "2027-03-27-the-forge-comedy-club-forge-comedy-club-2"
@@ -10630,7 +10576,7 @@
       "finish_time": "21:15",
       "category": "Comedy",
       "ticket_url": "https://www.eventbrite.co.uk/e/barry-castagnola-the-last-of-the-barrys-tickets-2006113744212",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2027-04-01-the-forge-comedy-club-barry-castagnola-the-last-of-the-barrys-2",
         "2027-04-01-the-forge-comedy-club-the-forge-comedy-club"
@@ -10696,7 +10642,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2027-04-02-the-forge-comedy-club-forge-comedy-club",
         "2027-04-02-the-forge-comedy-club-forge-comedy-club-2"
@@ -10772,7 +10718,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2027-04-03-the-forge-comedy-club-forge-comedy-club",
         "2027-04-03-the-forge-comedy-club-forge-comedy-club-2"
@@ -10915,7 +10861,7 @@
       "finish_time": "20:00",
       "category": "Comedy",
       "ticket_url": "https://www.eventbrite.co.uk/e/andrew-ryan-honest-capacity-tickets-1982966467083",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2027-04-04-the-forge-comedy-club-andrew-ryan-honest-capacity-2",
         "2027-04-04-the-forge-comedy-club-the-forge-comedy-club"
@@ -11217,7 +11163,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2027-04-09-the-forge-comedy-club-forge-comedy-club",
         "2027-04-09-the-forge-comedy-club-forge-comedy-club-2"
@@ -11319,7 +11265,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2027-04-10-the-forge-comedy-club-forge-comedy-club",
         "2027-04-10-the-forge-comedy-club-forge-comedy-club-2"
@@ -11497,7 +11443,7 @@
       "finish_time": "21:30",
       "category": "Comedy",
       "ticket_url": "https://www.eventbrite.co.uk/e/carl-hutchinson-fine-whine-tickets-1975741835014",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2027-04-15-the-forge-comedy-club-carl-hutchinson-fine-whine-2",
         "2027-04-15-the-forge-comedy-club-the-forge-comedy-club"
@@ -11563,7 +11509,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2027-04-16-the-forge-comedy-club-forge-comedy-club",
         "2027-04-16-the-forge-comedy-club-forge-comedy-club-2"
@@ -11720,7 +11666,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2027-04-17-the-forge-comedy-club-forge-comedy-club",
         "2027-04-17-the-forge-comedy-club-forge-comedy-club-2"
@@ -11823,7 +11769,7 @@
       "finish_time": "21:30",
       "category": "Comedy",
       "ticket_url": "https://www.eventbrite.co.uk/e/matt-bragg-stand-up-comic-tickets-1986058834437",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2027-04-18-the-forge-comedy-club-matt-bragg-stand-up-comic",
         "2027-04-18-the-forge-comedy-club-the-forge-comedy-club"
@@ -11960,7 +11906,7 @@
       "finish_time": "21:15",
       "category": "Comedy",
       "ticket_url": "https://www.eventbrite.co.uk/e/tom-stade-rules-tickets-1991700020376",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2027-04-21-the-forge-comedy-club-the-forge-comedy-club",
         "2027-04-21-the-forge-comedy-club-tom-stade-rules-2"
@@ -12068,7 +12014,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2027-04-23-the-forge-comedy-club-forge-comedy-club",
         "2027-04-23-the-forge-comedy-club-forge-comedy-club-2"
@@ -12144,7 +12090,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2027-04-24-the-forge-comedy-club-forge-comedy-club",
         "2027-04-24-the-forge-comedy-club-forge-comedy-club-2"
@@ -12235,7 +12181,7 @@
       "finish_time": "20:00",
       "category": "Comedy",
       "ticket_url": "https://www.eventbrite.co.uk/e/the-noise-next-door-furnace-tickets-2005319389275",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2027-04-25-the-forge-comedy-club-the-forge-comedy-club",
         "2027-04-25-the-forge-comedy-club-the-noise-next-door-furnace-2"
@@ -12494,7 +12440,7 @@
       "finish_time": "22:00",
       "category": "Comedy",
       "ticket_url": "https://forgecomedyclub.co.uk/",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2027-04-30-the-forge-comedy-club-forge-comedy-club",
         "2027-04-30-the-forge-comedy-club-forge-comedy-club-2"
@@ -13071,7 +13017,7 @@
       "finish_time": "21:30",
       "category": "Comedy",
       "ticket_url": "https://www.eventbrite.co.uk/e/tom-ward-post-millennium-tension-extra-show-tickets-2005535858741",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2027-05-19-the-forge-comedy-club-the-forge-comedy-club",
         "2027-05-19-the-forge-comedy-club-tom-ward-post-millennium-tension-extra-show-2"
@@ -14709,7 +14655,7 @@
       "finish_time": "21:15",
       "category": "Comedy",
       "ticket_url": "https://www.eventbrite.co.uk/e/joey-page-all-i-wanna-do-is-just-have-a-good-time-tickets-2003461835281",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
       "also_ids": [
         "2027-09-29-the-forge-comedy-club-joey-page-all-i-wanna-do-is-just-have-a-good-time-2",
         "2027-09-29-the-forge-comedy-club-the-forge-comedy-club"
