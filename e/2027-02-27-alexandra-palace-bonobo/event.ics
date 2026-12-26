@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-27-alexandra-palace-bonobo@brightonweekend.co.uk
+DTSTAMP:20270227T000000Z
+DTSTART:20270227T183000Z
+DTEND:20270228T000000Z
+SUMMARY:Bonobo
+LOCATION:Alexandra Palace\, London
+DESCRIPTION:Tickets: https://www.songkick.com/concerts/43414176-bonobo-at-a
+ lexandra-palace?utm_medium=organic&utm_source=microformat\nMore: https://b
+ rightonweekend.co.uk/e/2027-02-27-alexandra-palace-bonobo/
+URL:https://brightonweekend.co.uk/e/2027-02-27-alexandra-palace-bonobo/
+END:VEVENT
+END:VCALENDAR

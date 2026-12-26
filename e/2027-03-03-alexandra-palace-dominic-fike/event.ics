@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-03-alexandra-palace-dominic-fike@brightonweekend.co.uk
+DTSTAMP:20270303T000000Z
+DTSTART:20270303T183000Z
+DTEND:20270304T000000Z
+SUMMARY:Dominic Fike
+LOCATION:Alexandra Palace\, London
+DESCRIPTION:Tickets: https://www.songkick.com/concerts/43473312-dominic-fik
+ e-at-alexandra-palace?utm_medium=organic&utm_source=microformat\nMore: htt
+ ps://brightonweekend.co.uk/e/2027-03-03-alexandra-palace-dominic-fike/
+URL:https://brightonweekend.co.uk/e/2027-03-03-alexandra-palace-dominic-fik
+ e/
+END:VEVENT
+END:VCALENDAR

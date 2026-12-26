@@ -4655,6 +4655,32 @@
   "checked": "2026-12-07",
   "v": 4
  },
+ "dominic fike": {
+  "mbid": "e337c918-098f-418e-97a2-81dc224b1bf9",
+  "name": "Dominic Fike",
+  "genres": [
+   {
+    "name": "alternative pop",
+    "count": 1
+   }
+  ],
+  "spotify": "6USv9qhCn6zfxlBQIYJ9qs",
+  "wikidata": "Q61906153",
+  "wd_genres": [
+   "alternative hip-hop",
+   "alternative rock",
+   "indie pop",
+   "indie rock",
+   "pop rock",
+   "rap rock",
+   "rock music"
+  ],
+  "bucket": null,
+  "reason": "genres unclear",
+  "act": "Dominic Fike",
+  "checked": "2026-12-26",
+  "v": 4
+ },
  "dominik diamond sings the video games": {
   "bucket": null,
   "reason": "not in MusicBrainz",
