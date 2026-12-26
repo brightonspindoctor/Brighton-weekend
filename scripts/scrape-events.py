@@ -566,6 +566,10 @@ async def scrape_source(browser,source):
     if source.get('ticketsolve'):await asyncio.to_thread(apply_ticketsolve,events,source)  # a plain request: off the event loop
     # A source can state its authoritative event category when the act's name
     # would otherwise be misclassified (e.g. Two Door Cinema Club).
+    # "music_only": keep gigs only (Alexandra Palace); drop what its own wording
+    # files as something else, before the source's category is applied.
+    if source.get('music_only'):
+        events=[e for e in events if e.get('category') in ('Music','Club','Other')]
     if source.get('category'):
         for event in events:event['category']=source['category']
     return events,None

@@ -90,6 +90,7 @@ def event_url(e: dict) -> str:
 # Venues outside Brighton, or in Hove: how pages name the place, and the town
 # for schema.org. Everything else is "Brighton" / Brighton and Hove.
 VENUE_PLACE = {'Glyndebourne': ('near Lewes', 'Lewes'),
+               'Alexandra Palace': ('London', 'London'),
                'The British Engineerium': ('Hove', 'Brighton and Hove')}
 
 
