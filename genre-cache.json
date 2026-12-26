@@ -8212,6 +8212,17 @@
   "checked": "2026-10-11",
   "v": 2
  },
+ "interplanetary criminal": {
+  "mbid": "02ebebd7-120e-4341-ac89-90e666d49c9e",
+  "name": "Interplanetary Criminal",
+  "genres": [],
+  "spotify": "6uJ51uV5rYzu1MJkC4CceI",
+  "bucket": null,
+  "reason": "no genre tags",
+  "act": "Interplanetary Criminal",
+  "checked": "2026-12-26",
+  "v": 4
+ },
  "interpol": {
   "bucket": null,
   "reason": "3 artists share this name",
@@ -12358,13 +12369,6 @@
   "act": "P-rallel",
   "checked": "2026-10-06"
  },
- "palace": {
-  "bucket": null,
-  "reason": "11 artists share this name",
-  "act": "Palace",
-  "checked": "2026-12-26",
-  "v": 4
- },
  "palaye royale": {
   "mbid": "669b08a0-2144-4800-a446-1522cfef228c",
   "name": "Palaye Royale",
@@ -13116,6 +13120,16 @@
   "reason": "no genre tags",
   "act": "Radie Peat",
   "checked": "2026-11-24",
+  "v": 4
+ },
+ "ralph pelleymounter": {
+  "mbid": "264f2a6a-67da-4c63-bbcd-8e90b2be610d",
+  "name": "Ralph Pelleymounter",
+  "genres": [],
+  "bucket": null,
+  "reason": "no genre tags",
+  "act": "Ralph Pelleymounter",
+  "checked": "2026-12-26",
   "v": 4
  },
  "rapscallion and chums": {
@@ -18219,6 +18233,39 @@
   "checked": "2026-11-12",
   "v": 4
  },
+ "trivium": {
+  "mbid": "1f5ff245-2837-4d4a-a609-e93e544478c3",
+  "name": "Trivium",
+  "genres": [
+   {
+    "name": "heavy metal",
+    "count": 2
+   },
+   {
+    "name": "melodic metalcore",
+    "count": 2
+   },
+   {
+    "name": "metalcore",
+    "count": 11
+   },
+   {
+    "name": "progressive metal",
+    "count": 2
+   },
+   {
+    "name": "thrash metal",
+    "count": 5
+   }
+  ],
+  "spotify": "278ZYwGhdK6QTzE3MFePnP",
+  "wikidata": "Q390684",
+  "bucket": "Punk & Metal",
+  "reason": "tagged",
+  "act": "Trivium",
+  "checked": "2026-12-26",
+  "v": 4
+ },
  "tropical f ck storm": {
   "bucket": null,
   "reason": "not in MusicBrainz",
@@ -18966,6 +19013,67 @@
   "reason": "not in MusicBrainz",
   "act": "Weekend Project Brewing Co. Tap Takeover Weekend",
   "checked": "2026-11-21",
+  "v": 4
+ },
+ "weezer": {
+  "mbid": "6fe07aa5-fec0-4eca-a456-f29bff451b04",
+  "name": "Weezer",
+  "genres": [
+   {
+    "name": "alternative pop",
+    "count": 4
+   },
+   {
+    "name": "alternative rock",
+    "count": 31
+   },
+   {
+    "name": "emo",
+    "count": 2
+   },
+   {
+    "name": "garage rock",
+    "count": 1
+   },
+   {
+    "name": "geek rock",
+    "count": 9
+   },
+   {
+    "name": "indie rock",
+    "count": 2
+   },
+   {
+    "name": "mainstream rock",
+    "count": 1
+   },
+   {
+    "name": "pop",
+    "count": 1
+   },
+   {
+    "name": "pop punk",
+    "count": 2
+   },
+   {
+    "name": "pop rock",
+    "count": 10
+   },
+   {
+    "name": "power pop",
+    "count": 15
+   },
+   {
+    "name": "rock",
+    "count": 13
+   }
+  ],
+  "spotify": "3jOstUTkEu2JkjvRdBA5Gu",
+  "wikidata": "Q209956",
+  "bucket": "Indie & Rock",
+  "reason": "tagged",
+  "act": "Weezer",
+  "checked": "2026-12-26",
   "v": 4
  },
  "welly": {

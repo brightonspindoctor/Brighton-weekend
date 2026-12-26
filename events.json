@@ -378,7 +378,7 @@
     {
       "venue": "The Hope & Ruin",
       "url": "https://www.hope.pub/",
-      "events": 78,
+      "events": 69,
       "error": "",
       "sample": [
         {
@@ -8691,7 +8691,8 @@
       "finish_time": "00:00",
       "category": "Music",
       "ticket_url": "https://www.songkick.com/concerts/43479081-interplanetary-criminal-at-alexandra-palace?utm_medium=organic&utm_source=microformat",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-26",
+      "spotify": "6uJ51uV5rYzu1MJkC4CceI"
     },
     {
       "id": "2027-03-06-concorde-2-arctic-numpties",
@@ -10183,7 +10184,8 @@
       "finish_time": "00:00",
       "category": "Music",
       "ticket_url": "https://www.songkick.com/concerts/43501637-kingfishr-at-alexandra-palace?utm_medium=organic&utm_source=microformat",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-26",
+      "spotify": "6c2qQFq3xfxFJndX6wSe4f"
     },
     {
       "id": "2027-03-25-komedia-comic-boom-comedy-club",
@@ -10866,7 +10868,10 @@
       "finish_time": "00:00",
       "category": "Music",
       "ticket_url": "https://www.songkick.com/concerts/43381501-trivium-at-alexandra-palace?utm_medium=organic&utm_source=microformat",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-26",
+      "spotify": "278ZYwGhdK6QTzE3MFePnP",
+      "genre": "Punk & Metal",
+      "genre_source": "musicbrainz:1f5ff245-2837-4d4a-a609-e93e544478c3"
     },
     {
       "id": "2027-04-03-concorde-2-stop-making-sense-live",
@@ -13345,7 +13350,10 @@
       "finish_time": "00:00",
       "category": "Music",
       "ticket_url": "https://www.songkick.com/concerts/43352986-weezer-at-alexandra-palace?utm_medium=organic&utm_source=microformat",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-26",
+      "spotify": "3jOstUTkEu2JkjvRdBA5Gu",
+      "genre": "Indie & Rock",
+      "genre_source": "musicbrainz:6fe07aa5-fec0-4eca-a456-f29bff451b04"
     },
     {
       "id": "2027-05-22-komedia-komedia-comedy-club-sat-22-may-2027-8-00-pm-doors-7-00-pm",
