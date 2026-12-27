@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-10-03-patterns-brighton-sundae-w-special-guest-tba@brightonweekend
+ .co.uk
+DTSTAMP:20271003T000000Z
+DTSTART:20271003T130000Z
+DTEND:20271003T190000Z
+SUMMARY:Brighton Sundae w/ special guest TBA
+LOCATION:Patterns\, Brighton
+DESCRIPTION:Tickets: https://www.skiddle.com/whats-on/Brighton/Patterns-Bri
+ ghton/Brighton-Sundae-w-special-guest-TBA/43238135/\nMore: https://brighto
+ nweekend.co.uk/e/2027-10-03-patterns-brighton-sundae-w-special-guest-tba/
+URL:https://brightonweekend.co.uk/e/2027-10-03-patterns-brighton-sundae-w-s
+ pecial-guest-tba/
+END:VEVENT
+END:VCALENDAR

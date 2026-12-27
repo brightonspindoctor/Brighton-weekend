@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-10-03-the-forge-comedy-club-kae-kurd-growth@brightonweekend.co.uk
+DTSTAMP:20271003T000000Z
+DTSTART:20271003T190000Z
+DTEND:20271003T210000Z
+SUMMARY:Kae Kurd: Growth
+LOCATION:The Forge Comedy Club\, Brighton
+DESCRIPTION:Tickets: https://www.eventbrite.co.uk/e/kae-kurd-growth-tickets
+ -2005034988625\nMore: https://brightonweekend.co.uk/e/2027-10-03-the-forge
+ -comedy-club-kae-kurd-growth/
+URL:https://brightonweekend.co.uk/e/2027-10-03-the-forge-comedy-club-kae-ku
+ rd-growth/
+END:VEVENT
+END:VCALENDAR

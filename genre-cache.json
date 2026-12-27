@@ -3687,6 +3687,35 @@
   "v": 4,
   "spotify": "1CYsQCypByMVgnv17qsSbQ"
  },
+ "crowded house": {
+  "mbid": "9854d99f-d954-4c0f-9ae5-58a0cdd885f5",
+  "name": "Crowded House",
+  "genres": [
+   {
+    "name": "alternative rock",
+    "count": 3
+   },
+   {
+    "name": "pop rock",
+    "count": 3
+   },
+   {
+    "name": "rock",
+    "count": 2
+   },
+   {
+    "name": "soft rock",
+    "count": 3
+   }
+  ],
+  "spotify": "7ohlPA8dRBtCf92zaZCaaB",
+  "wikidata": "Q1128045",
+  "bucket": "Pop",
+  "reason": "tagged",
+  "act": "Crowded House",
+  "checked": "2026-12-27",
+  "v": 4
+ },
  "cryer mya": {
   "bucket": null,
   "reason": "not in MusicBrainz",
@@ -12369,6 +12398,13 @@
   "act": "P-rallel",
   "checked": "2026-10-06"
  },
+ "palace": {
+  "bucket": null,
+  "reason": "11 artists share this name",
+  "act": "Palace",
+  "checked": "2026-12-27",
+  "v": 4
+ },
  "palaye royale": {
   "mbid": "669b08a0-2144-4800-a446-1522cfef228c",
   "name": "Palaye Royale",
@@ -13524,6 +13560,13 @@
   "reason": "not in MusicBrainz",
   "act": "Robb Johnson & Irregulars",
   "checked": "2026-11-25",
+  "v": 4
+ },
+ "robert artkins commitments": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Robert Artkins Commitments",
+  "checked": "2026-12-27",
   "v": 4
  },
  "robert stillman": {

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-10-03-quarters-robert-artkins-commitments@brightonweekend.co.uk
+DTSTAMP:20271003T000000Z
+DTSTART:20271003T173000Z
+DTEND:20271003T210000Z
+SUMMARY:Robert Artkins Commitments
+LOCATION:Quarters\, Brighton
+DESCRIPTION:Tickets: https://www.seetickets.com/event/robert-arkins-commitm
+ ents/quarters/3760262\nMore: https://brightonweekend.co.uk/e/2027-10-03-qu
+ arters-robert-artkins-commitments/
+URL:https://brightonweekend.co.uk/e/2027-10-03-quarters-robert-artkins-comm
+ itments/
+END:VEVENT
+END:VCALENDAR
