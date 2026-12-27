@@ -59,7 +59,7 @@ jobs:
 
       - name: Make the standard circular avatar
         run: |
-          npm install --no-save sharp
+          npm install --no-save --ignore-scripts sharp@0.35.6
           node scripts/standardize-avatars.mjs
 
       - name: Validate avatars

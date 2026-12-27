@@ -7,12 +7,13 @@
 <title>Brighton Weekend · Admin</title>
 <style>
 :root{--bg:#101114;--card:#1a2c3b;--line:#42576a;--cream:#f3e4c9;--sage:#d8e59e;--muted:#aeb9bf}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--cream);font-family:"Plus Jakarta Sans",system-ui,sans-serif}main{max-width:720px;margin:0 auto;padding:24px 18px}h1{font-size:28px;margin:0 0 4px}h2{font-size:19px}.muted{color:var(--muted);font-size:13px}.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin:14px 0}.stat{font-size:56px;font-weight:800;color:var(--sage);letter-spacing:-3px}.small{font-size:12px;color:var(--muted)}input{width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);background:#101114;color:white;margin:6px 0;font:inherit}button{padding:11px 15px;border-radius:999px;border:1px solid #566874;background:#20384a;color:var(--cream);font-weight:700;cursor:pointer}button.primary{background:var(--sage);color:#172335;border-color:var(--sage)}.error{color:#ffb3ba}.hidden{display:none!important}.link{color:var(--sage);text-decoration:none}.row{display:flex;justify-content:space-between;align-items:center;gap:12px}.report{border-top:1px solid var(--line);padding:12px 0}.report:first-child{border-top:0}.report h3{font-size:15px;margin:0 0 4px}.report p{margin:6px 0;white-space:pre-wrap}.report-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}.open{color:var(--sage)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--cream);font-family:"Plus Jakarta Sans",system-ui,sans-serif}main{max-width:720px;margin:0 auto;padding:24px 18px}h1{font-size:28px;margin:0 0 4px}h2{font-size:19px}.muted{color:var(--muted);font-size:13px}.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin:14px 0}.stat{font-size:56px;font-weight:800;color:var(--sage);letter-spacing:-3px}.small{font-size:12px;color:var(--muted)}input{width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);background:#101114;color:white;margin:6px 0;font:inherit}button{padding:11px 15px;border-radius:999px;border:1px solid #566874;background:#20384a;color:var(--cream);font-weight:700;cursor:pointer}button.primary{background:var(--sage);color:#172335;border-color:var(--sage)}.error{color:#ffb3ba}.hidden{display:none!important}.link{color:var(--sage);text-decoration:none}.row{display:flex;justify-content:space-between;align-items:center;gap:12px}.report{border-top:1px solid var(--line);padding:12px 0}.report:first-child{border-top:0}.report h3{font-size:15px;margin:0 0 4px}.report p{margin:6px 0;white-space:pre-wrap}.report-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}.open{color:var(--sage)}.qr{display:block;width:200px;height:200px;background:#fff;border-radius:10px;padding:8px;margin:12px 0}code{word-break:break-all}
 </style>
 </head>
 <body><main>
 <div class="row"><div><h1>Brighton Weekend · Admin</h1><div class="muted">Private usage dashboard</div></div><a class="link" href="./">Back to app</a></div>
 <section id="login" class="card"><h2>Admin sign in</h2><input id="email" type="email" placeholder="Admin email" autocomplete="username"><input id="password" type="password" placeholder="Password" autocomplete="current-password"><button class="primary" id="loginBtn">Sign in</button><div id="loginError" class="error"></div></section>
+<section id="mfaCheck" class="card hidden"><h2>Enter your code</h2><div class="small">Open your authenticator app and type the 6-digit code for Brighton Weekend.</div><form id="mfaCheckForm"><input id="mfaCheckCode" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="6-digit code" aria-label="6-digit code"><button class="primary" type="submit">Continue</button> <button type="button" id="mfaCheckOut">Sign out</button></form><div id="mfaCheckError" class="error" role="alert"></div></section>
 <section id="dashboard" class="hidden">
 <div class="card"><h2>Reports <span id="reportCount" class="muted"></span></h2><div class="small">Community events people have reported in the app. Look at each within two days: remove anything illegal or against the terms, and keep the rest. Log what you decided in the online safety records.</div><div id="reports" class="muted" style="margin-top:12px">—</div></div>
 <div class="card"><div class="muted">Unique app users</div><div class="stat" id="count">—</div><div class="small">Unique browser/app IDs seen by Brighton Weekend</div></div>
@@ -22,6 +23,8 @@
 <div class="card"><h2>Get tickets taps</h2><div class="stat" id="tickets30">—</div><div class="small">Taps on a ticket link in the last 30 days</div><div style="margin-top:12px" id="ticketDetail" class="muted">—</div><ol id="ticketTop" class="muted"></ol></div>
 <div class="card"><h2>App installs</h2><div class="stat" id="installs30">—</div><div class="small">Installs in the last 30 days (home screen apps on phones, tablets and computers)</div><div style="margin-top:12px" id="installDetail" class="muted">—</div></div>
 <div class="card"><div class="muted">Latest tracked activity</div><div id="last" style="margin-top:8px">—</div></div>
+<div class="card"><h2>Two-factor sign-in</h2><div id="mfaStatus" class="muted">—</div><button id="mfaStart" class="hidden">Set up</button>
+<form id="mfaSetup" class="hidden"><div class="small">Scan this with an authenticator app (or type in the key), then enter the code it shows.</div><img id="mfaQr" class="qr" alt="QR code for your authenticator app"><div class="small">Key: <code id="mfaSecret"></code></div><input id="mfaSetupCode" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="6-digit code" aria-label="6-digit code"><button class="primary" type="submit">Turn on</button></form><div id="mfaError" class="error" role="alert"></div></div>
 <button id="signout">Sign out</button>
 </section>
 </main>
@@ -30,9 +33,13 @@
 const SB_URL='https://zqvccsnfrkrtcsitfwcd.supabase.co',SB_KEY='sb_publishable_IyzJ6iCrIIkCtYBhNkQUog_GelEFKo1';
 const db=supabase.createClient(SB_URL,SB_KEY), $=id=>document.getElementById(id);
 async function load(){
- $('loginError').textContent='';
+ $('loginError').textContent='';$('mfaCheck').classList.add('hidden');
  const {data:userData,error:userError}=await db.auth.getUser();
  if(userError||!userData?.user){$('login').classList.remove('hidden');$('dashboard').classList.add('hidden');return}
+ // An account with an authenticator app must enter a code first (v90 enforces this in the database too).
+ const {data:level,error:levelError}=await db.auth.mfa.getAuthenticatorAssuranceLevel();
+ if(levelError){$('loginError').textContent=levelError.message;$('login').classList.remove('hidden');$('dashboard').classList.add('hidden');return}
+ if(level.nextLevel==='aal2'&&level.currentLevel!=='aal2'){$('login').classList.add('hidden');$('dashboard').classList.add('hidden');$('mfaCheck').classList.remove('hidden');$('mfaCheckCode').focus();return}
  $('login').classList.add('hidden');$('dashboard').classList.remove('hidden');
  const {data,error}=await db.rpc('admin_usage_stats');
  if(error){$('loginError').textContent=error.message;$('login').classList.remove('hidden');$('dashboard').classList.add('hidden');return}
@@ -59,6 +66,7 @@ async function load(){
   }}
  $('last').textContent=data?.last_seen ? new Date(data.last_seen).toLocaleString('en-GB') : 'No activity yet';
  await loadReports();
+ await showMfa();
 }
 // Reports of community events (v77). Report text is typed by users, so it is
 // only ever set as textContent.
@@ -96,6 +104,48 @@ async function resolveReport(r,remove,btn){
  if(error){btn.disabled=false;alert('Could not update the report: '+error.message);return}
  await loadReports();
 }
+// ---- Two-factor sign-in (v90) ----
+let setupFactorId='';
+const cleanCode=id=>$(id).value.replace(/\D/g,'');
+async function showMfa(){
+ const {data,error}=await db.auth.mfa.listFactors();
+ if(error){$('mfaStatus').textContent=error.message;return}
+ const on=(data?.totp||[]).some(f=>f.status==='verified');
+ $('mfaStatus').textContent=on?'On. Signing in here needs a code from your authenticator app.':'Off. Anyone with your password could sign in here.';
+ $('mfaStart').classList.toggle('hidden',on);
+}
+$('mfaStart').onclick=async()=>{
+ const btn=$('mfaStart');btn.disabled=true;$('mfaError').textContent='';
+ try{
+  // Clear any set-up that was started and never finished: its name would clash.
+  const {data:list,error:listError}=await db.auth.mfa.listFactors();
+  if(listError)throw listError;
+  for(const f of (list?.all||[]).filter(f=>f.status==='unverified')){const {error}=await db.auth.mfa.unenroll({factorId:f.id});if(error)throw error}
+  const {data,error}=await db.auth.mfa.enroll({factorType:'totp',friendlyName:'Admin page',issuer:'Brighton Weekend'});
+  if(error)throw error;
+  setupFactorId=data.id;$('mfaQr').src=data.totp.qr_code;$('mfaSecret').textContent=data.totp.secret;
+  $('mfaSetup').classList.remove('hidden');btn.classList.add('hidden');$('mfaSetupCode').focus();
+ }catch(e){$('mfaError').textContent=e.message||String(e)}
+ btn.disabled=false;
+};
+$('mfaSetup').onsubmit=async e=>{
+ e.preventDefault();$('mfaError').textContent='';
+ const {error}=await db.auth.mfa.challengeAndVerify({factorId:setupFactorId,code:cleanCode('mfaSetupCode')});
+ if(error){$('mfaError').textContent=error.message;return}
+ $('mfaSetup').classList.add('hidden');$('mfaQr').removeAttribute('src');$('mfaSecret').textContent='';$('mfaSetupCode').value='';
+ await showMfa();
+};
+$('mfaCheckForm').onsubmit=async e=>{
+ e.preventDefault();$('mfaCheckError').textContent='';
+ const {data,error:listError}=await db.auth.mfa.listFactors();
+ const factor=(data?.totp||[]).find(f=>f.status==='verified');
+ if(listError||!factor){$('mfaCheckError').textContent=listError?.message||'No authenticator app found.';return}
+ const {error}=await db.auth.mfa.challengeAndVerify({factorId:factor.id,code:cleanCode('mfaCheckCode')});
+ $('mfaCheckCode').value='';
+ if(error){$('mfaCheckError').textContent=error.message;return}
+ await load();
+};
+$('mfaCheckOut').onclick=async()=>{await db.auth.signOut();location.reload()};
 $('loginBtn').onclick=async()=>{ $('loginError').textContent=''; const {error}=await db.auth.signInWithPassword({email:$('email').value.trim(),password:$('password').value}); if(error){$('loginError').textContent=error.message;return} await load()};
 $('signout').onclick=async()=>{await db.auth.signOut();location.reload()};
 load();

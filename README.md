@@ -209,6 +209,11 @@ festivals into `events.json`.
   `bw_is_bot_request` checks the caller's IP against `bw_datacenter_ranges`,
   which `.github/workflows/datacenter-ranges.yml` refreshes every Monday from
   RIPEstat and Palo Alto's published scanner ranges. IPs are compared, not stored.
+- `v89` (missing venues, 27 December 2026): Alexandra Palace and Brighton Beach
+  can be picked when adding a community event.
+- `v90` (admin two-factor, 27 December 2026): once an admin sets up an
+  authenticator app on `admin.html`, the admin functions need its code as well
+  as the password.
 - Backups: an encrypted copy every night once two secrets are set; see
   `BACKUPS.md`.
 - When you change the database, add a new numbered file, run it in the

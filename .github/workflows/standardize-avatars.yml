@@ -35,7 +35,7 @@ jobs:
           node-version: 24
 
       - name: Install image tooling
-        run: npm install --no-save sharp
+        run: npm install --no-save --ignore-scripts sharp@0.35.6
 
       - name: Standardise avatar artwork
         run: node scripts/standardize-avatars.mjs

@@ -48,9 +48,11 @@ jobs:
           fi
       - name: Set up the Supabase CLI
         if: steps.ready.outputs.ready == 'true'
-        uses: supabase/setup-cli@v1
+        # Pinned to an exact commit and CLI version: this job holds the database
+        # password, so a changed release must not reach it unreviewed.
+        uses: supabase/setup-cli@1dedf2c611547ede7232d26866dd3c56ab903bbb # v1.7.3
         with:
-          version: latest
+          version: 3.8.0
       - name: Dump the database, then compress and encrypt it
         if: steps.ready.outputs.ready == 'true'
         env:
