@@ -2209,6 +2209,27 @@ function isPhoneOrTablet(){
 }
 // The Install card in Settings and a button on the sign-in screen (phones and
 // tablets only, hidden once installed) both open the same prompt.
+// Instagram, Facebook, TikTok and similar apps open links in their own
+// built-in browser, which can't add anything to the home screen. Installing
+// there first sends people to Safari or Chrome: Android's intent link opens
+// this page in Chrome; on iPhone, x-safari-https opens it in Safari (iOS 17+).
+// If that doesn't work, it says how to do it by hand.
+function inAppBrowser(){return /Instagram|FBAN|FBAV|FB_IAB|FBIOS|musical_ly|Bytedance|TikTok|Snapchat|LinkedInApp|Threads/i.test(navigator.userAgent||'')}
+function inAppName(){const ua=navigator.userAgent||'';return /Instagram/i.test(ua)?'Instagram':/FBAN|FBAV|FB_IAB|FBIOS/i.test(ua)?'Facebook':/musical_ly|Bytedance|TikTok/i.test(ua)?'TikTok':'this app'}
+function openInRealBrowser(isiOS){
+ const here=location.href;
+ const manual=()=>dialog({title:'Open in '+(isiOS?'Safari':'Chrome')+' to install',
+  message:inAppName()+'’s built-in browser can’t add apps to your home screen.\n\n'
+   +(isiOS?'Tap ••• at the top right, choose “Open in external browser” (or “Open in Safari”), then tap Add to Home Screen again.'
+          :'Tap ⋮ at the top right, choose “Open in Chrome” (or “Open in browser”), then tap Add to Home Screen again.'),ok:'Got it'});
+ let left=false;const onHide=()=>{if(document.visibilityState==='hidden')left=true};
+ document.addEventListener('visibilitychange',onHide);
+ try{
+  if(isiOS)location.href='x-safari-'+here;
+  else location.href='intent://'+here.replace(/^https?:\/\//,'')+'#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url='+encodeURIComponent(here)+';end';
+ }catch(e){}
+ setTimeout(()=>{document.removeEventListener('visibilitychange',onHide);if(!left)manual()},1500);
+}
 function setupInstallButton(){
  const btn=$('installApp'),hint=$('installHint'),authBtn=$('authInstall');
  if(!isPhoneOrTablet()){document.querySelector('.install-area')?.classList.add('hidden');return}
@@ -2219,6 +2240,7 @@ function setupInstallButton(){
  // iPads report themselves as Macs; a touch screen gives them away.
  const isiOS=/iPad|iPhone|iPod/.test(navigator.userAgent)||(/Macintosh/.test(navigator.userAgent)&&navigator.maxTouchPoints>1);
  const install=async()=>{
+  if(inAppBrowser()){openInRealBrowser(isiOS);return}
   if(deferredInstallPrompt){deferredInstallPrompt.prompt();await deferredInstallPrompt.userChoice;deferredInstallPrompt=null;return}
   dialog({title:'Add to your Home Screen',message:isiOS?'In Safari, tap Share, choose “Add to Home Screen”, then tap Add.':'In Chrome, tap the three-dot menu, then choose “Install app” or “Add to Home screen”.',ok:'Got it'});
  };
@@ -2465,7 +2487,7 @@ async function loadUserData(){
 </script>
 <script>
 if ('serviceWorker' in navigator) {
-  window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js?v=105', {updateViaCache: 'none'}).catch(console.warn));
+  window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js?v=106', {updateViaCache: 'none'}).catch(console.warn));
 }
 </script>
 </body>
