@@ -450,6 +450,7 @@ button.genre-tag::after,button.promoter-sticker::after{content:'';position:absol
 .welcome-info a{color:var(--bw-interested-fg);text-decoration:none}
 .auth-prompt{color:var(--bw-muted);font-size:var(--bw-text-md);line-height:1.45;margin:0 0 18px}
 .auth-close{width:100%;margin-top:4px}
+.auth-install{width:100%;margin-top:4px}
 /* Guest mode: browsing without a login. */
 body.guest .member-only,body:not(.guest) .guest-only{display:none}
 .welcome-info a:hover{text-decoration:underline}
@@ -569,6 +570,7 @@ body.guest .member-only,body:not(.guest) .guest-only{display:none}
       </form>
       <p id="authMessage" class="group-meta"></p>
       <button type="button" id="authClose" class="btn btn-ghost auth-close hidden">Guest mode</button>
+      <button type="button" id="authInstall" class="btn btn-ghost auth-install hidden">↓ Add to Home Screen</button>
       <p class="welcome-info"><a href="about.html" target="_blank" rel="noopener">About</a> · <a href="privacy.html" target="_blank" rel="noopener">Privacy</a> · <a href="terms.html" target="_blank" rel="noopener">Terms</a></p>
     </div>
     <div id="nameStep" class="hidden">
@@ -2205,18 +2207,23 @@ function isPhoneOrTablet(){
  if(navigator.userAgentData&&typeof navigator.userAgentData.mobile==='boolean'&&navigator.userAgentData.mobile)return true;
  return /Android|iPhone|iPad|iPod|Mobile|Silk|Kindle/i.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);
 }
+// The Install card in Settings and a button on the sign-in screen (phones and
+// tablets only, hidden once installed) both open the same prompt.
 function setupInstallButton(){
- const btn=$('installApp'),hint=$('installHint');
+ const btn=$('installApp'),hint=$('installHint'),authBtn=$('authInstall');
  if(!isPhoneOrTablet()){document.querySelector('.install-area')?.classList.add('hidden');return}
  if(window.matchMedia('(display-mode: standalone)').matches||navigator.standalone){btn.classList.add('hidden');hint.textContent='Brighton Weekend is already installed.';return}
+ authBtn?.classList.remove('hidden');
  window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredInstallPrompt=e});
- window.addEventListener('appinstalled',()=>{deferredInstallPrompt=null;btn.classList.add('hidden');hint.textContent='Brighton Weekend is installed on your home screen.'});
+ window.addEventListener('appinstalled',()=>{deferredInstallPrompt=null;btn.classList.add('hidden');authBtn?.classList.add('hidden');hint.textContent='Brighton Weekend is installed on your home screen.'});
  // iPads report themselves as Macs; a touch screen gives them away.
  const isiOS=/iPad|iPhone|iPod/.test(navigator.userAgent)||(/Macintosh/.test(navigator.userAgent)&&navigator.maxTouchPoints>1);
- btn.onclick=async()=>{
+ const install=async()=>{
   if(deferredInstallPrompt){deferredInstallPrompt.prompt();await deferredInstallPrompt.userChoice;deferredInstallPrompt=null;return}
   dialog({title:'Add to your Home Screen',message:isiOS?'In Safari, tap Share, choose “Add to Home Screen”, then tap Add.':'In Chrome, tap the three-dot menu, then choose “Install app” or “Add to Home screen”.',ok:'Got it'});
  };
+ btn.onclick=install;
+ if(authBtn)authBtn.onclick=install;
 }
 setupInstallButton();
 
@@ -2458,7 +2465,7 @@ async function loadUserData(){
 </script>
 <script>
 if ('serviceWorker' in navigator) {
-  window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js?v=104', {updateViaCache: 'none'}).catch(console.warn));
+  window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js?v=105', {updateViaCache: 'none'}).catch(console.warn));
 }
 </script>
 </body>
