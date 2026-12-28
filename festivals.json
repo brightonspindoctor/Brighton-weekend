@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27",
-  "range_start": "2026-12-27",
+  "updated": "2026-12-28",
+  "range_start": "2026-12-28",
   "range_end": "2027-12-31",
   "sources": [
     "VisitBrighton",
@@ -1097,6 +1097,7 @@
       "source": "https://fezzy.uk/search/",
       "detail_url": "https://fezzy.uk/festival/an-experience-festival/",
       "official_url": "https://anexperience.co.uk/",
+      "dates_from": "official site",
       "id": "festival:an-experience-festival:2027-06-04",
       "location_display": "Abbots Ripton"
     },
