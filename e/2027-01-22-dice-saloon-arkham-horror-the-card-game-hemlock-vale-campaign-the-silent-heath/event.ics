@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-22-dice-saloon-arkham-horror-the-card-game-hemlock-vale-campaig
+ n-the-silent-heath@brightonweekend.co.uk
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Arkham Horror The Card Game: Hemlock Vale Campaign - The Silent Hea
+ th
+LOCATION:Dice Saloon\, Brighton
+DESCRIPTION:Tickets: https://dicesaloon.co.uk/products/arkham-horror-the-ca
+ rd-game-hemlock-vale-campaign-the-silent-heath-22-01\nMore: https://bright
+ onweekend.co.uk/e/2027-01-22-dice-saloon-arkham-horror-the-card-game-hemlo
+ ck-vale-campaign-the-silent-heath/
+URL:https://brightonweekend.co.uk/e/2027-01-22-dice-saloon-arkham-horror-th
+ e-card-game-hemlock-vale-campaign-the-silent-heath/
+END:VEVENT
+END:VCALENDAR

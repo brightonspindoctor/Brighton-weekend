@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-10-04-brighton-centre-paloma-faith@brightonweekend.co.uk
+DTSTAMP:20271004T000000Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271005
+SUMMARY:Paloma Faith
+LOCATION:Brighton Centre\, Brighton
+DESCRIPTION:Tickets: https://www.ticketmaster.co.uk/event/3E00656AD557646C\
+ nMore: https://brightonweekend.co.uk/e/2027-10-04-brighton-centre-paloma-f
+ aith/
+URL:https://brightonweekend.co.uk/e/2027-10-04-brighton-centre-paloma-faith
+ /
+END:VEVENT
+END:VCALENDAR
