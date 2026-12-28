@@ -14,7 +14,8 @@ Sources:
   * Palo Alto Networks' published Cortex Xpanse scanning and crawler ranges,
     whose scanners run partly from other providers' addresses
 
-Only networks that people don't browse from belong in HOSTING_ASNS. Leave out
+Only networks that people don't browse from belong in HOSTING_ASNS. Meta's own network is only its servers (Facebook's link previews); people
+browsing inside Facebook or Instagram come from their own provider. Leave out
 Cloudflare, Akamai and Fastly (iCloud Private Relay and VPN users come through
 them) and Apple.
 
@@ -39,13 +40,16 @@ HOSTING_ASNS = {
     16509: 'Amazon AWS', 14618: 'Amazon AWS', 14061: 'DigitalOcean',
     24940: 'Hetzner', 16276: 'OVH', 63949: 'Linode', 31898: 'Oracle Cloud',
     20473: 'Vultr', 12876: 'Scaleway', 51167: 'Contabo', 45102: 'Alibaba Cloud',
-    132203: 'Tencent Cloud',
+    132203: 'Tencent Cloud', 136907: 'Huawei Cloud', 55990: 'Huawei Cloud',
+    32934: 'Meta (link previews)', 36236: 'NetActuate',
 }
 # Scanner ranges found in our own logs that the sources above miss: address
 # space loaned to a scanner but announced by an ordinary ISP's network, so the
 # ISP's ASN can't be listed. CIDR: who and how it was found.
 EXTRA_RANGES = {
     '205.169.39.0/24': 'Palo Alto Networks (loaned CenturyLink space; scanner visits 20 Dec 2026)',
+    '5.183.91.0/24': 'Chiron Software (hosting; scanner visits 28 Dec 2026)',
+    '77.247.117.0/24': 'Zenu Software (hosting; scanner visits 28 Dec 2026)',
 }
 XPANSE_URL = 'https://cortex-docs.paloaltonetworks.com/cortex-xpanse/reference/scanning-activity.md'
 RIPESTAT = 'https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS{asn}&sourceapp=brighton-weekend'
