@@ -50,6 +50,7 @@ EXTRA_RANGES = {
     '205.169.39.0/24': 'Palo Alto Networks (loaned CenturyLink space; scanner visits 20 Dec 2026)',
     '5.183.91.0/24': 'Chiron Software (hosting; scanner visits 28 Dec 2026)',
     '77.247.117.0/24': 'Zenu Software (hosting; scanner visits 28 Dec 2026)',
+    '217.177.87.0/24': 'NetActuate (hosting, London; scanner visit 28 Dec 2026)',
 }
 XPANSE_URL = 'https://cortex-docs.paloaltonetworks.com/cortex-xpanse/reference/scanning-activity.md'
 RIPESTAT = 'https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS{asn}&sourceapp=brighton-weekend'
