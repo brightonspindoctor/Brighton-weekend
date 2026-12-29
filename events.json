@@ -6,6 +6,7 @@
     "A L P H A B E T",
     "Alcampo Lounge",
     "Alexandra Palace",
+    "Amex Stadium",
     "BeerBelly Micropub & Bottleshop",
     "Brighton Beach",
     "Brighton Centre",
@@ -205,19 +206,19 @@
       "error": "",
       "sample": [
         {
-          "title": "Selling Fast Quarters NYE: Groove Cartel x B2B x Dot",
+          "title": "Quarters NYE: Groove Cartel x B2B x Dot [SOLD OUT]",
           "date": "2026-12-31",
           "time": "21:00",
           "link": "https://quarters.seetickets.com/event/quarters-nye/quarters/3744247"
         },
         {
-          "title": "Selling Fast Quarters NYE: Groove Cartel x B2B x Dot",
+          "title": "Quarters NYE: Groove Cartel x B2B x Dot [SOLD OUT]",
           "date": "2026-12-31",
           "time": "21:00",
           "link": "https://quarters.seetickets.com/event/quarters-nye/quarters/3744247"
         },
         {
-          "title": "Selling Fast Quarters NYE: Groove Cartel x B2B x Dot",
+          "title": "Quarters NYE: Groove Cartel x B2B x Dot [SOLD OUT]",
           "date": "2026-12-31",
           "time": "21:00",
           "link": "https://quarters.seetickets.com/event/quarters-nye/quarters/3744247"
@@ -274,7 +275,7 @@
     {
       "venue": "Komedia",
       "url": "https://www.komedia.co.uk/whats-on/",
-      "events": 921,
+      "events": 930,
       "error": "",
       "sample": [
         {
@@ -984,7 +985,10 @@
       "finish_time": "",
       "category": "Club",
       "ticket_url": "https://quarters.seetickets.com/event/quarters-nye/quarters/3744247",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-29",
+      "also_ids": [
+        "2026-12-31-quarters-quarters-nye-groove-cartel-x-b2b-x-dot-sold-out"
+      ]
     },
     {
       "id": "2026-12-31-green-door-store-it-is-still-1985-nye-special",
@@ -1280,6 +1284,18 @@
       "last_seen": "2026-12-29"
     },
     {
+      "id": "2027-01-02-the-brunswick-jayne-pomplas-jez-hellard",
+      "title": "Jayne Pomplas & Jez Hellard",
+      "date": "2027-01-02",
+      "venue": "The Brunswick",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Music",
+      "ticket_url": "https://www.brunswickpub.co.uk/event-details/jayne-pomplas-jez-hellard",
+      "last_seen": "2026-12-29"
+    },
+    {
       "id": "2027-01-02-the-rose-hill-the-mountain-firework-company",
       "title": "The Mountain Firework Company",
       "date": "2027-01-02",
@@ -1391,6 +1407,19 @@
       "last_seen": "2026-12-29",
       "genre": "Indie & Rock",
       "genre_source": "title"
+    },
+    {
+      "id": "2027-01-04-dice-saloon-40k-weekly",
+      "title": "40K Weekly",
+      "date": "2027-01-04",
+      "venue": "Dice Saloon",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Other",
+      "ticket_url": "https://dicesaloon.co.uk/products/40k-weekly-january-04-2027",
+      "promoter": "Dice Saloon",
+      "last_seen": "2026-12-29"
     },
     {
       "id": "2027-01-04-dice-saloon-lgbt-games-club",
@@ -1505,6 +1534,20 @@
       "ticket_url": "https://dicesaloon.co.uk/products/kill-team-casual-beginner-friendly-meetup-january-05-2027",
       "promoter": "Dice Saloon",
       "last_seen": "2026-12-29"
+    },
+    {
+      "id": "2027-01-05-the-brunswick-jazz-jam",
+      "title": "Jazz Jam",
+      "date": "2027-01-05",
+      "venue": "The Brunswick",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Music",
+      "ticket_url": "https://www.brunswickpub.co.uk/event-details/jazz-jam-224",
+      "last_seen": "2026-12-29",
+      "genre": "Jazz, Soul & Funk",
+      "genre_source": "title"
     },
     {
       "id": "2027-01-06-the-walrus-wednesday-night-pub-board-games",
@@ -1939,6 +1982,18 @@
       "last_seen": "2026-12-29"
     },
     {
+      "id": "2027-01-09-komedia-private-hire",
+      "title": "Private Hire",
+      "date": "2027-01-09",
+      "venue": "Komedia",
+      "source": "venue",
+      "time": "19:00",
+      "finish_time": "",
+      "category": "Other",
+      "ticket_url": "https://www.komedia.co.uk/shows/private-hire/?eid=22102",
+      "last_seen": "2026-12-29"
+    },
+    {
       "id": "2027-01-09-the-forge-comedy-club-the-forge-comedy-club",
       "title": "The Forge Comedy Club",
       "date": "2027-01-09",
@@ -2124,6 +2179,19 @@
       "last_seen": "2026-12-29"
     },
     {
+      "id": "2027-01-11-the-palmeira-td-m-meet-play-laugh-palmeira",
+      "title": "TD&M: Meet Play Laugh (Palmeira)",
+      "date": "2027-01-11",
+      "venue": "The Palmeira",
+      "source": "discovery",
+      "time": "19:00",
+      "finish_time": "22:00",
+      "category": "Other",
+      "ticket_url": "https://www.tickettailor.com/events/thedicemeeple/2588747",
+      "promoter": "The Dice & Meeple",
+      "last_seen": "2026-12-29"
+    },
+    {
       "id": "2027-01-11-chalk-fatpoppadaddys-pizza-party",
       "title": "Fatpoppadaddys Pizza Party",
       "date": "2027-01-11",
@@ -2152,6 +2220,19 @@
       "genre_source": "wikidata:Q877512"
     },
     {
+      "id": "2027-01-11-dice-saloon-40k-crusade-beginner-friendly",
+      "title": "40K Crusade - Beginner Friendly!",
+      "date": "2027-01-11",
+      "venue": "Dice Saloon",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Other",
+      "ticket_url": "https://dicesaloon.co.uk/products/40k-crusade-beginner-friendly-january-11-2027",
+      "promoter": "Dice Saloon",
+      "last_seen": "2026-12-29"
+    },
+    {
       "id": "2027-01-11-dice-saloon-middle-earth-mondays",
       "title": "Middle Earth Mondays",
       "date": "2027-01-11",
@@ -2162,6 +2243,18 @@
       "category": "Other",
       "ticket_url": "https://dicesaloon.co.uk/products/middle-earth-mondays-11-january-2027",
       "promoter": "Dice Saloon",
+      "last_seen": "2026-12-29"
+    },
+    {
+      "id": "2027-01-11-the-brunswick-open-mic-night",
+      "title": "Open Mic Night",
+      "date": "2027-01-11",
+      "venue": "The Brunswick",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Music",
+      "ticket_url": "https://www.brunswickpub.co.uk/event-details/open-mic-night-216",
       "last_seen": "2026-12-29"
     },
     {
@@ -2188,6 +2281,20 @@
       "category": "Music",
       "ticket_url": "https://www.daltonsbrighton.com/event-details/haywire-support-tba",
       "last_seen": "2026-12-29"
+    },
+    {
+      "id": "2027-01-12-the-brunswick-jazz-jam",
+      "title": "Jazz Jam",
+      "date": "2027-01-12",
+      "venue": "The Brunswick",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Music",
+      "ticket_url": "https://www.brunswickpub.co.uk/event-details/jazz-jam-225",
+      "last_seen": "2026-12-29",
+      "genre": "Jazz, Soul & Funk",
+      "genre_source": "title"
     },
     {
       "id": "2027-01-12-theatreroyalbrighton-go-your-own-way",
@@ -2317,6 +2424,18 @@
       "last_seen": "2026-12-29"
     },
     {
+      "id": "2027-01-14-komedia-private-hire",
+      "title": "Private Hire",
+      "date": "2027-01-14",
+      "venue": "Komedia",
+      "source": "venue",
+      "time": "19:00",
+      "finish_time": "",
+      "category": "Other",
+      "ticket_url": "https://www.komedia.co.uk/shows/private-hire/?eid=22103",
+      "last_seen": "2026-12-29"
+    },
+    {
       "id": "2027-01-14-the-palmeira-td-m-meet-play-laugh-palmeira",
       "title": "TD&M: Meet Play Laugh (Palmeira)",
       "date": "2027-01-14",
@@ -2404,6 +2523,18 @@
       "last_seen": "2026-12-29",
       "genre": "Punk & Metal",
       "genre_source": "title"
+    },
+    {
+      "id": "2027-01-14-the-brunswick-the-eastfield-quintet",
+      "title": "The Eastfield Quintet",
+      "date": "2027-01-14",
+      "venue": "The Brunswick",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Music",
+      "ticket_url": "https://www.brunswickpub.co.uk/event-details/the-eastfield-quintet-2",
+      "last_seen": "2026-12-29"
     },
     {
       "id": "2027-01-14-the-folklore-rooms-ochre",
@@ -2589,6 +2720,18 @@
       "genre_source": "musicbrainz:c7a4dcf7-61f8-4126-bec8-3bfa3b18284a"
     },
     {
+      "id": "2027-01-15-the-brunswick-loud-women-weekender",
+      "title": "LOUD WOMEN weekender",
+      "date": "2027-01-15",
+      "venue": "The Brunswick",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Music",
+      "ticket_url": "https://www.brunswickpub.co.uk/event-details/loud-women-weekender",
+      "last_seen": "2026-12-29"
+    },
+    {
       "id": "2027-01-15-the-folklore-rooms-richard-walters",
       "title": "Richard Walters",
       "date": "2027-01-15",
@@ -2621,7 +2764,8 @@
       "time": "12:30",
       "category": "Sport",
       "ticket_url": "https://www.brightonandhovealbion.com/fixtures/womens",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-29",
+      "finish_time": ""
     },
     {
       "id": "2027-01-16-komedia-lovers-ii-friends-90s-00s-day-party",
@@ -2831,6 +2975,32 @@
       "last_seen": "2026-12-29"
     },
     {
+      "id": "2027-01-16-the-brunswick-loud-women-weekender",
+      "title": "LOUD WOMEN weekender",
+      "date": "2027-01-16",
+      "venue": "The Brunswick",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Music",
+      "ticket_url": "https://www.brunswickpub.co.uk/event-details/loud-women-weekender-1",
+      "last_seen": "2026-12-29"
+    },
+    {
+      "id": "2027-01-16-the-brunswick-saturday-afternoon-jazz-jam",
+      "title": "Saturday Afternoon Jazz Jam",
+      "date": "2027-01-16",
+      "venue": "The Brunswick",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Music",
+      "ticket_url": "https://www.brunswickpub.co.uk/event-details/saturday-afternoon-jazz-jam-23",
+      "last_seen": "2026-12-29",
+      "genre": "Jazz, Soul & Funk",
+      "genre_source": "title"
+    },
+    {
       "id": "2027-01-16-the-folklore-rooms-matinee-orbit",
       "title": "Matinee: Orbit",
       "date": "2027-01-16",
@@ -2927,8 +3097,21 @@
       "time": "18:00",
       "finish_time": "22:00",
       "category": "Other",
-      "ticket_url": "https://www.meetup.com/brighton-pub-boardgamers/events/ttqswtykccbxb/",
+      "ticket_url": "https://www.meetup.com/brighton-pub-boardgamers/events/318005910/",
       "promoter": "Brighton Pub Boardgamers",
+      "last_seen": "2026-12-29"
+    },
+    {
+      "id": "2027-01-18-the-palmeira-td-m-meet-play-laugh-palmeira",
+      "title": "TD&M: Meet Play Laugh (Palmeira)",
+      "date": "2027-01-18",
+      "venue": "The Palmeira",
+      "source": "discovery",
+      "time": "19:00",
+      "finish_time": "22:00",
+      "category": "Other",
+      "ticket_url": "https://www.tickettailor.com/events/thedicemeeple/2596324",
+      "promoter": "The Dice & Meeple",
       "last_seen": "2026-12-29"
     },
     {
@@ -2956,6 +3139,18 @@
       "last_seen": "2026-12-29",
       "genre": "Folk & Country",
       "genre_source": "musicbrainz:83d40c8f-6940-4510-864e-6126644a44f3"
+    },
+    {
+      "id": "2027-01-18-the-brunswick-open-mic-night",
+      "title": "Open Mic Night",
+      "date": "2027-01-18",
+      "venue": "The Brunswick",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Music",
+      "ticket_url": "https://www.brunswickpub.co.uk/event-details/open-mic-night-217",
+      "last_seen": "2026-12-29"
     },
     {
       "id": "2027-01-18-theatre-royal-brighton-macbeth",
@@ -3032,6 +3227,20 @@
       "last_seen": "2026-12-29"
     },
     {
+      "id": "2027-01-19-the-brunswick-jazz-jam",
+      "title": "Jazz Jam",
+      "date": "2027-01-19",
+      "venue": "The Brunswick",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Music",
+      "ticket_url": "https://www.brunswickpub.co.uk/event-details/jazz-jam-226",
+      "last_seen": "2026-12-29",
+      "genre": "Jazz, Soul & Funk",
+      "genre_source": "title"
+    },
+    {
       "id": "2027-01-19-the-hope-ruin-b-scene-issue-8-release-show",
       "title": "B-Scene Issue 8 Release Show",
       "date": "2027-01-19",
@@ -3091,6 +3300,18 @@
       "finish_time": "",
       "category": "Comedy",
       "ticket_url": "https://komediabrighton.ticketsolve.com/shows/873608840/events/128678836",
+      "last_seen": "2026-12-29"
+    },
+    {
+      "id": "2027-01-20-daltons-long-suffering-wife-hitman-sheela-christian-le-surf-full-band",
+      "title": "Long Suffering Wife + Hitman Sheela + Christian Le Surf (Full Band)",
+      "date": "2027-01-20",
+      "venue": "Daltons",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Music",
+      "ticket_url": "https://www.seetickets.com/event/long-suffering-wife-support/daltons/3797590?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAaePmVpuB842i7TppZPTdwwTGOFP3QgbmGsN9kdLvjJtz3OacYF17pPL8HxLVA_aem_1AniQWpWmksnK2DZJxq65w",
       "last_seen": "2026-12-29"
     },
     {
@@ -3379,6 +3600,18 @@
       "genre_source": "musicbrainz:e44ef539-1ec9-4cb2-bee7-852e84618308"
     },
     {
+      "id": "2027-01-22-daltons-brightons-next-drag-monarch-7",
+      "title": "Brightons Next Drag Monarch 7",
+      "date": "2027-01-22",
+      "venue": "Daltons",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Other",
+      "ticket_url": "https://www.daltonsbrighton.com/event-details/brightons-next-drag-monarch-7-2027-01-22-19-00",
+      "last_seen": "2026-12-29"
+    },
+    {
       "id": "2027-01-22-daltons-resurrection-club-night",
       "title": "Resurrection Club Night",
       "date": "2027-01-22",
@@ -3418,6 +3651,18 @@
       "spotify": "0hAd6zwEgt9ILuMDY1prcI",
       "genre": "Indie & Rock",
       "genre_source": "musicbrainz:669b08a0-2144-4800-a446-1522cfef228c"
+    },
+    {
+      "id": "2027-01-22-the-brunswick-dissent",
+      "title": "Dissent",
+      "date": "2027-01-22",
+      "venue": "The Brunswick",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Music",
+      "ticket_url": "https://www.brunswickpub.co.uk/event-details/dissent-2",
+      "last_seen": "2026-12-29"
     },
     {
       "id": "2027-01-22-the-brunswick-the-butchers-band-shakin-off-the-blues",
@@ -3485,6 +3730,18 @@
         "2027-01-23-brighton-dome-classical-music-harmonium-with-brighton-festival-chorus-brighton-philharmonic-orchestra-2026-27-season-sat-23-jan-concert-hall-from-1-find-out-more",
         "2027-01-23-brighton-dome-harmonium-with-brighton-festival-chorus-2"
       ]
+    },
+    {
+      "id": "2027-01-23-komedia-private-hire",
+      "title": "Private Hire",
+      "date": "2027-01-23",
+      "venue": "Komedia",
+      "source": "venue",
+      "time": "19:00",
+      "finish_time": "",
+      "category": "Other",
+      "ticket_url": "https://www.komedia.co.uk/shows/private-hire/?eid=22104",
+      "last_seen": "2026-12-29"
     },
     {
       "id": "2027-01-23-patterns-the-xcerts",
@@ -3556,6 +3813,18 @@
       "finish_time": "",
       "category": "Other",
       "ticket_url": "https://www.skiddle.com/whats-on/Brighton/The-Volks-Nightclub/TMM-x-EASTSIDE-EUPHONICS-NEURO-GATHERING-PART-2-MW/43220001/",
+      "last_seen": "2026-12-29"
+    },
+    {
+      "id": "2027-01-23-a-l-p-h-a-b-e-t-big-squeeze",
+      "title": "Big Squeeze",
+      "date": "2027-01-23",
+      "venue": "A L P H A B E T",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Music",
+      "ticket_url": "https://dice.fm/event/6b1ff3de4ee284000166d80e",
       "last_seen": "2026-12-29"
     },
     {
@@ -3724,6 +3993,18 @@
       "genre_source": "musicbrainz:385d80ab-cf87-46ed-b4c9-3ea8942993ef"
     },
     {
+      "id": "2027-01-24-daltons-body-crisis-barriers-infinite-ammo",
+      "title": "Body Crisis + Barriers + Infinite Ammo",
+      "date": "2027-01-24",
+      "venue": "Daltons",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Music",
+      "ticket_url": "https://www.daltonsbrighton.com/event-details/body-crisis-barriers-infinite-ammo",
+      "last_seen": "2026-12-29"
+    },
+    {
       "id": "2027-01-24-shelter-hall-magic-workshop-at-shelter-hall",
       "title": "Magic Workshop",
       "date": "2027-01-24",
@@ -3746,6 +4027,20 @@
       "category": "Music",
       "ticket_url": "https://www.brunswickpub.co.uk/event-details/all-creatures-great-sussex",
       "last_seen": "2026-12-29"
+    },
+    {
+      "id": "2027-01-24-the-brunswick-bluegrass-open-mic",
+      "title": "Bluegrass Open Mic",
+      "date": "2027-01-24",
+      "venue": "The Brunswick",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Music",
+      "ticket_url": "https://www.brunswickpub.co.uk/event-details/bluegrass-open-mic",
+      "last_seen": "2026-12-29",
+      "genre": "Folk & Country",
+      "genre_source": "title"
     },
     {
       "id": "2027-01-24-the-folklore-rooms-gabriel-moreno",
@@ -3818,6 +4113,19 @@
       "genre_source": "musicbrainz:7cfaac66-62e5-4fcd-af1b-9d3aa8f68e8b"
     },
     {
+      "id": "2027-01-25-the-palmeira-td-m-meet-play-laugh-palmeira",
+      "title": "TD&M: Meet Play Laugh (Palmeira)",
+      "date": "2027-01-25",
+      "venue": "The Palmeira",
+      "source": "discovery",
+      "time": "19:00",
+      "finish_time": "22:00",
+      "category": "Other",
+      "ticket_url": "https://www.tickettailor.com/events/thedicemeeple/2596326",
+      "promoter": "The Dice & Meeple",
+      "last_seen": "2026-12-29"
+    },
+    {
       "id": "2027-01-25-komedia-james-phelan-the-man-who-was-magic-mon-25-jan-2027-8-00-pm-doors-7-00-pm",
       "title": "James Phelan: The Man Who Was Magic",
       "date": "2027-01-25",
@@ -3863,6 +4171,18 @@
       "finish_time": "",
       "category": "Talk",
       "ticket_url": "https://dice.fm/event/6af2e6b2959ae800016ca9ef",
+      "last_seen": "2026-12-29"
+    },
+    {
+      "id": "2027-01-25-the-brunswick-open-mic-night",
+      "title": "Open Mic Night",
+      "date": "2027-01-25",
+      "venue": "The Brunswick",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Music",
+      "ticket_url": "https://www.brunswickpub.co.uk/event-details/open-mic-night-218",
       "last_seen": "2026-12-29"
     },
     {
@@ -3960,6 +4280,20 @@
       "category": "Music",
       "ticket_url": "https://www.brunswickpub.co.uk/event-details/jack-barry-lets-get-barried",
       "last_seen": "2026-12-29"
+    },
+    {
+      "id": "2027-01-26-the-brunswick-jazz-jam",
+      "title": "Jazz Jam",
+      "date": "2027-01-26",
+      "venue": "The Brunswick",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Music",
+      "ticket_url": "https://www.brunswickpub.co.uk/event-details/jazz-jam-227",
+      "last_seen": "2026-12-29",
+      "genre": "Jazz, Soul & Funk",
+      "genre_source": "title"
     },
     {
       "id": "2027-01-26-the-hope-ruin-narcolepsy-quaking-aspens-and-before-you-head-off",
@@ -4927,6 +5261,18 @@
       "last_seen": "2026-12-29"
     },
     {
+      "id": "2027-02-01-the-brunswick-open-mic-night",
+      "title": "Open Mic Night",
+      "date": "2027-02-01",
+      "venue": "The Brunswick",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Music",
+      "ticket_url": "https://www.brunswickpub.co.uk/event-details/open-mic-night-219",
+      "last_seen": "2026-12-29"
+    },
+    {
       "id": "2027-02-01-the-prince-albert-oh-baby-fundraiser-gig",
       "title": "Oh Baby! Fundraiser Gig",
       "date": "2027-02-01",
@@ -4975,6 +5321,20 @@
       "ticket_url": "https://www.axs.com/uk/events/1686985/peter-doherty-tickets/promos/1233875",
       "last_seen": "2026-12-29",
       "promoter": "JOY. Concerts"
+    },
+    {
+      "id": "2027-02-02-the-brunswick-jazz-jam",
+      "title": "Jazz Jam",
+      "date": "2027-02-02",
+      "venue": "The Brunswick",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Music",
+      "ticket_url": "https://www.brunswickpub.co.uk/event-details/jazz-jam-228",
+      "last_seen": "2026-12-29",
+      "genre": "Jazz, Soul & Funk",
+      "genre_source": "title"
     },
     {
       "id": "2027-02-02-the-folklore-rooms-the-woodgies",
@@ -5771,6 +6131,18 @@
       "last_seen": "2026-12-29"
     },
     {
+      "id": "2027-02-08-the-brunswick-open-mic-night",
+      "title": "Open Mic Night",
+      "date": "2027-02-08",
+      "venue": "The Brunswick",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Music",
+      "ticket_url": "https://www.brunswickpub.co.uk/event-details/open-mic-night-220",
+      "last_seen": "2026-12-29"
+    },
+    {
       "id": "2027-02-08-the-hope-ruin-champion-trees",
       "title": "Champion Trees",
       "date": "2027-02-08",
@@ -5830,6 +6202,20 @@
       "category": "Other",
       "ticket_url": "https://www.outsavvy.com/event/41841/bndms-doctor-who-drag-night",
       "last_seen": "2026-12-29"
+    },
+    {
+      "id": "2027-02-09-the-brunswick-jazz-jam",
+      "title": "Jazz Jam",
+      "date": "2027-02-09",
+      "venue": "The Brunswick",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Music",
+      "ticket_url": "https://www.brunswickpub.co.uk/event-details/jazz-jam-229",
+      "last_seen": "2026-12-29",
+      "genre": "Jazz, Soul & Funk",
+      "genre_source": "title"
     },
     {
       "id": "2027-02-09-theatre-royal-brighton-love-and-other-terrors",
@@ -6327,7 +6713,7 @@
       "source": "venue",
       "time": "",
       "finish_time": "00:00",
-      "category": "Other",
+      "category": "Music",
       "ticket_url": "https://www.songkick.com/concerts/43590534-chimer-at-pipeline?utm_medium=organic&utm_source=microformat",
       "last_seen": "2026-12-29"
     },
@@ -6743,6 +7129,18 @@
       "last_seen": "2026-12-29"
     },
     {
+      "id": "2027-02-15-the-brunswick-open-mic-night",
+      "title": "Open Mic Night",
+      "date": "2027-02-15",
+      "venue": "The Brunswick",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Music",
+      "ticket_url": "https://www.brunswickpub.co.uk/event-details/open-mic-night-221",
+      "last_seen": "2026-12-29"
+    },
+    {
       "id": "2027-02-15-theatre-royal-brighton-work-in-theatre-course",
       "title": "Work in Theatre Course",
       "date": "2027-02-15",
@@ -6785,6 +7183,20 @@
       "genre_source": "musicbrainz:34c63966-445c-4613-afe1-4f0e1e53ae9a"
     },
     {
+      "id": "2027-02-16-the-brunswick-jazz-jam",
+      "title": "Jazz Jam",
+      "date": "2027-02-16",
+      "venue": "The Brunswick",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Music",
+      "ticket_url": "https://www.brunswickpub.co.uk/event-details/jazz-jam-230",
+      "last_seen": "2026-12-29",
+      "genre": "Jazz, Soul & Funk",
+      "genre_source": "title"
+    },
+    {
       "id": "2027-02-16-the-hope-ruin-holy-motors",
       "title": "Holy Motors",
       "date": "2027-02-16",
@@ -6794,6 +7206,19 @@
       "finish_time": "",
       "category": "Music",
       "ticket_url": "https://www.fatsoma.com/e/ocvxeczi/holy-motors",
+      "last_seen": "2026-12-29"
+    },
+    {
+      "id": "2027-02-16-the-prince-albert-grote-geelstart",
+      "title": "Grote Geelstart",
+      "date": "2027-02-16",
+      "venue": "The Prince Albert",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Music",
+      "ticket_url": "https://www.axs.com/uk/events/1749682/grote-geelstaart-tickets",
+      "promoter": "JOY. Concerts",
       "last_seen": "2026-12-29"
     },
     {
@@ -6808,19 +7233,6 @@
       "ticket_url": "https://dice.fm/event/r3ybkq-grote-geelstaart-16th-feb-the-prince-albert-brighton-brighton-tickets?lng=en-US",
       "last_seen": "2026-12-29",
       "spotify": "4KebXdedNLEtwiS4T1SAR1"
-    },
-    {
-      "id": "2027-02-16-the-prince-albert-grote-geelstart",
-      "title": "Grote Geelstart",
-      "date": "2027-02-16",
-      "venue": "The Prince Albert",
-      "source": "discovery",
-      "time": "",
-      "finish_time": "",
-      "category": "Music",
-      "ticket_url": "https://www.axs.com/uk/events/1749682/grote-geelstaart-tickets",
-      "promoter": "JOY. Concerts",
-      "last_seen": "2026-12-29"
     },
     {
       "id": "2027-02-16-theatre-royal-brighton-jeeves-and-wooster-in-perfect-nonsense",
@@ -6888,6 +7300,19 @@
       "spotify": "39k4UDTgsWe6NCi6hgnfc1",
       "genre": "Reggae & Ska",
       "genre_source": "musicbrainz:7a279145-e778-4099-8f73-ea917a1956c9"
+    },
+    {
+      "id": "2027-02-17-daltons-sold-out-interview-with-christopher-eccleston-audience-q-a",
+      "title": "Interview with Christopher Eccleston (& Audience Q&A)",
+      "date": "2027-02-17",
+      "venue": "Daltons",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Talk",
+      "ticket_url": "https://www.daltonsbrighton.com/event-details/sold-out-interview-with-christopher-eccleston-audience-q-a",
+      "last_seen": "2026-12-29",
+      "status": "SOLD OUT"
     },
     {
       "id": "2027-02-17-daltons-interviews-with-christopher-eccleston-zoe-wanamaker-audience-q-a",
@@ -7369,6 +7794,20 @@
       "last_seen": "2026-12-29"
     },
     {
+      "id": "2027-02-20-the-brunswick-saturday-afternoon-jazz-jam",
+      "title": "Saturday Afternoon Jazz Jam",
+      "date": "2027-02-20",
+      "venue": "The Brunswick",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Music",
+      "ticket_url": "https://www.brunswickpub.co.uk/event-details/saturday-afternoon-jazz-jam-24",
+      "last_seen": "2026-12-29",
+      "genre": "Jazz, Soul & Funk",
+      "genre_source": "title"
+    },
+    {
       "id": "2027-02-20-the-folklore-rooms-dekker",
       "title": "Dekker",
       "date": "2027-02-20",
@@ -7543,6 +7982,18 @@
       "venue_label": "Comedy"
     },
     {
+      "id": "2027-02-22-the-brunswick-open-mic-night",
+      "title": "Open Mic Night",
+      "date": "2027-02-22",
+      "venue": "The Brunswick",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Music",
+      "ticket_url": "https://www.brunswickpub.co.uk/event-details/open-mic-night-222",
+      "last_seen": "2026-12-29"
+    },
+    {
       "id": "2027-02-23-komedia-jill-edwards-comedy-workshops-tue-23-feb-2027-doors-7-00-pm",
       "title": "Jill Edwards Comedy Workshops",
       "date": "2027-02-23",
@@ -7593,6 +8044,20 @@
       "spotify": "1lwbviKaSPeuUgIqAgNpdn",
       "genre": "Electronic",
       "genre_source": "musicbrainz:37e33566-9253-4be9-af04-07dfb64c43a9"
+    },
+    {
+      "id": "2027-02-23-the-brunswick-jazz-jam",
+      "title": "Jazz Jam",
+      "date": "2027-02-23",
+      "venue": "The Brunswick",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Music",
+      "ticket_url": "https://www.brunswickpub.co.uk/event-details/jazz-jam-231",
+      "last_seen": "2026-12-29",
+      "genre": "Jazz, Soul & Funk",
+      "genre_source": "title"
     },
     {
       "id": "2027-02-24-concorde-2-bodega",
@@ -8091,6 +8556,20 @@
       "last_seen": "2026-12-29"
     },
     {
+      "id": "2027-02-27-a-l-p-h-a-b-e-t-spirit-of-acid-jazz-40th-anniversary",
+      "title": "Spirit of Acid Jazz 40th Anniversary",
+      "date": "2027-02-27",
+      "venue": "A L P H A B E T",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Music",
+      "ticket_url": "https://www.eventbrite.co.uk/e/the-spirit-of-acid-jazz-special-edition-tickets-2006639048411",
+      "last_seen": "2026-12-29",
+      "genre": "Jazz, Soul & Funk",
+      "genre_source": "title"
+    },
+    {
       "id": "2027-02-27-brighton-centre-brighton-tattoo-convention",
       "title": "Brighton Tattoo Convention",
       "date": "2027-02-27",
@@ -8372,6 +8851,30 @@
       "genre_source": "musicbrainz:b41b38d4-ef3e-4f37-8c75-cfe9af999696"
     },
     {
+      "id": "2027-03-01-daltons-kariti-vvaif-the-witchcraft-vagrancy-act",
+      "title": "Kariti + Vvaif + The Witchcraft & Vagrancy Act",
+      "date": "2027-03-01",
+      "venue": "Daltons",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Music",
+      "ticket_url": "https://www.daltonsbrighton.com/event-details/kariti-vvaif-the-witchcraft-vagrancy-act",
+      "last_seen": "2026-12-29"
+    },
+    {
+      "id": "2027-03-01-the-brunswick-open-mic-night",
+      "title": "Open Mic Night",
+      "date": "2027-03-01",
+      "venue": "The Brunswick",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Music",
+      "ticket_url": "https://www.brunswickpub.co.uk/event-details/open-mic-night-223",
+      "last_seen": "2026-12-29"
+    },
+    {
       "id": "2027-03-02-komedia-bring-your-own-baby-comedy-brighton",
       "title": "Bring Your Own Baby Comedy Brighton",
       "date": "2027-03-02",
@@ -8382,6 +8885,20 @@
       "category": "Comedy",
       "ticket_url": "https://www.komedia.co.uk/shows/bring-your-own-baby-comedy-brighton/?eid=21907",
       "last_seen": "2026-12-29"
+    },
+    {
+      "id": "2027-03-02-the-brunswick-jazz-jam",
+      "title": "Jazz Jam",
+      "date": "2027-03-02",
+      "venue": "The Brunswick",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Music",
+      "ticket_url": "https://www.brunswickpub.co.uk/event-details/jazz-jam-232",
+      "last_seen": "2026-12-29",
+      "genre": "Jazz, Soul & Funk",
+      "genre_source": "title"
     },
     {
       "id": "2027-03-02-the-brunswick-night-teacher-us-the-brunswick",
@@ -8956,6 +9473,18 @@
       "spotify": "73mSg0dykFyhvU96tb5xQV"
     },
     {
+      "id": "2027-03-08-the-brunswick-open-mic-night",
+      "title": "Open Mic Night",
+      "date": "2027-03-08",
+      "venue": "The Brunswick",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Music",
+      "ticket_url": "https://www.brunswickpub.co.uk/event-details/open-mic-night-224",
+      "last_seen": "2026-12-29"
+    },
+    {
       "id": "2027-03-09-komedia-jim-e-brown",
       "title": "Jim E. Brown",
       "date": "2027-03-09",
@@ -8967,6 +9496,20 @@
       "ticket_url": "https://komediabrighton.ticketsolve.com/shows/873668159/events/128667123",
       "last_seen": "2026-12-29",
       "spotify": "6DeLyy3rTPFUgp2jDnKBKR"
+    },
+    {
+      "id": "2027-03-09-the-brunswick-jazz-jam",
+      "title": "Jazz Jam",
+      "date": "2027-03-09",
+      "venue": "The Brunswick",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Music",
+      "ticket_url": "https://www.brunswickpub.co.uk/event-details/jazz-jam-233",
+      "last_seen": "2026-12-29",
+      "genre": "Jazz, Soul & Funk",
+      "genre_source": "title"
     },
     {
       "id": "2027-03-10-the-old-market-nouvelle-vague-a-date-with-depeche-mode-tour",
@@ -9215,6 +9758,18 @@
       "last_seen": "2026-12-29"
     },
     {
+      "id": "2027-03-12-chalk-cleopatrick",
+      "title": "cleopatrick",
+      "date": "2027-03-12",
+      "venue": "CHALK",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Music",
+      "ticket_url": "https://link.dice.fm/kbf36d70d07f",
+      "last_seen": "2026-12-29"
+    },
+    {
       "id": "2027-03-12-caroline-of-brunswick-creatures",
       "title": "Creatures",
       "date": "2027-03-12",
@@ -9446,6 +10001,18 @@
       "genre_source": "musicbrainz:9403a688-503e-464e-bb37-84626c57bb42"
     },
     {
+      "id": "2027-03-13-chalk-django-django",
+      "title": "Django Django",
+      "date": "2027-03-13",
+      "venue": "CHALK",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Club",
+      "ticket_url": "https://link.dice.fm/Ebaafd9b7d36",
+      "last_seen": "2026-12-29"
+    },
+    {
       "id": "2027-03-13-caroline-of-brunswick-battle-hymns-free",
       "title": "Battle Hymns",
       "date": "2027-03-13",
@@ -9623,6 +10190,21 @@
       "last_seen": "2026-12-29"
     },
     {
+      "id": "2027-03-15-chalk-everything-everything",
+      "title": "Everything Everything",
+      "date": "2027-03-15",
+      "venue": "CHALK",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Music",
+      "ticket_url": "https://link.dice.fm/Rb2ce9fe60d5",
+      "last_seen": "2026-12-29",
+      "spotify": "1HOeqtP7tHkKNJNLzQ2tnr",
+      "genre": "Indie & Rock",
+      "genre_source": "wikidata:Q1382296"
+    },
+    {
       "id": "2027-03-15-daltons-interviews-with-rat-scabies-and-rose-mcdowall-and-audience-q-a",
       "title": "Interviews with Rat Scabies and Rose McDowall (and Audience Q&A)",
       "date": "2027-03-15",
@@ -9632,6 +10214,18 @@
       "finish_time": "",
       "category": "Talk",
       "ticket_url": "https://www.daltonsbrighton.com/event-details/interviews-with-rat-scabies-and-rose-mcdowall-and-audience-q-a",
+      "last_seen": "2026-12-29"
+    },
+    {
+      "id": "2027-03-15-the-brunswick-open-mic-night",
+      "title": "Open Mic Night",
+      "date": "2027-03-15",
+      "venue": "The Brunswick",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Music",
+      "ticket_url": "https://www.brunswickpub.co.uk/event-details/open-mic-night-225",
       "last_seen": "2026-12-29"
     },
     {
@@ -9658,6 +10252,20 @@
       "category": "Music",
       "ticket_url": "https://www.axs.com/uk/events/1697384/chinchilla-tickets",
       "last_seen": "2026-12-29"
+    },
+    {
+      "id": "2027-03-16-the-brunswick-jazz-jam",
+      "title": "Jazz Jam",
+      "date": "2027-03-16",
+      "venue": "The Brunswick",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Music",
+      "ticket_url": "https://www.brunswickpub.co.uk/event-details/jazz-jam-234",
+      "last_seen": "2026-12-29",
+      "genre": "Jazz, Soul & Funk",
+      "genre_source": "title"
     },
     {
       "id": "2027-03-16-the-hope-ruin-solemn-brigham-of-marlowe",
@@ -9737,6 +10345,18 @@
       "finish_time": "",
       "category": "Comedy",
       "ticket_url": "https://komediabrighton.ticketsolve.com/shows/873521937/events/128668226",
+      "last_seen": "2026-12-29"
+    },
+    {
+      "id": "2027-03-18-chalk-david-cross",
+      "title": "David Cross",
+      "date": "2027-03-18",
+      "venue": "CHALK",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Music",
+      "ticket_url": "https://link.dice.fm/A50d657678ff",
       "last_seen": "2026-12-29"
     },
     {
@@ -9826,6 +10446,18 @@
       "finish_time": "04:00",
       "category": "Club",
       "ticket_url": "https://quarters.seetickets.com/event/oden-fatzo-live-/quarters/3770376",
+      "last_seen": "2026-12-29"
+    },
+    {
+      "id": "2027-03-19-chalk-henge",
+      "title": "Henge",
+      "date": "2027-03-19",
+      "venue": "CHALK",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Music",
+      "ticket_url": "https://link.dice.fm/g355d148495f",
       "last_seen": "2026-12-29"
     },
     {
@@ -9974,6 +10606,20 @@
       "last_seen": "2026-12-29"
     },
     {
+      "id": "2027-03-20-chalk-4am-kru",
+      "title": "4am Kru",
+      "date": "2027-03-20",
+      "venue": "CHALK",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Music",
+      "ticket_url": "https://link.dice.fm/u8bdddb44392",
+      "last_seen": "2026-12-29",
+      "status": "SOLD OUT",
+      "spotify": "7nrVhzPUJsigF7rt9BL9jQ"
+    },
+    {
       "id": "2027-03-20-caroline-of-brunswick-get-your-rocks-off-karaoke-free",
       "title": "Get Your Rocks Off Karaoke",
       "date": "2027-03-20",
@@ -9999,6 +10645,20 @@
       "category": "Music",
       "ticket_url": "https://dice.fm/event/6b1c147b66c35a00014cafde",
       "last_seen": "2026-12-29"
+    },
+    {
+      "id": "2027-03-20-the-brunswick-saturday-afternoon-jazz-jam",
+      "title": "Saturday Afternoon Jazz Jam",
+      "date": "2027-03-20",
+      "venue": "The Brunswick",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Music",
+      "ticket_url": "https://www.brunswickpub.co.uk/event-details/saturday-afternoon-jazz-jam-25",
+      "last_seen": "2026-12-29",
+      "genre": "Jazz, Soul & Funk",
+      "genre_source": "title"
     },
     {
       "id": "2027-03-20-the-hope-ruin-david-devant-and-his-spirit-wife-would-be-goods",
@@ -10076,6 +10736,18 @@
       "last_seen": "2026-12-29"
     },
     {
+      "id": "2027-03-22-the-brunswick-open-mic-night",
+      "title": "Open Mic Night",
+      "date": "2027-03-22",
+      "venue": "The Brunswick",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Music",
+      "ticket_url": "https://www.brunswickpub.co.uk/event-details/open-mic-night-226",
+      "last_seen": "2026-12-29"
+    },
+    {
       "id": "2027-03-22-the-hope-ruin-burglar",
       "title": "Burglar",
       "date": "2027-03-22",
@@ -10116,6 +10788,20 @@
       "spotify": "73a6pNH4YtLNgDbPQwXveo",
       "genre": "Pop",
       "genre_source": "musicbrainz:4b462375-c508-432a-8c88-ceeec38b16ae"
+    },
+    {
+      "id": "2027-03-23-the-brunswick-jazz-jam",
+      "title": "Jazz Jam",
+      "date": "2027-03-23",
+      "venue": "The Brunswick",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Music",
+      "ticket_url": "https://www.brunswickpub.co.uk/event-details/jazz-jam-235",
+      "last_seen": "2026-12-29",
+      "genre": "Jazz, Soul & Funk",
+      "genre_source": "title"
     },
     {
       "id": "2027-03-24-brighton-centre-the-jacksons",
@@ -10341,6 +11027,18 @@
       "last_seen": "2026-12-29"
     },
     {
+      "id": "2027-03-26-chalk-dirty-dc",
+      "title": "Dirty DC",
+      "date": "2027-03-26",
+      "venue": "CHALK",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Music",
+      "ticket_url": "https://link.dice.fm/Le35afbd04a5",
+      "last_seen": "2026-12-29"
+    },
+    {
       "id": "2027-03-26-caroline-of-brunswick-80s-re-mix",
       "title": "80s RE-MIX",
       "date": "2027-03-26",
@@ -10493,9 +11191,9 @@
       "time": "",
       "finish_time": "",
       "category": "Music",
-      "ticket_url": "https://www.axs.com/uk/events/1695417/opus-kink-tickets",
-      "promoter": "JOY. Concerts",
+      "ticket_url": "https://link.dice.fm/Eea22ad224d5",
       "last_seen": "2026-12-29",
+      "promoter": "JOY. Concerts",
       "spotify": "1qDKbZJLaLlsaI7e6mHqm3"
     },
     {
@@ -10576,14 +11274,14 @@
     },
     {
       "id": "2027-03-28-daltons-beyond-extinction-salem-trials-devilhusk",
-      "title": "Beyond Extinction + Salem Trials + Devilhusk",
+      "title": "Beyond Extinction + Salem Trials + Devilhusk + As the World Dies",
       "date": "2027-03-28",
       "venue": "Daltons",
       "source": "discovery",
       "time": "",
       "finish_time": "",
       "category": "Music",
-      "ticket_url": "https://www.daltonsbrighton.com/event-details/beyond-extinction-salem-trials-devilhusk",
+      "ticket_url": "https://www.daltonsbrighton.com/event-details/beyond-extinction-salem-trials-devilhusk-as-the-world-dies",
       "last_seen": "2026-12-29",
       "spotify": "38vt0CiehYk43Nu6xcfKXk"
     },
@@ -10609,6 +11307,18 @@
       "finish_time": "",
       "category": "Music",
       "ticket_url": "https://www.daltonsbrighton.com/event-details/take-breath-alchemize",
+      "last_seen": "2026-12-29"
+    },
+    {
+      "id": "2027-03-29-the-brunswick-open-mic-night",
+      "title": "Open Mic Night",
+      "date": "2027-03-29",
+      "venue": "The Brunswick",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Music",
+      "ticket_url": "https://www.brunswickpub.co.uk/event-details/open-mic-night-227",
       "last_seen": "2026-12-29"
     },
     {
@@ -10654,6 +11364,20 @@
         "2027-03-30-brighton-dome-children-family-andy-and-the-odd-socks-plus-special-guests-tue-30-mar-concert-hall-from-24-find-tickets"
       ],
       "venue_label": "Children & Family"
+    },
+    {
+      "id": "2027-03-30-the-brunswick-jazz-jam",
+      "title": "Jazz Jam",
+      "date": "2027-03-30",
+      "venue": "The Brunswick",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Music",
+      "ticket_url": "https://www.brunswickpub.co.uk/event-details/jazz-jam-236",
+      "last_seen": "2026-12-29",
+      "genre": "Jazz, Soul & Funk",
+      "genre_source": "title"
     },
     {
       "id": "2027-03-30-the-brunswick-kendall-lujan-the-brunswick",
@@ -10776,6 +11500,22 @@
       "last_seen": "2026-12-29"
     },
     {
+      "id": "2027-04-01-chalk-madra-salach",
+      "title": "Madra Salach",
+      "date": "2027-04-01",
+      "venue": "CHALK",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Music",
+      "ticket_url": "https://chalkvenue.com/event/madra-salach-2027-04-01",
+      "last_seen": "2026-12-29",
+      "status": "SOLD OUT",
+      "spotify": "4ndHOxgaVPMt9xqdNzldgp",
+      "genre": "Folk & Country",
+      "genre_source": "musicbrainz:83d40c8f-6940-4510-864e-6126644a44f3"
+    },
+    {
       "id": "2027-04-02-concorde-2-the-big-indie-fest",
       "title": "The Big Indie Fest",
       "date": "2027-04-02",
@@ -10851,6 +11591,18 @@
       "finish_time": "",
       "category": "Music",
       "ticket_url": "https://link.dice.fm/Z106d3723fcb",
+      "last_seen": "2026-12-29"
+    },
+    {
+      "id": "2027-04-02-chalk-the-chris-stapleton-experience",
+      "title": "The Chris Stapleton Experience",
+      "date": "2027-04-02",
+      "venue": "CHALK",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Music",
+      "ticket_url": "https://link.dice.fm/y3b21e210723",
       "last_seen": "2026-12-29"
     },
     {
@@ -11351,6 +12103,18 @@
       "finish_time": "",
       "category": "Comedy",
       "ticket_url": "https://komediabrighton.ticketsolve.com/shows/873622740/events/128665275",
+      "last_seen": "2026-12-29"
+    },
+    {
+      "id": "2027-04-09-a-l-p-h-a-b-e-t-the-wild-things",
+      "title": "The Wild Things",
+      "date": "2027-04-09",
+      "venue": "A L P H A B E T",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Music",
+      "ticket_url": "https://tickets.thewildthingsband.com/events/thewildthingsband/2553363",
       "last_seen": "2026-12-29"
     },
     {
@@ -12004,14 +12768,14 @@
     },
     {
       "id": "2027-04-19-daltons-gential-shame",
-      "title": "Gential Shame",
+      "title": "Genital Shame",
       "date": "2027-04-19",
       "venue": "Daltons",
       "source": "discovery",
       "time": "",
       "finish_time": "",
       "category": "Music",
-      "ticket_url": "https://www.daltonsbrighton.com/event-details/gential-shame",
+      "ticket_url": "https://www.daltonsbrighton.com/event-details/genital-shame",
       "last_seen": "2026-12-29"
     },
     {
@@ -15019,7 +15783,7 @@
   "discovery_report": {
     "calendars_loaded": 10,
     "calendars": 10,
-    "events_found": 684,
+    "events_found": 736,
     "rivalcults_unknown_venues": []
   }
 }

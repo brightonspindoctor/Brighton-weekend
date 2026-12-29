@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-09-komedia-private-hire@brightonweekend.co.uk
+DTSTAMP:20270109T000000Z
+DTSTART:20270109T190000Z
+DTEND:20270109T220000Z
+SUMMARY:Private Hire
+LOCATION:Komedia\, Brighton
+DESCRIPTION:Tickets: https://www.komedia.co.uk/shows/private-hire/?eid=2210
+ 2\nMore: https://brightonweekend.co.uk/e/2027-01-09-komedia-private-hire/
+URL:https://brightonweekend.co.uk/e/2027-01-09-komedia-private-hire/
+END:VEVENT
+END:VCALENDAR

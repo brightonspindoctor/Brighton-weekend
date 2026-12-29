@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-16-the-brunswick-loud-women-weekender@brightonweekend.co.uk
+DTSTAMP:20270116T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:LOUD WOMEN weekender
+LOCATION:The Brunswick\, Brighton
+DESCRIPTION:Tickets: https://www.brunswickpub.co.uk/event-details/loud-wome
+ n-weekender-1\nMore: https://brightonweekend.co.uk/e/2027-01-16-the-brunsw
+ ick-loud-women-weekender/
+URL:https://brightonweekend.co.uk/e/2027-01-16-the-brunswick-loud-women-wee
+ kender/
+END:VEVENT
+END:VCALENDAR

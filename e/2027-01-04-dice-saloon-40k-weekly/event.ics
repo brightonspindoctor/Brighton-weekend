@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-04-dice-saloon-40k-weekly@brightonweekend.co.uk
+DTSTAMP:20270104T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:40K Weekly
+LOCATION:Dice Saloon\, Brighton
+DESCRIPTION:Tickets: https://dicesaloon.co.uk/products/40k-weekly-january-0
+ 4-2027\nMore: https://brightonweekend.co.uk/e/2027-01-04-dice-saloon-40k-w
+ eekly/
+URL:https://brightonweekend.co.uk/e/2027-01-04-dice-saloon-40k-weekly/
+END:VEVENT
+END:VCALENDAR

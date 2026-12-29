@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-23-a-l-p-h-a-b-e-t-big-squeeze@brightonweekend.co.uk
+DTSTAMP:20270123T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Big Squeeze
+LOCATION:A L P H A B E T\, Brighton
+DESCRIPTION:Tickets: https://dice.fm/event/6b1ff3de4ee284000166d80e\nMore: 
+ https://brightonweekend.co.uk/e/2027-01-23-a-l-p-h-a-b-e-t-big-squeeze/
+URL:https://brightonweekend.co.uk/e/2027-01-23-a-l-p-h-a-b-e-t-big-squeeze/
+END:VEVENT
+END:VCALENDAR

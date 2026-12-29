@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-16-amex-stadium-brighton-hove-albion-women-v-everton-women@brig
+ htonweekend.co.uk
+DTSTAMP:20270116T000000Z
+DTSTART:20270116T123000Z
+DTEND:20270116T153000Z
+SUMMARY:Brighton & Hove Albion Women v Everton Women
+LOCATION:Amex Stadium\, Brighton
+DESCRIPTION:Tickets: https://www.brightonandhovealbion.com/fixtures/womens\
+ nMore: https://brightonweekend.co.uk/e/2027-01-16-amex-stadium-brighton-ho
+ ve-albion-women-v-everton-women/
+URL:https://brightonweekend.co.uk/e/2027-01-16-amex-stadium-brighton-hove-a
+ lbion-women-v-everton-women/
+END:VEVENT
+END:VCALENDAR

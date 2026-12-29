@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-15-chalk-everything-everything@brightonweekend.co.uk
+DTSTAMP:20270315T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Everything Everything
+LOCATION:CHALK\, Brighton
+DESCRIPTION:Tickets: https://link.dice.fm/Rb2ce9fe60d5\nMore: https://brigh
+ tonweekend.co.uk/e/2027-03-15-chalk-everything-everything/
+URL:https://brightonweekend.co.uk/e/2027-03-15-chalk-everything-everything/
+END:VEVENT
+END:VCALENDAR

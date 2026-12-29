@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-20-the-brunswick-saturday-afternoon-jazz-jam@brightonweekend.co
+ .uk
+DTSTAMP:20270320T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Saturday Afternoon Jazz Jam
+LOCATION:The Brunswick\, Brighton
+DESCRIPTION:Tickets: https://www.brunswickpub.co.uk/event-details/saturday-
+ afternoon-jazz-jam-25\nMore: https://brightonweekend.co.uk/e/2027-03-20-th
+ e-brunswick-saturday-afternoon-jazz-jam/
+URL:https://brightonweekend.co.uk/e/2027-03-20-the-brunswick-saturday-after
+ noon-jazz-jam/
+END:VEVENT
+END:VCALENDAR

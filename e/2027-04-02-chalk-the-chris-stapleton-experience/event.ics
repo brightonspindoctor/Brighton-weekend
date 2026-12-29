@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-02-chalk-the-chris-stapleton-experience@brightonweekend.co.uk
+DTSTAMP:20270402T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:The Chris Stapleton Experience
+LOCATION:CHALK\, Brighton
+DESCRIPTION:Tickets: https://link.dice.fm/y3b21e210723\nMore: https://brigh
+ tonweekend.co.uk/e/2027-04-02-chalk-the-chris-stapleton-experience/
+URL:https://brightonweekend.co.uk/e/2027-04-02-chalk-the-chris-stapleton-ex
+ perience/
+END:VEVENT
+END:VCALENDAR

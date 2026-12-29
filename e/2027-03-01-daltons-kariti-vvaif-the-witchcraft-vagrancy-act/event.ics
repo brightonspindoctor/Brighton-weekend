@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-01-daltons-kariti-vvaif-the-witchcraft-vagrancy-act@brightonwee
+ kend.co.uk
+DTSTAMP:20270301T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Kariti + Vvaif + The Witchcraft & Vagrancy Act
+LOCATION:Daltons\, Brighton
+DESCRIPTION:Tickets: https://www.daltonsbrighton.com/event-details/kariti-v
+ vaif-the-witchcraft-vagrancy-act\nMore: https://brightonweekend.co.uk/e/20
+ 27-03-01-daltons-kariti-vvaif-the-witchcraft-vagrancy-act/
+URL:https://brightonweekend.co.uk/e/2027-03-01-daltons-kariti-vvaif-the-wit
+ chcraft-vagrancy-act/
+END:VEVENT
+END:VCALENDAR

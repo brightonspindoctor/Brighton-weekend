@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-17-daltons-sold-out-interview-with-christopher-eccleston-audien
+ ce-q-a@brightonweekend.co.uk
+DTSTAMP:20270217T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Interview with Christopher Eccleston (& Audience Q&A)
+LOCATION:Daltons\, Brighton
+DESCRIPTION:Tickets: https://www.daltonsbrighton.com/event-details/sold-out
+ -interview-with-christopher-eccleston-audience-q-a\nMore: https://brighton
+ weekend.co.uk/e/2027-02-17-daltons-sold-out-interview-with-christopher-ecc
+ leston-audience-q-a/
+URL:https://brightonweekend.co.uk/e/2027-02-17-daltons-sold-out-interview-w
+ ith-christopher-eccleston-audience-q-a/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-24-daltons-body-crisis-barriers-infinite-ammo@brightonweekend.c
+ o.uk
+DTSTAMP:20270124T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Body Crisis + Barriers + Infinite Ammo
+LOCATION:Daltons\, Brighton
+DESCRIPTION:Tickets: https://www.daltonsbrighton.com/event-details/body-cri
+ sis-barriers-infinite-ammo\nMore: https://brightonweekend.co.uk/e/2027-01-
+ 24-daltons-body-crisis-barriers-infinite-ammo/
+URL:https://brightonweekend.co.uk/e/2027-01-24-daltons-body-crisis-barriers
+ -infinite-ammo/
+END:VEVENT
+END:VCALENDAR

@@ -1081,8 +1081,9 @@
  },
  "https://chalkvenue.com/event/4am-kru-2027-03-20|2027-03-20|4am kru": {
   "url": "https://link.dice.fm/u8bdddb44392",
-  "sold": false,
-  "checked": "2026-12-19"
+  "sold": true,
+  "checked": "2026-12-29",
+  "why": "seller data says sold out (dice.fm)"
  },
  "https://chalkvenue.com/event/alborosie|2027-05-23|alborosie": {
   "url": "https://link.dice.fm/Sb15b26b1a47",
@@ -1153,7 +1154,7 @@
  "https://chalkvenue.com/event/cleopatrick-2027-03-12|2027-03-12|cleopatrick": {
   "url": "https://link.dice.fm/kbf36d70d07f",
   "sold": false,
-  "checked": "2026-12-19"
+  "checked": "2026-12-29"
  },
  "https://chalkvenue.com/event/cody-pennington-country-show-2027-04-15|2027-04-15|cody pennington country show": {
   "url": "https://link.dice.fm/D992d638f39c",
@@ -1168,7 +1169,7 @@
  "https://chalkvenue.com/event/david-cross-2027-03-18|2027-03-18|david cross": {
   "url": "https://link.dice.fm/A50d657678ff",
   "sold": false,
-  "checked": "2026-12-19"
+  "checked": "2026-12-29"
  },
  "https://chalkvenue.com/event/definitely-oasis-2027-02-18|2027-02-18|definitely oasis": {
   "url": "https://link.dice.fm/d9be773f46dc",
@@ -1188,12 +1189,12 @@
  "https://chalkvenue.com/event/dirty-dc-1|2027-03-26|dirty dc": {
   "url": "https://link.dice.fm/Le35afbd04a5",
   "sold": false,
-  "checked": "2026-12-19"
+  "checked": "2026-12-29"
  },
  "https://chalkvenue.com/event/django-django-2027-03-13|2027-03-13|django django": {
   "url": "https://link.dice.fm/Ebaafd9b7d36",
   "sold": false,
-  "checked": "2026-12-19"
+  "checked": "2026-12-29"
  },
  "https://chalkvenue.com/event/dmas-2027-01-29|2027-01-29|dmas": {
   "url": null,
@@ -1208,7 +1209,7 @@
  "https://chalkvenue.com/event/everything-everything-2027-03-15|2027-03-15|everything everything": {
   "url": "https://link.dice.fm/Rb2ce9fe60d5",
   "sold": false,
-  "checked": "2026-12-19"
+  "checked": "2026-12-29"
  },
  "https://chalkvenue.com/event/fatpoppadaddys-gaming-special-2027-01-18|2027-01-18|fatpoppadaddys gaming special": {
   "url": null,
@@ -1248,7 +1249,7 @@
  "https://chalkvenue.com/event/henge-1|2027-03-19|henge": {
   "url": "https://link.dice.fm/g355d148495f",
   "sold": false,
-  "checked": "2026-12-19"
+  "checked": "2026-12-29"
  },
  "https://chalkvenue.com/event/hot-chip-2027-01-11|2027-01-11|hot chip": {
   "url": null,
@@ -1279,8 +1280,8 @@
  "https://chalkvenue.com/event/madra-salach-2027-04-01|2027-04-01|madra salach": {
   "url": null,
   "sold": true,
-  "checked": "2026-12-23",
-  "why": "label, no live booking button: SOLD OUT JOIN THE WAITING LIST (chalkvenue.com)"
+  "checked": "2026-12-29",
+  "why": "seller data says sold out (chalkvenue.com)"
  },
  "https://chalkvenue.com/event/malevolence-2027-02-09|2027-02-09|malevolence": {
   "url": "https://link.dice.fm/adcfc0ff9aa0",
@@ -1295,7 +1296,7 @@
  "https://chalkvenue.com/event/opus-kink-2027-03-27|2027-03-27|opus kink": {
   "url": "https://link.dice.fm/Eea22ad224d5",
   "sold": false,
-  "checked": "2026-12-19"
+  "checked": "2026-12-29"
  },
  "https://chalkvenue.com/event/orchards-2027-02-27|2027-02-27|orchards": {
   "url": "https://link.dice.fm/I9b5e2b633a1",
@@ -1325,7 +1326,7 @@
  "https://chalkvenue.com/event/the-chris-stapleton-experience-2027-04-02|2027-04-02|the chris stapleton experience": {
   "url": "https://link.dice.fm/y3b21e210723",
   "sold": false,
-  "checked": "2026-12-19"
+  "checked": "2026-12-29"
  },
  "https://chalkvenue.com/event/the-dualers-2027-06-12|2027-06-12|the dualers": {
   "url": "https://link.dice.fm/I40e5cccca97",
@@ -1812,6 +1813,16 @@
   "url": null,
   "sold": false,
   "checked": "2026-12-28"
+ },
+ "https://dicesaloon.co.uk/products/40k-crusade-beginner-friendly-january-11-2027|2027-01-11|40k crusade beginner friendly": {
+  "url": null,
+  "sold": null,
+  "checked": "2026-12-29"
+ },
+ "https://dicesaloon.co.uk/products/40k-weekly-january-04-2027|2027-01-04|40k weekly": {
+  "url": null,
+  "sold": null,
+  "checked": "2026-12-29"
  },
  "https://dicesaloon.co.uk/products/arkham-horror-the-card-game-hemlock-vale-campaign-hemlock-house-08-01|2027-01-08|arkham horror the card game hemlock vale campaign hemlock house": {
   "url": null,
@@ -2974,6 +2985,11 @@
   "sold": false,
   "checked": "2026-12-26"
  },
+ "https://www.alphabetbrighton.com/listings/apr-9-the-wild-things|2027-04-09|the wild things": {
+  "url": "https://tickets.thewildthingsband.com/events/thewildthingsband/2553363",
+  "sold": false,
+  "checked": "2026-12-29"
+ },
  "https://www.alphabetbrighton.com/listings/dec-31-nye-special-take-out-the-trash|2026-12-31|nye special take out the trash": {
   "url": "https://link.dice.fm/J85d39aff5e6",
   "sold": null,
@@ -3010,6 +3026,11 @@
   "sold": null,
   "checked": "2026-12-27"
  },
+ "https://www.alphabetbrighton.com/listings/feb-27-spirit-of-acid-jazz-40th-anniversary|2027-02-27|spirit of acid jazz 40th anniversary": {
+  "url": "https://www.eventbrite.co.uk/e/the-spirit-of-acid-jazz-special-edition-tickets-2006639048411",
+  "sold": false,
+  "checked": "2026-12-29"
+ },
  "https://www.alphabetbrighton.com/listings/feb-4-karate-boogaloo|2027-02-04|karate boogaloo": {
   "url": "https://link.dice.fm/n93913c2f8b9",
   "sold": false,
@@ -3029,6 +3050,11 @@
   "url": "https://link.dice.fm/HguYIHRRJ7b",
   "sold": false,
   "checked": "2026-12-27"
+ },
+ "https://www.alphabetbrighton.com/listings/jan-23-late-big-squeeze|2027-01-23|big squeeze": {
+  "url": "https://dice.fm/event/6b1ff3de4ee284000166d80e",
+  "sold": false,
+  "checked": "2026-12-29"
  },
  "https://www.alphabetbrighton.com/listings/jan-23-oral-habit|2027-01-23|oral habit": {
   "url": "https://dice.fm/event/6acf9d063bd6260001cac95d",
@@ -3510,6 +3536,11 @@
   "sold": false,
   "checked": "2026-12-28"
  },
+ "https://www.brightonandhovealbion.com/fixtures/womens|2027-01-16|brighton hove albion women v everton women": {
+  "url": null,
+  "sold": null,
+  "checked": "2026-12-29"
+ },
  "https://www.brunswickpub.co.uk/event-details/adam-otmar-yellow-bellied-sapsucker-tour|2027-04-08|adam otmar yellow bellied sapsucker tour": {
   "url": null,
   "sold": null,
@@ -3569,6 +3600,11 @@
   "url": null,
   "sold": null,
   "checked": "2026-12-27"
+ },
+ "https://www.brunswickpub.co.uk/event-details/bluegrass-open-mic|2027-01-24|bluegrass open mic": {
+  "url": null,
+  "sold": null,
+  "checked": "2026-12-29"
  },
  "https://www.brunswickpub.co.uk/event-details/blues-corporation-new-years-charity-gig-3|2027-01-01|blues corporation new years charity gig": {
   "url": null,
@@ -3630,6 +3666,11 @@
   "sold": null,
   "checked": "2026-12-26"
  },
+ "https://www.brunswickpub.co.uk/event-details/dissent-2|2027-01-22|dissent": {
+  "url": null,
+  "sold": null,
+  "checked": "2026-12-29"
+ },
  "https://www.brunswickpub.co.uk/event-details/dubinski-scot-live-at-the-brunswick|2027-04-09|dubinski scot": {
   "url": null,
   "sold": null,
@@ -3690,12 +3731,82 @@
   "sold": null,
   "checked": "2026-12-29"
  },
+ "https://www.brunswickpub.co.uk/event-details/jayne-pomplas-jez-hellard|2027-01-02|jayne pomplas jez hellard": {
+  "url": null,
+  "sold": null,
+  "checked": "2026-12-29"
+ },
  "https://www.brunswickpub.co.uk/event-details/jazz-jam-223|2026-12-29|jazz jam": {
   "url": null,
   "sold": null,
   "checked": "2026-12-29"
  },
  "https://www.brunswickpub.co.uk/event-details/jazz-jam-224|2027-01-04|jazz jam": {
+  "url": null,
+  "sold": null,
+  "checked": "2026-12-29"
+ },
+ "https://www.brunswickpub.co.uk/event-details/jazz-jam-224|2027-01-05|jazz jam": {
+  "url": null,
+  "sold": null,
+  "checked": "2026-12-29"
+ },
+ "https://www.brunswickpub.co.uk/event-details/jazz-jam-225|2027-01-12|jazz jam": {
+  "url": null,
+  "sold": null,
+  "checked": "2026-12-29"
+ },
+ "https://www.brunswickpub.co.uk/event-details/jazz-jam-226|2027-01-19|jazz jam": {
+  "url": null,
+  "sold": null,
+  "checked": "2026-12-29"
+ },
+ "https://www.brunswickpub.co.uk/event-details/jazz-jam-227|2027-01-26|jazz jam": {
+  "url": null,
+  "sold": null,
+  "checked": "2026-12-29"
+ },
+ "https://www.brunswickpub.co.uk/event-details/jazz-jam-228|2027-02-02|jazz jam": {
+  "url": null,
+  "sold": null,
+  "checked": "2026-12-29"
+ },
+ "https://www.brunswickpub.co.uk/event-details/jazz-jam-229|2027-02-09|jazz jam": {
+  "url": null,
+  "sold": null,
+  "checked": "2026-12-29"
+ },
+ "https://www.brunswickpub.co.uk/event-details/jazz-jam-230|2027-02-16|jazz jam": {
+  "url": null,
+  "sold": null,
+  "checked": "2026-12-29"
+ },
+ "https://www.brunswickpub.co.uk/event-details/jazz-jam-231|2027-02-23|jazz jam": {
+  "url": null,
+  "sold": null,
+  "checked": "2026-12-29"
+ },
+ "https://www.brunswickpub.co.uk/event-details/jazz-jam-232|2027-03-02|jazz jam": {
+  "url": null,
+  "sold": null,
+  "checked": "2026-12-29"
+ },
+ "https://www.brunswickpub.co.uk/event-details/jazz-jam-233|2027-03-09|jazz jam": {
+  "url": null,
+  "sold": null,
+  "checked": "2026-12-29"
+ },
+ "https://www.brunswickpub.co.uk/event-details/jazz-jam-234|2027-03-16|jazz jam": {
+  "url": null,
+  "sold": null,
+  "checked": "2026-12-29"
+ },
+ "https://www.brunswickpub.co.uk/event-details/jazz-jam-235|2027-03-23|jazz jam": {
+  "url": null,
+  "sold": null,
+  "checked": "2026-12-29"
+ },
+ "https://www.brunswickpub.co.uk/event-details/jazz-jam-236|2027-03-30|jazz jam": {
   "url": null,
   "sold": null,
   "checked": "2026-12-29"
@@ -3719,6 +3830,16 @@
   "url": null,
   "sold": null,
   "checked": "2026-12-27"
+ },
+ "https://www.brunswickpub.co.uk/event-details/loud-women-weekender-1|2027-01-16|loud women weekender": {
+  "url": null,
+  "sold": null,
+  "checked": "2026-12-29"
+ },
+ "https://www.brunswickpub.co.uk/event-details/loud-women-weekender|2027-01-15|loud women weekender": {
+  "url": null,
+  "sold": null,
+  "checked": "2026-12-29"
  },
  "https://www.brunswickpub.co.uk/event-details/machine-learning-24|2027-01-31|machine learning": {
   "url": null,
@@ -3765,6 +3886,66 @@
   "sold": null,
   "checked": "2026-12-29"
  },
+ "https://www.brunswickpub.co.uk/event-details/open-mic-night-216|2027-01-11|open mic night": {
+  "url": null,
+  "sold": null,
+  "checked": "2026-12-29"
+ },
+ "https://www.brunswickpub.co.uk/event-details/open-mic-night-217|2027-01-18|open mic night": {
+  "url": null,
+  "sold": null,
+  "checked": "2026-12-29"
+ },
+ "https://www.brunswickpub.co.uk/event-details/open-mic-night-218|2027-01-25|open mic night": {
+  "url": null,
+  "sold": null,
+  "checked": "2026-12-29"
+ },
+ "https://www.brunswickpub.co.uk/event-details/open-mic-night-219|2027-02-01|open mic night": {
+  "url": null,
+  "sold": null,
+  "checked": "2026-12-29"
+ },
+ "https://www.brunswickpub.co.uk/event-details/open-mic-night-220|2027-02-08|open mic night": {
+  "url": null,
+  "sold": null,
+  "checked": "2026-12-29"
+ },
+ "https://www.brunswickpub.co.uk/event-details/open-mic-night-221|2027-02-15|open mic night": {
+  "url": null,
+  "sold": null,
+  "checked": "2026-12-29"
+ },
+ "https://www.brunswickpub.co.uk/event-details/open-mic-night-222|2027-02-22|open mic night": {
+  "url": null,
+  "sold": null,
+  "checked": "2026-12-29"
+ },
+ "https://www.brunswickpub.co.uk/event-details/open-mic-night-223|2027-03-01|open mic night": {
+  "url": null,
+  "sold": null,
+  "checked": "2026-12-29"
+ },
+ "https://www.brunswickpub.co.uk/event-details/open-mic-night-224|2027-03-08|open mic night": {
+  "url": null,
+  "sold": null,
+  "checked": "2026-12-29"
+ },
+ "https://www.brunswickpub.co.uk/event-details/open-mic-night-225|2027-03-15|open mic night": {
+  "url": null,
+  "sold": null,
+  "checked": "2026-12-29"
+ },
+ "https://www.brunswickpub.co.uk/event-details/open-mic-night-226|2027-03-22|open mic night": {
+  "url": null,
+  "sold": null,
+  "checked": "2026-12-29"
+ },
+ "https://www.brunswickpub.co.uk/event-details/open-mic-night-227|2027-03-29|open mic night": {
+  "url": null,
+  "sold": null,
+  "checked": "2026-12-29"
+ },
  "https://www.brunswickpub.co.uk/event-details/pete-williams-dexys-midnight-runners-founder-brighton-hove|2027-03-19|pete williams dexys midnight runners founder brighton hove": {
   "url": null,
   "sold": null,
@@ -3779,6 +3960,21 @@
   "url": null,
   "sold": null,
   "checked": "2026-12-27"
+ },
+ "https://www.brunswickpub.co.uk/event-details/saturday-afternoon-jazz-jam-23|2027-01-16|saturday afternoon jazz jam": {
+  "url": null,
+  "sold": null,
+  "checked": "2026-12-29"
+ },
+ "https://www.brunswickpub.co.uk/event-details/saturday-afternoon-jazz-jam-24|2027-02-20|saturday afternoon jazz jam": {
+  "url": null,
+  "sold": null,
+  "checked": "2026-12-29"
+ },
+ "https://www.brunswickpub.co.uk/event-details/saturday-afternoon-jazz-jam-25|2027-03-20|saturday afternoon jazz jam": {
+  "url": null,
+  "sold": null,
+  "checked": "2026-12-29"
  },
  "https://www.brunswickpub.co.uk/event-details/schools-back-bring-baby-drag-bingo|2027-09-16|school s back bring baby drag bingo": {
   "url": null,
@@ -3826,6 +4022,11 @@
   "checked": "2026-12-27"
  },
  "https://www.brunswickpub.co.uk/event-details/the-eastfield-quintet-2|2027-01-07|the eastfield quintet": {
+  "url": null,
+  "sold": null,
+  "checked": "2026-12-29"
+ },
+ "https://www.brunswickpub.co.uk/event-details/the-eastfield-quintet-2|2027-01-14|the eastfield quintet": {
   "url": null,
   "sold": null,
   "checked": "2026-12-29"
@@ -4193,6 +4394,11 @@
   "sold": null,
   "checked": "2026-12-28"
  },
+ "https://www.daltonsbrighton.com/event-details/beyond-extinction-salem-trials-devilhusk-as-the-world-dies|2027-03-28|beyond extinction salem trials devilhusk as the world dies": {
+  "url": null,
+  "sold": false,
+  "checked": "2026-12-29"
+ },
  "https://www.daltonsbrighton.com/event-details/beyond-extinction-salem-trials-devilhusk|2027-03-28|beyond extinction salem trials devilhusk": {
   "url": null,
   "sold": false,
@@ -4203,6 +4409,11 @@
   "sold": false,
   "checked": "2026-12-27"
  },
+ "https://www.daltonsbrighton.com/event-details/body-crisis-barriers-infinite-ammo|2027-01-24|body crisis barriers infinite ammo": {
+  "url": null,
+  "sold": null,
+  "checked": "2026-12-29"
+ },
  "https://www.daltonsbrighton.com/event-details/brightn-sleazy-fest-3-2027-07-16-13-00|2027-07-16|bright n sleazy fest 3": {
   "url": null,
   "sold": null,
@@ -4212,6 +4423,11 @@
   "url": "https://www.eventbrite.com/e/brighton-day-of-death-tickets-2000411184703?aff=oddtdtcreator",
   "sold": false,
   "checked": "2026-12-27"
+ },
+ "https://www.daltonsbrighton.com/event-details/brightons-next-drag-monarch-7-2027-01-22-19-00|2027-01-22|brightons next drag monarch 7": {
+  "url": null,
+  "sold": null,
+  "checked": "2026-12-29"
  },
  "https://www.daltonsbrighton.com/event-details/dead-flesh-kill-all-the-gentlemen-great-mother|2027-02-07|dead flesh kill all the gentlemen great mother": {
   "url": "https://dice.fm/event/ok2lnm-dead-flesh-11th-feb-daltons-brighton-brighton-tickets?dice_source=ee15ecdb&eventref=fb_oea&fbclid=IwY2xjawVggF1leHRuA2FlbQIxMABwZG9mAWJyaWQRMEtGOE96ZG5STTV6U0trNzRzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfAzjNUweyjCukHlg3dpoIerSkfKaFQCrGSSD-oMohdZThugmQKBCtP8P4s_M_aem_zstg3CM1upEDYOwuN_phhg",
@@ -4273,6 +4489,11 @@
   "sold": null,
   "checked": "2026-12-27"
  },
+ "https://www.daltonsbrighton.com/event-details/genital-shame|2027-04-19|genital shame": {
+  "url": null,
+  "sold": false,
+  "checked": "2026-12-29"
+ },
  "https://www.daltonsbrighton.com/event-details/gential-shame|2027-04-19|gential shame": {
   "url": null,
   "sold": false,
@@ -4318,6 +4539,11 @@
   "sold": false,
   "checked": "2026-11-18"
  },
+ "https://www.daltonsbrighton.com/event-details/kariti-vvaif-the-witchcraft-vagrancy-act|2027-03-01|kariti vvaif the witchcraft vagrancy act": {
+  "url": null,
+  "sold": false,
+  "checked": "2026-12-29"
+ },
  "https://www.daltonsbrighton.com/event-details/karma-police-radiohead-tribute-1|2027-01-23|karma police radiohead tribute": {
   "url": null,
   "sold": null,
@@ -4342,6 +4568,11 @@
   "url": "https://good-show.co.uk/events/london-original-76-punks-at-daltons-brighton-fktvjh",
   "sold": false,
   "checked": "2026-12-28"
+ },
+ "https://www.daltonsbrighton.com/event-details/long-suffering-wife-hitman-sheela-christian-le-surf-full-band|2027-01-20|long suffering wife hitman sheela christian le surf full band": {
+  "url": "https://www.seetickets.com/event/long-suffering-wife-support/daltons/3797590?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAaePmVpuB842i7TppZPTdwwTGOFP3QgbmGsN9kdLvjJtz3OacYF17pPL8HxLVA_aem_1AniQWpWmksnK2DZJxq65w",
+  "sold": null,
+  "checked": "2026-12-29"
  },
  "https://www.daltonsbrighton.com/event-details/maxi-maki-foolery-fundraiser|2027-02-01|maxi maki foolery fundraiser": {
   "url": "https://www.eventbrite.co.uk/e/maxi-maki-foolery-fundraiser-tickets-2005654272921?aff=ebdsshother&utm_share_source=listing_android&sg=21ca15c29a523d39c900872e02e9b339a04918cc5b30ac8535432e87fd2917644a06a8bdc8da32efa43f9bdf94b35002c68d9d693fb111650d04a3ea28d7dcb6d61b495c177d43982ad03416f09f&utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAacjj-GybOAKCyuX5TlS11IFmkjsZ0nBS34qQ7Q6CWuTbLo0Bt5vxuyg1D-y3Q_aem_tBdsNJmTVwrOykNG3wCUhA",
@@ -4387,6 +4618,11 @@
   "url": "https://tickets.stoomfest.com/events/teideeventslimited/2539862?trackingConsent=1",
   "sold": false,
   "checked": "2026-12-26"
+ },
+ "https://www.daltonsbrighton.com/event-details/sold-out-interview-with-christopher-eccleston-audience-q-a|2027-02-17|interview with christopher eccleston audience q a": {
+  "url": null,
+  "sold": null,
+  "checked": "2026-12-29"
  },
  "https://www.daltonsbrighton.com/event-details/sold-out-interview-with-laurence-rickard-and-an-audience-q-a|2027-02-18|interview with laurence rickard and an audience q a": {
   "url": null,
@@ -6174,6 +6410,21 @@
   "sold": null,
   "checked": "2026-12-27"
  },
+ "https://www.komedia.co.uk/shows/private-hire/?eid=22102|2027-01-09|private hire": {
+  "url": null,
+  "sold": null,
+  "checked": "2026-12-29"
+ },
+ "https://www.komedia.co.uk/shows/private-hire/?eid=22103|2027-01-14|private hire": {
+  "url": null,
+  "sold": null,
+  "checked": "2026-12-29"
+ },
+ "https://www.komedia.co.uk/shows/private-hire/?eid=22104|2027-01-23|private hire": {
+  "url": null,
+  "sold": null,
+  "checked": "2026-12-29"
+ },
  "https://www.komedia.co.uk/shows/record-fair/?eid=21257|2027-02-07|record fair": {
   "url": "https://komediabrighton.ticketsolve.com/shows/873541722/events/128665521",
   "sold": null,
@@ -7323,7 +7574,17 @@
   "sold": false,
   "checked": "2026-12-29"
  },
+ "https://www.tickettailor.com/events/thedicemeeple/2588747|2027-01-11|td m meet play laugh palmeira": {
+  "url": null,
+  "sold": false,
+  "checked": "2026-12-29"
+ },
  "https://www.tickettailor.com/events/thedicemeeple/2588747|2027-01-14|td m meet play laugh palmeira": {
+  "url": null,
+  "sold": false,
+  "checked": "2026-12-29"
+ },
+ "https://www.tickettailor.com/events/thedicemeeple/2596324|2027-01-18|td m meet play laugh palmeira": {
   "url": null,
   "sold": false,
   "checked": "2026-12-29"
@@ -7334,6 +7595,11 @@
   "checked": "2026-12-29"
  },
  "https://www.tickettailor.com/events/thedicemeeple/2596325|2027-01-27|td m meet play laugh beerbelly": {
+  "url": null,
+  "sold": false,
+  "checked": "2026-12-29"
+ },
+ "https://www.tickettailor.com/events/thedicemeeple/2596326|2027-01-25|td m meet play laugh palmeira": {
   "url": null,
   "sold": false,
   "checked": "2026-12-29"
