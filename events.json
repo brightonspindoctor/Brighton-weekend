@@ -2613,6 +2613,17 @@
       "last_seen": "2026-12-29"
     },
     {
+      "id": "2027-01-16-amex-stadium-brighton-hove-albion-women-v-everton-women",
+      "title": "Brighton & Hove Albion Women v Everton Women",
+      "date": "2027-01-16",
+      "venue": "Amex Stadium",
+      "source": "manual",
+      "time": "12:30",
+      "category": "Sport",
+      "ticket_url": "https://www.brightonandhovealbion.com/fixtures/womens",
+      "last_seen": "2026-12-29"
+    },
+    {
       "id": "2027-01-16-komedia-lovers-ii-friends-90s-00s-day-party",
       "title": "Lovers II Friends – 90s/00s Day Party",
       "date": "2027-01-16",
@@ -6786,19 +6797,6 @@
       "last_seen": "2026-12-29"
     },
     {
-      "id": "2027-02-16-the-prince-albert-grote-geelstart",
-      "title": "Grote Geelstart",
-      "date": "2027-02-16",
-      "venue": "The Prince Albert",
-      "source": "discovery",
-      "time": "",
-      "finish_time": "",
-      "category": "Music",
-      "ticket_url": "https://www.axs.com/uk/events/1749682/grote-geelstaart-tickets",
-      "promoter": "JOY. Concerts",
-      "last_seen": "2026-12-29"
-    },
-    {
       "id": "2027-02-16-the-prince-albert-grote-geelstaart-guests",
       "title": "Grote Geelstaart + guests",
       "date": "2027-02-16",
@@ -6810,6 +6808,19 @@
       "ticket_url": "https://dice.fm/event/r3ybkq-grote-geelstaart-16th-feb-the-prince-albert-brighton-brighton-tickets?lng=en-US",
       "last_seen": "2026-12-29",
       "spotify": "4KebXdedNLEtwiS4T1SAR1"
+    },
+    {
+      "id": "2027-02-16-the-prince-albert-grote-geelstart",
+      "title": "Grote Geelstart",
+      "date": "2027-02-16",
+      "venue": "The Prince Albert",
+      "source": "discovery",
+      "time": "",
+      "finish_time": "",
+      "category": "Music",
+      "ticket_url": "https://www.axs.com/uk/events/1749682/grote-geelstaart-tickets",
+      "promoter": "JOY. Concerts",
+      "last_seen": "2026-12-29"
     },
     {
       "id": "2027-02-16-theatre-royal-brighton-jeeves-and-wooster-in-perfect-nonsense",

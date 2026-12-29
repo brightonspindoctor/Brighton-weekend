@@ -614,6 +614,7 @@ body.guest .member-only,body:not(.guest) .guest-only{display:none}
     <button type="button" class="festival-filter" data-not-music-type="Board games" role="tab" aria-selected="false">Board games</button>
     <button type="button" class="festival-filter" data-not-music-type="Pub quizzes" role="tab" aria-selected="false">Pub quizzes</button>
     <button type="button" class="festival-filter" data-not-music-type="Pub events" role="tab" aria-selected="false">Pub events</button>
+    <button type="button" class="festival-filter" data-not-music-type="Women's football" role="tab" aria-selected="false">Women's football</button>
     <button type="button" class="festival-filter" data-not-music-type="Other" role="tab" aria-selected="false">Other</button>
   </div>
   <div id="comedyList"></div>
@@ -1789,7 +1790,7 @@ function isTalk(e){return e.category==='Talk'}
 // theatres' own programmes, or a clear sign in its title that it isn't a gig.
 // Theatre & musicals takes plays, musicals and dance; workshops, courses and
 // kids' shows go under Other.
-const NOT_MUSIC_EMPTY={'Comedy':'No comedy listed yet.','Theatre & musicals':'No theatre or musicals listed yet.','Board games':'No board game nights listed yet.','Pub quizzes':'No pub quizzes listed yet.','Pub events':'No other pub events listed yet.','Other':'Nothing else listed yet.'};
+const NOT_MUSIC_EMPTY={'Women\'s football':'No women\'s football at the Amex listed yet.','Comedy':'No comedy listed yet.','Theatre & musicals':'No theatre or musicals listed yet.','Board games':'No board game nights listed yet.','Pub quizzes':'No pub quizzes listed yet.','Pub events':'No other pub events listed yet.','Other':'Nothing else listed yet.'};
 const NOT_MUSIC_PAGE=60;
 let notMusicChoice='Comedy', notMusicShown=NOT_MUSIC_PAGE;
 const MUSIC_CATEGORIES=new Set(['Music','Club','Music/Club']);
@@ -1812,6 +1813,9 @@ function notMusicKind(e){
 }
 function findNotMusicKind(e){
  const t=String(e.title||''), cat=e.category||'Other';
+ // Sport is left out, apart from Brighton & Hove Albion Women's games at the Amex
+ // (hand-added, source "manual"; see EVENT-DATA-SOURCES.md).
+ if(cat==='Sport'&&e.venue==='Amex Stadium'&&/\bwomen\b/i.test(t))return 'Women\'s football';
  if(String(e.id||'').startsWith('festival:')||cat==='Sport'||e.venue==='Amex Stadium'||NOT_MUSIC_LEFT_OUT.test(t))return '';
  const stage=STAGE_CATEGORIES.has(cat)&&!NOT_A_SHOW_RE.test(t);
  if(stage&&e.venue_label)return 'Theatre & musicals'; // the venue says it's a play, a musical or dance
@@ -2498,7 +2502,7 @@ async function loadUserData(){
 </script>
 <script>
 if ('serviceWorker' in navigator) {
-  window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js?v=107', {updateViaCache: 'none'}).catch(console.warn));
+  window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js?v=108', {updateViaCache: 'none'}).catch(console.warn));
 }
 </script>
 </body>

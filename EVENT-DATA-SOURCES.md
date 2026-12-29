@@ -205,3 +205,12 @@ listing supplies the time when there is one.
 | Alexandra Palace | Added 26 December 2026, gigs only: the app's first London venue. Listings from Songkick's venue page (`jsonld_only`, `match_location`). `music_only` drops anything its wording files as Comedy, Theatre, Sport, Family, Talk or Dance (darts, panto, comedians); the rest is filed as Music. Its event pages say "London" (`VENUE_PLACE`). Alexandra Palace Theatre is a separate Songkick venue and isn't read |
 | The British Engineerium | Added 31 October 2026: its Skiddle venue page (schema.org data only, kept when the location says "engineerium"), plus Visit Brighton and Skiddle's city listing by name. Its club nights (Our Friends Electric, Spirit, ALFOS) are on Skiddle; makers' fairs and other non-music events land in Not music → Other. Event pages say "Hove" (`VENUE_PLACE` in `build-event-pages.py`) |
 | The Brunswick, Caroline of Brunswick, The Cowley Club, Daltons, The Folklore Rooms, Fortune of War, Resident, The Rose Hill, Rossi Bar, The Bee's Mouth, The Waterbear | Added 7 October 2026: listings via Rival Cults only |
+
+## Women's football at the Amex
+
+Brighton & Hove Albion Women's home games at the Amex Stadium (not Broadfield)
+are added by hand to `events.json` with `"source": "manual"` and
+`"category": "Sport"`, from the club's fixture list
+(brightonandhovealbion.com/fixtures/womens). The Amex isn't a scraped venue, so
+the daily refresh keeps them. The app shows them under Not music → Women's
+football; all other sport stays out. Each is also in `required-events.json`.
