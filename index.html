@@ -2246,6 +2246,17 @@ function setupInstallButton(){
  };
  btn.onclick=install;
  if(authBtn)authBtn.onclick=install;
+ // A link with ?install (e.g. brightonweekend.co.uk/?install) opens the steps
+ // straight away. Browsers only show their install prompt after a tap, so this
+ // asks first; in Instagram and similar apps ?install is kept so it asks again
+ // once the page reopens in Safari or Chrome.
+ if(new URLSearchParams(location.search).has('install')){
+  if(!inAppBrowser()){const q=new URLSearchParams(location.search);q.delete('install');const rest=q.toString();history.replaceState(history.state,document.title,location.pathname+(rest?'?'+rest:'')+location.hash)}
+  setTimeout(async()=>{
+   const go=await dialog({title:'Add Brighton Weekend to your Home Screen',message:'It works like an app: one tap from your home screen, no app store needed.',ok:'Add to Home Screen',cancel:'Not now'});
+   if(go)install();
+  },700);
+ }
 }
 setupInstallButton();
 
@@ -2487,7 +2498,7 @@ async function loadUserData(){
 </script>
 <script>
 if ('serviceWorker' in navigator) {
-  window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js?v=106', {updateViaCache: 'none'}).catch(console.warn));
+  window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js?v=107', {updateViaCache: 'none'}).catch(console.warn));
 }
 </script>
 </body>
