@@ -1066,7 +1066,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Aynsley Lister Band",
-  "checked": "2026-11-26",
+  "checked": "2026-12-29",
   "v": 4
  },
  "azzures": {
@@ -1545,7 +1545,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "BexBlu & Paul Stephan",
-  "checked": "2026-11-28",
+  "checked": "2026-12-29",
   "v": 4
  },
  "beyond extinction": {
@@ -2338,7 +2338,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Brighton Psych Fest",
-  "checked": "2026-11-27",
+  "checked": "2026-12-29",
   "v": 4
  },
  "brighton wine festival": {
@@ -6297,7 +6297,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Funke & The Two Tone Baby",
-  "checked": "2026-11-28",
+  "checked": "2026-12-29",
   "v": 4
  },
  "funny girls": {
@@ -6341,7 +6341,7 @@
   "bucket": null,
   "reason": "2 artists share this name",
   "act": "Gabrielle",
-  "checked": "2026-11-28",
+  "checked": "2026-12-29",
   "v": 4
  },
  "gallus": {
@@ -6355,7 +6355,7 @@
   "bucket": null,
   "reason": "2 artists share this name",
   "act": "GANS",
-  "checked": "2026-11-28",
+  "checked": "2026-12-29",
   "v": 4
  },
  "gareth malone": {
@@ -7450,7 +7450,7 @@
   "bucket": null,
   "reason": "13 artists share this name",
   "act": "Haywire",
-  "checked": "2026-11-28",
+  "checked": "2026-12-29",
   "v": 4
  },
  "hed p e": {
@@ -7722,7 +7722,7 @@
   "bucket": null,
   "reason": "3 artists share this name",
   "act": "Holy Motors",
-  "checked": "2026-11-28",
+  "checked": "2026-12-29",
   "v": 4
  },
  "homegrown festival": {
@@ -7951,7 +7951,7 @@
   "bucket": null,
   "reason": "10 artists share this name",
   "act": "Hutch",
-  "checked": "2026-11-28",
+  "checked": "2026-12-29",
   "v": 4
  },
  "hybrid minds": {
@@ -10594,9 +10594,9 @@
  },
  "malevolence": {
   "bucket": null,
-  "reason": "4 artists share this name",
+  "reason": "5 artists share this name",
   "act": "Malevolence",
-  "checked": "2026-11-28",
+  "checked": "2026-12-29",
   "v": 4
  },
  "mamoko": {
@@ -12370,7 +12370,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Ovven",
-  "checked": "2026-11-28",
+  "checked": "2026-12-29",
   "v": 4
  },
  "oz": {
@@ -12436,6 +12436,57 @@
   "reason": "tagged",
   "act": "Palaye Royale",
   "checked": "2026-12-13",
+  "v": 4
+ },
+ "paloma faith": {
+  "mbid": "f23f6dd0-bfb0-43d5-bf06-eae4315db502",
+  "name": "Paloma Faith",
+  "genres": [
+   {
+    "name": "blues",
+    "count": 1
+   },
+   {
+    "name": "dance-pop",
+    "count": 1
+   },
+   {
+    "name": "jazz",
+    "count": 1
+   },
+   {
+    "name": "neo soul",
+    "count": 1
+   },
+   {
+    "name": "pop",
+    "count": 3
+   },
+   {
+    "name": "r&b",
+    "count": 1
+   },
+   {
+    "name": "soft rock",
+    "count": 1
+   },
+   {
+    "name": "soul",
+    "count": 2
+   }
+  ],
+  "spotify": "4fwuXg6XQHfdlOdmw36OHa",
+  "wikidata": "Q240324",
+  "wd_genres": [
+   "contemporary R&B",
+   "jazz",
+   "pop music",
+   "soul"
+  ],
+  "bucket": null,
+  "reason": "genres unclear",
+  "act": "Paloma Faith",
+  "checked": "2026-12-29",
   "v": 4
  },
  "panda and the moniums": {
@@ -12971,7 +13022,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Prince Daddy & The Hyenna",
-  "checked": "2026-11-28",
+  "checked": "2026-12-29",
   "v": 4
  },
  "professor brian cox": {
@@ -12992,7 +13043,7 @@
   "bucket": null,
   "reason": "5 artists share this name",
   "act": "Projector",
-  "checked": "2026-11-28",
+  "checked": "2026-12-29",
   "v": 4
  },
  "pryma": {
@@ -14006,7 +14057,7 @@
   "bucket": null,
   "reason": "2 artists share this name",
   "act": "Savanah",
-  "checked": "2026-11-28",
+  "checked": "2026-12-29",
   "v": 4
  },
  "saxshop xmas xtravaganza": {
@@ -14601,7 +14652,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Skiddle",
-  "checked": "2026-11-27",
+  "checked": "2026-12-29",
   "v": 4
  },
  "sky valley mistress": {
@@ -14719,7 +14770,7 @@
   "bucket": null,
   "reason": "10 artists share this name",
   "act": "Sleeper",
-  "checked": "2026-11-28",
+  "checked": "2026-12-29",
   "v": 4
  },
  "sleeping giant": {
@@ -15766,7 +15817,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Synch Pulse",
-  "checked": "2026-11-28",
+  "checked": "2026-12-29",
   "v": 4
  },
  "t4k soul": {
@@ -15794,7 +15845,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Take Breath+ Alchemize",
-  "checked": "2026-11-28",
+  "checked": "2026-12-29",
   "v": 4
  },
  "tales of the faeries": {
@@ -18212,7 +18263,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Tramhaus",
-  "checked": "2026-11-28",
+  "checked": "2026-12-29",
   "v": 4
  },
  "trancecoda presents j00f editions": {
@@ -18784,7 +18835,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Uncle Josef's Holiday Camp",
-  "checked": "2026-11-28",
+  "checked": "2026-12-29",
   "v": 4
  },
  "uncle junior": {
@@ -19504,7 +19555,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Youth Wound",
-  "checked": "2026-11-28",
+  "checked": "2026-12-29",
   "v": 4
  },
  "yung singh": {
