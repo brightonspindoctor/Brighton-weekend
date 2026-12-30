@@ -2046,6 +2046,17 @@
   "checked": "2026-12-12",
   "v": 4
  },
+ "body crisis": {
+  "mbid": "c335eb84-5b7d-4131-a2dc-8296cafb8891",
+  "name": "Body Crisis",
+  "genres": [],
+  "spotify": "1oBULyaxxWW1kgL4QUXaPd",
+  "bucket": null,
+  "reason": "no genre tags",
+  "act": "Body Crisis",
+  "checked": "2026-12-30",
+  "v": 4
+ },
  "boilermaker workshop": {
   "bucket": null,
   "reason": "not in MusicBrainz",
@@ -2993,6 +3004,13 @@
   "reason": "no genre tags",
   "act": "Cherryholt",
   "checked": "2026-12-26",
+  "v": 4
+ },
+ "chimer": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Chimer",
+  "checked": "2026-12-30",
   "v": 4
  },
  "chinchilla": {
@@ -4022,7 +4040,7 @@
   "bucket": null,
   "reason": "3 artists share this name",
   "act": "David Cross",
-  "checked": "2026-11-25",
+  "checked": "2026-12-30",
   "v": 4
  },
  "david devant and his spirit wife": {
@@ -4653,7 +4671,7 @@
   "bucket": null,
   "reason": "10 artists share this name",
   "act": "Dissent",
-  "checked": "2026-11-11",
+  "checked": "2026-12-30",
   "v": 4
  },
  "ditch hustle culture to build career longevity": {
@@ -6436,6 +6454,22 @@
   "spotify": "7oEVPoHXaj73ddUCTNlO9E",
   "v": 4
  },
+ "genital shame": {
+  "mbid": "3ed2f8a1-e7a2-4f39-963c-a6bd7dbabb9e",
+  "name": "Genital Shame",
+  "genres": [
+   {
+    "name": "black metal",
+    "count": 1
+   }
+  ],
+  "spotify": "6jEQ9wweXV1cIGa6Wga1do",
+  "bucket": null,
+  "reason": "genres unclear",
+  "act": "Genital Shame",
+  "checked": "2026-12-30",
+  "v": 4
+ },
  "genn": {
   "mbid": "ce4d52e4-2383-4086-ac93-890ebe0b9d81",
   "name": "ĠENN",
@@ -8125,6 +8159,23 @@
   "checked": "2026-10-28",
   "v": 3
  },
+ "imarhan": {
+  "mbid": "edf62daa-1425-44bb-8fe3-07499b519472",
+  "name": "Imarhan",
+  "genres": [
+   {
+    "name": "desert blues",
+    "count": 3
+   }
+  ],
+  "spotify": "1KQ1687z0hWSabx0YswG54",
+  "wikidata": "Q27817993",
+  "bucket": "Jazz, Soul & Funk",
+  "reason": "tagged",
+  "act": "Imarhan",
+  "checked": "2026-12-30",
+  "v": 4
+ },
  "in other words": {
   "mbid": "2c6fd08c-0f2b-4795-ae70-3d78214e965c",
   "name": "In Other Words",
@@ -8713,6 +8764,13 @@
   "checked": "2026-11-24",
   "v": 4
  },
+ "jayne pomplas and jez hellard": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Jayne Pomplas & Jez Hellard",
+  "checked": "2026-12-30",
+  "v": 4
+ },
  "jeanie and the white boys": {
   "mbid": "f250ed2e-6f38-459a-88b8-f9730d245f6e",
   "name": "Jeanie And The White Boys",
@@ -9294,6 +9352,13 @@
   "reason": "no genre tags",
   "act": "Karate Boogaloo",
   "checked": "2026-12-25",
+  "v": 4
+ },
+ "kariti": {
+  "bucket": null,
+  "reason": "3 artists share this name",
+  "act": "Kariti",
+  "checked": "2026-12-30",
   "v": 4
  },
  "kashaka": {
@@ -10289,6 +10354,13 @@
   "reason": "not in MusicBrainz",
   "act": "London",
   "checked": "2026-12-19",
+  "v": 4
+ },
+ "long suffering wife": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Long Suffering Wife",
+  "checked": "2026-12-30",
   "v": 4
  },
  "look what happened presents": {
@@ -11745,7 +11817,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "New Year's Eve",
-  "checked": "2026-11-29",
+  "checked": "2026-12-30",
   "v": 4
  },
  "new years eve in the cellar": {
