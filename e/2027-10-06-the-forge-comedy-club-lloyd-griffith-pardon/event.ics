@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-10-06-the-forge-comedy-club-lloyd-griffith-pardon@brightonweekend.
+ co.uk
+DTSTAMP:20271006T000000Z
+DTSTART:20271006T183000Z
+DTEND:20271006T203000Z
+SUMMARY:Lloyd Griffith: Pardon?
+LOCATION:The Forge Comedy Club\, Brighton
+DESCRIPTION:Tickets: https://www.eventbrite.co.uk/e/lloyd-griffith-pardon-t
+ ickets-2004987879721\nMore: https://brightonweekend.co.uk/e/2027-10-06-the
+ -forge-comedy-club-lloyd-griffith-pardon/
+URL:https://brightonweekend.co.uk/e/2027-10-06-the-forge-comedy-club-lloyd-
+ griffith-pardon/
+END:VEVENT
+END:VCALENDAR
