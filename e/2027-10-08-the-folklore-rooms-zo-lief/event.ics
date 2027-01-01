@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-10-08-the-folklore-rooms-zo-lief@brightonweekend.co.uk
+DTSTAMP:20271008T000000Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:Zo Lief
+LOCATION:The Folklore Rooms\, Brighton
+DESCRIPTION:Tickets: https://www.seetickets.com/event/zo-lief/the-folklore-
+ rooms/3797327\nMore: https://brightonweekend.co.uk/e/2027-10-08-the-folklo
+ re-rooms-zo-lief/
+URL:https://brightonweekend.co.uk/e/2027-10-08-the-folklore-rooms-zo-lief/
+END:VEVENT
+END:VCALENDAR

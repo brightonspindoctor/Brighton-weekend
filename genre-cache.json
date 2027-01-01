@@ -1033,14 +1033,14 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "AstridWilliamson",
-  "checked": "2026-12-01",
+  "checked": "2027-01-01",
   "v": 4
  },
  "astridwilliamson julesmaxwell": {
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "AstridWilliamson/JulesMaxwell",
-  "checked": "2026-12-01",
+  "checked": "2027-01-01",
   "v": 4
  },
  "ax presents": {
@@ -1775,7 +1775,7 @@
   "bucket": null,
   "reason": "9 artists share this name",
   "act": "bis",
-  "checked": "2026-12-01",
+  "checked": "2027-01-01",
   "v": 4
  },
  "bishopskin": {
@@ -2450,7 +2450,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Buena Vista",
-  "checked": "2026-12-01",
+  "checked": "2027-01-01",
   "v": 4
  },
  "bureau de change": {
@@ -3924,7 +3924,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Dargz",
-  "checked": "2026-12-01",
+  "checked": "2027-01-01",
   "v": 4
  },
  "dateless wonder club little death ep launch party": {
@@ -7777,7 +7777,7 @@
   "bucket": null,
   "reason": "3 artists share this name",
   "act": "Honeybadger",
-  "checked": "2026-12-01",
+  "checked": "2027-01-01",
   "v": 4
  },
  "hooray for hollywood": {
@@ -10941,7 +10941,7 @@
   "bucket": null,
   "reason": "10 artists share this name",
   "act": "Memorial",
-  "checked": "2026-12-01",
+  "checked": "2027-01-01",
   "v": 4
  },
  "memory box": {
@@ -12313,7 +12313,7 @@
   "bucket": null,
   "reason": "genres unclear",
   "act": "Opus Kink",
-  "checked": "2026-12-01",
+  "checked": "2027-01-01",
   "v": 4
  },
  "oral habit": {
@@ -12323,7 +12323,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Oral Habit",
-  "checked": "2026-12-01",
+  "checked": "2027-01-01",
   "v": 4
  },
  "orchards": {
@@ -12586,7 +12586,7 @@
   "bucket": null,
   "reason": "2 artists share this name",
   "act": "Parade",
-  "checked": "2026-12-01",
+  "checked": "2027-01-01",
   "v": 4
  },
  "paradeath": {
@@ -15981,7 +15981,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Tchaikovsky’s Fifth",
-  "checked": "2026-12-01",
+  "checked": "2027-01-01",
   "v": 4
  },
  "tchotchke": {
@@ -17623,7 +17623,7 @@
   "bucket": null,
   "reason": "2 artists share this name",
   "act": "The Twang",
-  "checked": "2026-12-01",
+  "checked": "2027-01-01",
   "v": 4
  },
  "the undertones": {
@@ -19725,6 +19725,17 @@
   "reason": "tagged",
   "act": "ZERO 7",
   "checked": "2026-10-06"
+ },
+ "zo lief": {
+  "mbid": "f8adaafe-9c14-4a40-bba7-0574df0a1f75",
+  "name": "Zo Lief",
+  "genres": [],
+  "spotify": "655lv153aeepabVfhjnGwq",
+  "bucket": null,
+  "reason": "no genre tags",
+  "act": "Zo Lief",
+  "checked": "2027-01-01",
+  "v": 4
  },
  "zzzahara": {
   "mbid": "ba95e737-134e-4fb2-ae2f-9db0cd9890e2",

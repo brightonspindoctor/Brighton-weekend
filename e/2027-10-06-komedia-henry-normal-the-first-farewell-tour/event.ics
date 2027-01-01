@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-10-06-komedia-henry-normal-the-first-farewell-tour@brightonweekend
+ .co.uk
+DTSTAMP:20271006T000000Z
+DTSTART:20271006T183000Z
+DTEND:20271006T213000Z
+SUMMARY:Henry Normal: The First Farewell Tour
+LOCATION:Komedia\, Brighton
+DESCRIPTION:Tickets: https://komediabrighton.ticketsolve.com/shows/87367037
+ 8/events/128680661\nMore: https://brightonweekend.co.uk/e/2027-10-06-komed
+ ia-henry-normal-the-first-farewell-tour/
+URL:https://brightonweekend.co.uk/e/2027-10-06-komedia-henry-normal-the-fir
+ st-farewell-tour/
+END:VEVENT
+END:VCALENDAR
