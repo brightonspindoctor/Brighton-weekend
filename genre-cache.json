@@ -543,7 +543,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Alien Chicks",
-  "checked": "2026-12-02",
+  "checked": "2027-01-02",
   "v": 4
  },
  "alison moyet": {
@@ -2275,7 +2275,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Bright'n Sleazy Fest 3",
-  "checked": "2026-12-02",
+  "checked": "2027-01-02",
   "v": 4
  },
  "brighton beach boys": {
@@ -2859,6 +2859,13 @@
   "checked": "2026-10-11",
   "v": 2
  },
+ "catfishing the bottlemen": {
+  "bucket": null,
+  "reason": "not in MusicBrainz",
+  "act": "Catfishing The Bottlemen",
+  "checked": "2027-01-02",
+  "v": 4
+ },
  "ceilidh the musical": {
   "bucket": null,
   "reason": "not in MusicBrainz",
@@ -3011,6 +3018,31 @@
   "reason": "not in MusicBrainz",
   "act": "Chimer",
   "checked": "2026-12-30",
+  "v": 4
+ },
+ "china crisis": {
+  "mbid": "8432d4a5-69c0-4a0e-8a7a-9265e863a308",
+  "name": "China Crisis",
+  "genres": [
+   {
+    "name": "new wave",
+    "count": 4
+   },
+   {
+    "name": "pop",
+    "count": 2
+   },
+   {
+    "name": "synth-pop",
+    "count": 1
+   }
+  ],
+  "spotify": "0WUphJOGHE5i95IeR87hsO",
+  "wikidata": "Q1073261",
+  "bucket": "Pop",
+  "reason": "tagged",
+  "act": "China Crisis",
+  "checked": "2027-01-02",
   "v": 4
  },
  "chinchilla": {
@@ -3913,7 +3945,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Dara Dubh",
-  "checked": "2026-12-02",
+  "checked": "2027-01-02",
   "v": 4
  },
  "dargz": {
@@ -5674,7 +5706,7 @@
    },
    {
     "name": "dub",
-    "count": 5
+    "count": 6
    },
    {
     "name": "electronic",
@@ -5682,22 +5714,19 @@
    },
    {
     "name": "reggae",
-    "count": 4
+    "count": 5
    },
    {
     "name": "soul",
-    "count": 4
+    "count": 5
    }
   ],
   "spotify": "32lo0J8u6KZJTwBOIBrdYS",
   "wikidata": "Q1246729",
-  "wd_genres": [
-   "dub music"
-  ],
-  "bucket": null,
-  "reason": "genres unclear",
+  "bucket": "Reggae & Ska",
+  "reason": "tagged",
   "act": "Fat Freddy’s Drop",
-  "checked": "2026-12-02",
+  "checked": "2027-01-02",
   "v": 4
  },
  "fat lloyd": {
@@ -6102,7 +6131,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Forever Springsteen",
-  "checked": "2026-12-02",
+  "checked": "2027-01-02",
   "v": 4
  },
  "formal sppeedwear": {
@@ -7350,7 +7379,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Hanne De Backer’s Gabbro in Gabbro",
-  "checked": "2026-12-02",
+  "checked": "2027-01-02",
   "v": 4
  },
  "hans moretti": {
@@ -7655,7 +7684,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Hiraeth Folk Festival",
-  "checked": "2026-12-02",
+  "checked": "2027-01-02",
   "v": 4
  },
  "hiraeth presents": {
@@ -8183,7 +8212,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "In Other Words",
-  "checked": "2026-12-02",
+  "checked": "2027-01-02",
   "v": 4
  },
  "in other words poetry night": {
@@ -10254,7 +10283,7 @@
   "bucket": null,
   "reason": "no genre tags",
   "act": "Lias Saoudi",
-  "checked": "2026-12-02",
+  "checked": "2027-01-02",
   "v": 4
  },
  "liberation": {
@@ -10473,7 +10502,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Lucy Darling",
-  "checked": "2026-12-02",
+  "checked": "2027-01-02",
   "v": 4
  },
  "lukas and frank": {
@@ -10895,7 +10924,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "Maxi Maki Foolery Fundraiser",
-  "checked": "2026-12-02",
+  "checked": "2027-01-02",
   "v": 4
  },
  "meat loaf by candlelight": {
@@ -16341,7 +16370,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "THE BUTCHERS BAND Shakin’ off the Blues",
-  "checked": "2026-12-02",
+  "checked": "2027-01-02",
   "v": 4
  },
  "the cases": {
@@ -17660,7 +17689,7 @@
   "bucket": null,
   "reason": "not in MusicBrainz",
   "act": "The Virgin Vinyls",
-  "checked": "2026-12-02",
+  "checked": "2027-01-02",
   "v": 4
  },
  "the wameki": {

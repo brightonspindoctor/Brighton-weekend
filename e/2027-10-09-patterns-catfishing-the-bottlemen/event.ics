@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-10-09-patterns-catfishing-the-bottlemen@brightonweekend.co.uk
+DTSTAMP:20271009T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:Catfishing The Bottlemen
+LOCATION:Patterns\, Brighton
+DESCRIPTION:Tickets: https://dice.fm/event/6ae31c1d8eb262000129696e\nMore: 
+ https://brightonweekend.co.uk/e/2027-10-09-patterns-catfishing-the-bottlem
+ en/
+URL:https://brightonweekend.co.uk/e/2027-10-09-patterns-catfishing-the-bott
+ lemen/
+END:VEVENT
+END:VCALENDAR

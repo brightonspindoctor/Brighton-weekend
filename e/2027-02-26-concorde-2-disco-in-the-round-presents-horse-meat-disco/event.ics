@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brighton Weekend//brightonweekend.co.uk//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-26-concorde-2-disco-in-the-round-presents-horse-meat-disco@brig
+ htonweekend.co.uk
+DTSTAMP:20270226T000000Z
+DTSTART:20270226T180000Z
+DTEND:20270226T210000Z
+SUMMARY:Disco In The Round Presents Horse Meat Disco
+LOCATION:Concorde 2\, Brighton
+DESCRIPTION:Tickets: https://www.skiddle.com/e/43226743\nMore: https://brig
+ htonweekend.co.uk/e/2027-02-26-concorde-2-disco-in-the-round-presents-hors
+ e-meat-disco/
+URL:https://brightonweekend.co.uk/e/2027-02-26-concorde-2-disco-in-the-roun
+ d-presents-horse-meat-disco/
+END:VEVENT
+END:VCALENDAR
